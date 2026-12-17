@@ -1012,6 +1012,8 @@ src/slic3r/GUI/PrintHostDialogs.cpp
 src/slic3r/GUI/PrintHostDialogs.hpp
 src/slic3r/GUI/PrinterReachabilityMonitor.cpp
 src/slic3r/GUI/PrinterReachabilityMonitor.hpp
+src/slic3r/GUI/PrinterUploadDialog.cpp
+src/slic3r/GUI/PrinterUploadDialog.hpp
 src/slic3r/GUI/ProgressStatusBar.cpp
 src/slic3r/GUI/ProgressStatusBar.hpp
 src/slic3r/GUI/ProjectDirtyStateManager.cpp
@@ -1159,6 +1161,8 @@ src/slic3r/GUI/wxExtensions.hpp
 src/slic3r/GUI/wxinit.h
 src/slic3r/Utils/ASCIIFolding.cpp
 src/slic3r/Utils/ASCIIFolding.hpp
+src/slic3r/Utils/ApiumRestClient.cpp
+src/slic3r/Utils/ApiumRestClient.hpp
 src/slic3r/Utils/AppUpdater.cpp
 src/slic3r/Utils/AppUpdater.hpp
 src/slic3r/Utils/AstroBox.cpp
