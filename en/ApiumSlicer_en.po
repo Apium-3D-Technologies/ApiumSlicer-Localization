@@ -1532,7 +1532,7 @@ msgstr ""
 "password required for authentication."
 
 #: src/libslic3r/PrintConfig.cpp:1267 src/slic3r/GUI/GCodeViewer.cpp:4920 src/slic3r/GUI/GUI.cpp:391
-#: src/slic3r/GUI/GUI.cpp:433 src/slic3r/GUI/PrinterUploadDialog.cpp:394
+#: src/slic3r/GUI/GUI.cpp:433 src/slic3r/GUI/PrinterUploadDialog.cpp:476
 #: src/slic3r/GUI/Sidebar.cpp:1132
 msgid "Printer"
 msgstr "Printer"
@@ -1558,7 +1558,7 @@ msgid "User"
 msgstr "User"
 
 #. TRN Password of WiFi network.
-#: src/libslic3r/PrintConfig.cpp:1292 src/slic3r/GUI/PrinterUploadDialog.cpp:287
+#: src/libslic3r/PrintConfig.cpp:1292 src/slic3r/GUI/PrinterUploadDialog.cpp:371
 #: src/slic3r/GUI/SshPrinterDialog.cpp:114 src/slic3r/GUI/WebInterfacePrinterDialog.cpp:124
 #: src/slic3r/GUI/WifiConfigDialog.cpp:75
 msgid "Password"
@@ -11822,7 +11822,7 @@ msgstr "Overwrite Merge"
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:1029 src/slic3r/GUI/MachineCollisionDialog.cpp:2063
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:2221 src/slic3r/GUI/MainFrame.cpp:238
 #: src/slic3r/GUI/MainFrame.cpp:3994 src/slic3r/GUI/Plater.cpp:6593
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:314 src/slic3r/GUI/ProgressStatusBar.cpp:34
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:398 src/slic3r/GUI/ProgressStatusBar.cpp:34
 #: src/slic3r/GUI/SendSystemInfoDialog.cpp:111 src/slic3r/GUI/UnsavedChangesDialog.cpp:934
 #: src/slic3r/GUI/UnsavedChangesDialog.cpp:1659 src/slic3r/GUI/VersionedSaveDialog.cpp:92
 #: src/slic3r/GUI/WebDownload.cpp:174 src/slic3r/GUI/WebDownload.cpp:455
@@ -12024,7 +12024,7 @@ msgstr "Could not schedule the upload. Please try again."
 #. TRN - Input label. Be short as possible
 #: src/slic3r/GUI/BedShapeDialog.cpp:50 src/slic3r/GUI/FileTransferTabPanel.cpp:1295
 #: src/slic3r/GUI/Gizmos/GLGizmoCut.cpp:243 src/slic3r/GUI/Gizmos/GLGizmoSVG.cpp:2805
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:481 src/slic3r/GUI/Sidebar.cpp:131
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:560 src/slic3r/GUI/Sidebar.cpp:131
 msgid "Size"
 msgstr "Size"
 
@@ -12130,7 +12130,7 @@ msgid "Network lookup"
 msgstr "Network lookup"
 
 #: src/slic3r/GUI/BonjourDialog.cpp:79 src/slic3r/GUI/BonjourDialog.cpp:257
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:395
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:476
 msgid "Address"
 msgstr "Address"
 
@@ -13752,7 +13752,7 @@ msgstr "On"
 #: src/slic3r/GUI/ExclusionZonesDialog.cpp:373 src/slic3r/GUI/FileTransferTabPanel.cpp:1291
 #: src/slic3r/GUI/GUI_ObjectList.cpp:544 src/slic3r/GUI/GUI_ObjectList.cpp:577
 #: src/slic3r/GUI/GUI_ObjectManipulation.cpp:187 src/slic3r/GUI/MachineCollisionDialog.cpp:1228
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:480 src/slic3r/GUI/SshPrinterDialog.cpp:98
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:560 src/slic3r/GUI/SshPrinterDialog.cpp:98
 #: src/slic3r/GUI/UpdatesUIManager.cpp:153 src/slic3r/GUI/UpdatesUIManager.cpp:208
 #: src/slic3r/GUI/WebInterfacePrinterDialog.cpp:112
 msgid "Name"
@@ -14128,7 +14128,7 @@ msgid "Home"
 msgstr "Home"
 
 #: src/slic3r/GUI/FileTransferTabPanel.cpp:1256 src/slic3r/GUI/FileTransferTabPanel.cpp:3654
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:271
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:355
 msgid "Refresh"
 msgstr "Refresh"
 
@@ -14153,7 +14153,7 @@ msgstr "Rights"
 msgid "Owner"
 msgstr "Owner"
 
-#: src/slic3r/GUI/FileTransferTabPanel.cpp:1296 src/slic3r/GUI/PrinterUploadDialog.cpp:482
+#: src/slic3r/GUI/FileTransferTabPanel.cpp:1296 src/slic3r/GUI/PrinterUploadDialog.cpp:560
 #: src/slic3r/GUI/UnsavedChangesDialog.cpp:2078
 msgid "Modified"
 msgstr "Modified"
@@ -14228,7 +14228,7 @@ msgstr "Transfer running, refreshing view..."
 msgid "Create Folder"
 msgstr "Create Folder"
 
-#: src/slic3r/GUI/FileTransferTabPanel.cpp:2883 src/slic3r/GUI/PrinterUploadDialog.cpp:192
+#: src/slic3r/GUI/FileTransferTabPanel.cpp:2883 src/slic3r/GUI/PrinterUploadDialog.cpp:223
 msgid "Folder name"
 msgstr "Folder name"
 
@@ -14240,7 +14240,7 @@ msgstr "create this folder"
 msgid "Create File"
 msgstr "Create File"
 
-#: src/slic3r/GUI/FileTransferTabPanel.cpp:2944 src/slic3r/GUI/PrinterUploadDialog.cpp:295
+#: src/slic3r/GUI/FileTransferTabPanel.cpp:2944 src/slic3r/GUI/PrinterUploadDialog.cpp:379
 msgid "File name"
 msgstr "File name"
 
@@ -18441,7 +18441,7 @@ msgstr "Distance between the first and last positions, excluding object size."
 msgid "Position offset between adjacent repetitions, not the gap between object edges."
 msgstr "Position offset between adjacent repetitions, not the gap between object edges."
 
-#: src/slic3r/GUI/Gizmos/GLGizmoCreatePattern.cpp:565 src/slic3r/GUI/PrinterUploadDialog.cpp:201
+#: src/slic3r/GUI/Gizmos/GLGizmoCreatePattern.cpp:565 src/slic3r/GUI/PrinterUploadDialog.cpp:232
 msgid "Create"
 msgstr "Create"
 
@@ -22589,7 +22589,7 @@ msgstr "Export &G-code"
 msgid "Export current plate as G-code"
 msgstr "Export current plate as G-code"
 
-#: src/slic3r/GUI/MainFrame.cpp:3374 src/slic3r/GUI/PrinterUploadDialog.cpp:254
+#: src/slic3r/GUI/MainFrame.cpp:3374 src/slic3r/GUI/PrinterUploadDialog.cpp:338
 msgid "Upload to printer"
 msgstr "Upload to printer"
 
@@ -25597,7 +25597,7 @@ msgstr "Upload to storage"
 msgid "Upload filename doesn't end with \"%s\". Do you wish to continue?"
 msgstr "Upload filename doesn't end with \"%s\". Do you wish to continue?"
 
-#: src/slic3r/GUI/PrintHostDialogs.cpp:116 src/slic3r/GUI/PrinterUploadDialog.cpp:312
+#: src/slic3r/GUI/PrintHostDialogs.cpp:116 src/slic3r/GUI/PrinterUploadDialog.cpp:396
 msgid "Upload"
 msgstr "Upload"
 
@@ -25617,7 +25617,7 @@ msgstr "ID"
 msgid "Progress"
 msgstr "Progress"
 
-#: src/slic3r/GUI/PrintHostDialogs.cpp:304 src/slic3r/GUI/PrinterUploadDialog.cpp:396
+#: src/slic3r/GUI/PrintHostDialogs.cpp:304 src/slic3r/GUI/PrinterUploadDialog.cpp:476
 #: src/slic3r/GUI/SlicingPerformanceDialog.cpp:237
 msgid "Status"
 msgstr "Status"
@@ -25671,154 +25671,154 @@ msgstr "Completed"
 msgid "Error uploading to print host"
 msgstr "Error uploading to print host"
 
-#: src/slic3r/GUI/PrintHostDialogs.cpp:525
+#: src/slic3r/GUI/PrintHostDialogs.cpp:523
 msgid "Open Webinterface"
 msgstr "Open Webinterface"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:41
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:40
 msgid "Cannot reach the printer. Check the connection and refresh."
 msgstr "Cannot reach the printer. Check the connection and refresh."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:42
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:41
 msgid "Check the printer certificate in Webinterface settings."
 msgstr "Check the printer certificate in Webinterface settings."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:43
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:42
 msgid "The printer did not return a compatible file API response."
 msgstr "The printer did not return a compatible file API response."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:44
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:43
 msgid "Please sign in again to continue."
 msgstr "Please sign in again to continue."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:45
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:44
 msgid "This account cannot access the selected folder."
 msgstr "This account cannot access the selected folder."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:46
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:45
 msgid "Enter a valid name without path separators or special characters."
 msgstr "Enter a valid name without path separators or special characters."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:47
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:46
 msgid "The folder is unavailable. Select another folder."
 msgstr "The folder is unavailable. Select another folder."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:48
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:47
 msgid "This name is already in use. Choose another name."
 msgstr "This name is already in use. Choose another name."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:49
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:48
 msgid "Could not read the G-code or calculate its checksum."
 msgstr "Could not read the G-code or calculate its checksum."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:50
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:49
 msgid "The printer rejected the request. Check the file and available storage."
 msgstr "The printer rejected the request. Check the file and available storage."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:51
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:50
 msgid "Upload not confirmed. Check the printer before trying again."
 msgstr "Upload not confirmed. Check the printer before trying again."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:52
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:51
 msgid "The file exists, but the upload was not confirmed. Check it on the printer."
 msgstr "The file exists, but the upload was not confirmed. Check it on the printer."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:53
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:52
 msgid "Upload canceled"
 msgstr "Upload canceled"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:139
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:170
 msgid "Post-processing changed the upload destination. Check the script and try again."
 msgstr "Post-processing changed the upload destination. Check the script and try again."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:142
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:173
 msgid "Preparing G-code"
 msgstr "Preparing G-code"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:151
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:182
 msgid "Waiting for printer confirmation"
 msgstr "Waiting for printer confirmation"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:192 src/slic3r/GUI/PrinterUploadDialog.cpp:272
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:223 src/slic3r/GUI/PrinterUploadDialog.cpp:356
 msgid "New folder"
 msgstr "New folder"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:266 src/slic3r/GUI/PrinterUploadDialog.cpp:398
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:350 src/slic3r/GUI/PrinterUploadDialog.cpp:478
 msgid "Select a printer"
 msgstr "Select a printer"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:270
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:354
 msgid "Change printer"
 msgstr "Change printer"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:285 src/slic3r/GUI/SshPrinterDialog.cpp:110
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:369 src/slic3r/GUI/SshPrinterDialog.cpp:110
 #: src/slic3r/GUI/WebInterfacePrinterDialog.cpp:120
 msgid "Username"
 msgstr "Username"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:288
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:372
 msgid "Sign in"
 msgstr "Sign in"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:302
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:386
 msgid "Use suggested name"
 msgstr "Use suggested name"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:311
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:395
 msgid "Manage printers"
 msgstr "Manage printers"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:429
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:509
 msgid "Looking for online printers..."
 msgstr "Looking for online printers..."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:430
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:510
 msgid "Add a printer with an HTTPS address in Webinterface settings."
 msgstr "Add a printer with an HTTPS address in Webinterface settings."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:446
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:525
 msgid "Last used"
 msgstr "Last used"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:446
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:525
 msgid "Online"
 msgstr "Online"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:449
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:529
 #, boost-format
 msgid "Available printers: %1%"
 msgstr "Available printers: %1%"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:451
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:531
 msgid "No printers online. Check the connection and refresh."
 msgstr "No printers online. Check the connection and refresh."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:492
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:569
 msgid "Sign in for this upload. Your password will not be saved."
 msgstr "Sign in for this upload. Your password will not be saved."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:513
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:590
 msgid "Signing in..."
 msgstr "Signing in..."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:538
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:615
 msgid "Loading print files..."
 msgstr "Loading print files..."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:559
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:637
 msgid "Print files"
 msgstr "Print files"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:561
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:639
 msgid "This folder is empty."
 msgstr "This folder is empty."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:600
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:676
 #, boost-format
 msgid "Name taken. Suggested name: %1%"
 msgstr "Name taken. Suggested name: %1%"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:613
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:689
 msgid "Checking file name..."
 msgstr "Checking file name..."
 
