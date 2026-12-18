@@ -312,48 +312,48 @@ msgstr "SL1 SVG 归档"
 
 #: src/libslic3r/GCode.cpp:679 src/libslic3r/GCode.cpp:4037 src/libslic3r/PrintConfig.cpp:5549
 #: src/libslic3r/PrintConfig.cpp:5568 src/libslic3r/SlicingNotification.cpp:273
-#: src/slic3r/GUI/Tab.cpp:5200 src/slic3r/GUI/Tab.cpp:6050
+#: src/slic3r/GUI/Tab.cpp:5200 src/slic3r/GUI/Tab.cpp:6051
 msgid "Start G-code"
 msgstr "起始 G-Code"
 
 #: src/libslic3r/GCode.cpp:680 src/libslic3r/GCode.cpp:4313 src/libslic3r/PrintConfig.cpp:2155
 #: src/libslic3r/PrintConfig.cpp:2165 src/libslic3r/SlicingNotification.cpp:274
-#: src/slic3r/GUI/Tab.cpp:5211 src/slic3r/GUI/Tab.cpp:6065
+#: src/slic3r/GUI/Tab.cpp:5211 src/slic3r/GUI/Tab.cpp:6066
 msgid "End G-code"
 msgstr "结尾 G-Code"
 
 #: src/libslic3r/GCode.cpp:681 src/libslic3r/GCode.cpp:7306 src/libslic3r/PrintConfig.cpp:1507
-#: src/libslic3r/SlicingNotification.cpp:275 src/slic3r/GUI/Tab.cpp:6077
+#: src/libslic3r/SlicingNotification.cpp:275 src/slic3r/GUI/Tab.cpp:6078
 msgid "Before layer change G-code"
 msgstr "图层更改前 G-Code"
 
 #: src/libslic3r/GCode.cpp:682 src/libslic3r/GCode.cpp:7355 src/libslic3r/PrintConfig.cpp:4200
-#: src/libslic3r/SlicingNotification.cpp:276 src/slic3r/GUI/Tab.cpp:6089
+#: src/libslic3r/SlicingNotification.cpp:276 src/slic3r/GUI/Tab.cpp:6090
 msgid "After layer change G-code"
 msgstr "图层更改后 G-Code"
 
 #: src/libslic3r/GCode.cpp:683 src/libslic3r/GCode.cpp:11923 src/libslic3r/PrintConfig.cpp:6480
-#: src/libslic3r/SlicingNotification.cpp:277 src/slic3r/GUI/Tab.cpp:6101
+#: src/libslic3r/SlicingNotification.cpp:277 src/slic3r/GUI/Tab.cpp:6102
 msgid "Tool change G-code"
 msgstr "工具更改 G-Code"
 
 #: src/libslic3r/GCode.cpp:684 src/libslic3r/GCode.cpp:4133
-#: src/libslic3r/SlicingNotification.cpp:278 src/slic3r/GUI/Tab.cpp:6113
+#: src/libslic3r/SlicingNotification.cpp:278 src/slic3r/GUI/Tab.cpp:6114
 msgid "Between objects G-code (for sequential printing)"
 msgstr "模型对象之间的 G-Code (用于顺序打印)"
 
 #: src/libslic3r/GCode.cpp:685 src/libslic3r/GCode.cpp:5873
-#: src/libslic3r/SlicingNotification.cpp:281 src/slic3r/GUI/Tab.cpp:6125
+#: src/libslic3r/SlicingNotification.cpp:281 src/slic3r/GUI/Tab.cpp:6126
 msgid "Color Change G-code"
 msgstr "颜色更改 G-Code"
 
 #: src/libslic3r/GCode.cpp:686 src/libslic3r/GCode.cpp:5878 src/libslic3r/PrintConfig.cpp:5594
-#: src/libslic3r/SlicingNotification.cpp:282 src/slic3r/GUI/Tab.cpp:6136
+#: src/libslic3r/SlicingNotification.cpp:282 src/slic3r/GUI/Tab.cpp:6137
 msgid "Pause Print G-code"
 msgstr "暂停打印 G-Code"
 
 #: src/libslic3r/GCode.cpp:687 src/libslic3r/GCode.cpp:5895
-#: src/libslic3r/SlicingNotification.cpp:283 src/slic3r/GUI/Tab.cpp:6147
+#: src/libslic3r/SlicingNotification.cpp:283 src/slic3r/GUI/Tab.cpp:6148
 msgid "Template Custom G-code"
 msgstr "模板自定义 G-Code"
 
@@ -369,8 +369,8 @@ msgstr "耗材结束 G-Code"
 
 #: src/libslic3r/GCode.cpp:705 src/libslic3r/GCode.cpp:5900 src/libslic3r/PrintConfig.cpp:5603
 #: src/libslic3r/SlicingNotification.cpp:284 src/slic3r/GUI/GCodeViewer.cpp:1169
-#: src/slic3r/GUI/Tab.cpp:5199 src/slic3r/GUI/Tab.cpp:6045 src/slic3r/GUI/Tab.cpp:6416
-#: src/slic3r/GUI/Tab.cpp:6426 src/slic3r/GUI/Tab.cpp:9106
+#: src/slic3r/GUI/Tab.cpp:5199 src/slic3r/GUI/Tab.cpp:6046 src/slic3r/GUI/Tab.cpp:6417
+#: src/slic3r/GUI/Tab.cpp:6427 src/slic3r/GUI/Tab.cpp:9113
 msgid "Custom G-code"
 msgstr "自定义 G-Code"
 
@@ -403,7 +403,7 @@ msgstr "无效的数字输入。"
 msgid "Nozzle temperature slider"
 msgstr "喷嘴温度滑块"
 
-#: src/libslic3r/GCode.cpp:1389 src/libslic3r/Print.cpp:996 src/libslic3r/PrintConfig.cpp:9076
+#: src/libslic3r/GCode.cpp:1389 src/libslic3r/Print.cpp:1009 src/libslic3r/PrintConfig.cpp:9078
 msgid ""
 "Invalid zoneheater gradient: begin must be less than end, object positions must be within 0-100%, "
 "and powers must be within 0-100%."
@@ -587,90 +587,90 @@ msgid ""
 "chamber temperature of %3% °C."
 msgstr "T%1% 的最低腔体温度为 %2% °C，超过了打印机的最大加热腔体温度 %3% °C。"
 
-#: src/libslic3r/Print.cpp:757
+#: src/libslic3r/Print.cpp:770
 msgid "All objects are outside of the print volume."
 msgstr "所有对象都在打印范围之外。"
 
-#: src/libslic3r/Print.cpp:760
+#: src/libslic3r/Print.cpp:773
 msgid "The supplied settings will cause an empty print."
 msgstr "当前提供的设置将导致空打印。"
 
-#: src/libslic3r/Print.cpp:1024
+#: src/libslic3r/Print.cpp:1037
 msgid "Zoneheater commands were skipped because requirements are not met:"
 msgstr "由于不满足要求，已跳过区段加热器指令："
 
-#: src/libslic3r/Print.cpp:1081
+#: src/libslic3r/Print.cpp:1094
 msgid "center percent clamped to [0,100]"
 msgstr "中心百分比已钳制到 [0,100]"
 
-#: src/libslic3r/Print.cpp:1082
+#: src/libslic3r/Print.cpp:1095
 msgid "center mm clamped to >= 0"
 msgstr "中心毫米值已钳制为 >= 0"
 
-#: src/libslic3r/Print.cpp:1083
+#: src/libslic3r/Print.cpp:1096
 msgid "center width clamped to layer model width"
 msgstr "中心宽度已钳制到该层模型宽度"
 
-#: src/libslic3r/Print.cpp:1084
+#: src/libslic3r/Print.cpp:1097
 msgid "edge percent clamped to [0,100]"
 msgstr "边缘百分比已钳制到 [0,100]"
 
-#: src/libslic3r/Print.cpp:1085
+#: src/libslic3r/Print.cpp:1098
 msgid "edge mm clamped to >= 0"
 msgstr "边缘毫米值已钳制为 >= 0"
 
-#: src/libslic3r/Print.cpp:1086
+#: src/libslic3r/Print.cpp:1099
 msgid "edge width clamped to layer model width"
 msgstr "边缘宽度已钳制到该层模型宽度"
 
-#: src/libslic3r/Print.cpp:1099
+#: src/libslic3r/Print.cpp:1112
 msgid "center/edge overlap (center overrides edge, hard transition)"
 msgstr "中心/边缘重叠（中心覆盖边缘，硬切换）"
 
-#: src/libslic3r/Print.cpp:1104
+#: src/libslic3r/Print.cpp:1117
 msgid "Zoneheater cranial widths were clamped:"
 msgstr "Zoneheater cranial 宽度已被钳制："
 
-#: src/libslic3r/Print.cpp:1112
+#: src/libslic3r/Print.cpp:1125
 msgid "Zoneheater cranial center/edge overlap detected:"
 msgstr "检测到 Zoneheater cranial 中心/边缘重叠："
 
-#: src/libslic3r/Print.cpp:1140
+#: src/libslic3r/Print.cpp:1153
 msgid "ring travel length clamped to >= 0"
 msgstr "环形空移长度已钳制到 >= 0"
 
-#: src/libslic3r/Print.cpp:1144
+#: src/libslic3r/Print.cpp:1157
 msgid "ring travel speed must be > 0 (ring compensation disabled)"
 msgstr "环形空移速度必须 > 0（环形补偿已禁用）"
 
-#: src/libslic3r/Print.cpp:1150
+#: src/libslic3r/Print.cpp:1163
 msgid "ring power before clamped to [0,max]"
 msgstr "环形功率（填充前）已钳制到 [0,max]"
 
-#: src/libslic3r/Print.cpp:1152
+#: src/libslic3r/Print.cpp:1165
 msgid "ring power after clamped to [0,max]"
 msgstr "环形功率（填充后）已钳制到 [0,max]"
 
-#: src/libslic3r/Print.cpp:1156
+#: src/libslic3r/Print.cpp:1169
 msgid "ring skip-below-width clamped to >= 0"
 msgstr "环形“低于宽度跳过”已钳制到 >= 0"
 
-#: src/libslic3r/Print.cpp:1172
+#: src/libslic3r/Print.cpp:1185
 msgid "Zoneheater cranial ring compensation values adjusted:"
 msgstr "Zoneheater cranial 环形补偿值已调整："
 
-#: src/libslic3r/Print.cpp:1233
+#: src/libslic3r/Print.cpp:1246
 msgid "Zoneheater power above 75% detected:"
 msgstr "检测到区域加热器功率超过 75%："
 
-#: src/libslic3r/Print.cpp:1277
+#: src/libslic3r/Print.cpp:1290
 #, boost-format
 msgid ""
 "Object \"%1%\" overlaps the exclusion zone \"%2%\". Move the object or disable/remove the zone to "
 "continue."
 msgstr "对象“%1%”与排除区域“%2%”重叠。请移动对象，或禁用/删除该区域以继续。"
 
-#: src/libslic3r/Print.cpp:1294
+#: src/libslic3r/Print.cpp:1307
 msgid ""
 "Only a single object may be printed at a time in Spiral Vase mode. Either remove all but the last "
 "object, or enable sequential mode by \"complete_objects\"."
@@ -678,134 +678,134 @@ msgstr ""
 "在螺旋花瓶模式下，一次只能打印一个对象。移除除最后一个对象外的所有对象，或通过“完成对象”启用顺序模"
 "式。"
 
-#: src/libslic3r/Print.cpp:1298
+#: src/libslic3r/Print.cpp:1311
 msgid "The Spiral Vase option can only be used when printing single material objects."
 msgstr "螺旋花瓶选项只能在打印单个材质对象时使用。"
 
-#: src/libslic3r/Print.cpp:1302
+#: src/libslic3r/Print.cpp:1315
 msgid ""
 "Machine limits cannot be emitted to G-Code when Klipper firmware flavor is used. Change the value "
 "of machine_limits_usage."
 msgstr "当使用Klipper固件风格时，机器限制不能发送到G-Code。更改machine_limits_usage的值。"
 
-#: src/libslic3r/Print.cpp:1330
+#: src/libslic3r/Print.cpp:1343
 #, boost-format
 msgid ""
 "While the object %1% itself fits the build volume, it exceeds the maximum build volume height "
 "because of material shrinkage compensation."
 msgstr "对象 %1% 本身虽位于构建体积内，但由于材料收缩补偿，其高度超过了最大构建体积高度。"
 
-#: src/libslic3r/Print.cpp:1333
+#: src/libslic3r/Print.cpp:1346
 #, boost-format
 msgid "The object %1% exceeds the maximum build volume height."
 msgstr "对象%1%超过了最大构建体积高度。"
 
-#: src/libslic3r/Print.cpp:1336
+#: src/libslic3r/Print.cpp:1349
 #, boost-format
 msgid ""
 "While the object %1% itself fits the build volume, its last layer exceeds the maximum build "
 "volume height."
 msgstr "虽然对象%1%本身符合构建体积，但其最后一层超过了最大构建体积高度。"
 
-#: src/libslic3r/Print.cpp:1337
+#: src/libslic3r/Print.cpp:1350
 msgid "You might want to reduce the size of your model or change current print settings and retry."
 msgstr "您可能希望缩小模型的大小，或者更改当前打印设置，然后重试。"
 
-#: src/libslic3r/Print.cpp:1382
+#: src/libslic3r/Print.cpp:1395
 #, boost-format
 msgid ""
 "Variable layer height regions thicker than %1% mm are not supported with the current support "
 "settings."
 msgstr "厚度超过 %1% mm 的可变层高区域不受当前支撑设置支持。"
 
-#: src/libslic3r/Print.cpp:1400
+#: src/libslic3r/Print.cpp:1413
 msgid "The wipe tower is only supported if all extruders use filaments of the same diameter."
 msgstr "仅当所有挤出机使用相同直径的耗材时才支持擦料塔。"
 
-#: src/libslic3r/Print.cpp:1407
+#: src/libslic3r/Print.cpp:1420
 msgid ""
 "The Wipe Tower is currently only supported for the Marlin, Klipper, RepRap/Sprinter, "
 "RepRapFirmware and Repetier G-code flavors."
 msgstr "Wipe Tower目前仅支持Marlin、Klipper、RepRap/Sprinter、RepRapFirmware和Repetier G-code风格。"
 
-#: src/libslic3r/Print.cpp:1409
+#: src/libslic3r/Print.cpp:1422
 msgid ""
 "The Wipe Tower is currently only supported with the relative extruder addressing "
 "(use_relative_e_distances=1)."
 msgstr "擦料塔目前仅支持相对挤出机寻址 (use_relative_e_distances=1)。"
 
-#: src/libslic3r/Print.cpp:1411
+#: src/libslic3r/Print.cpp:1424
 msgid ""
 "Ooze prevention is only supported with the wipe tower when 'single_extruder_multi_material' is "
 "off."
 msgstr "只有当'single_extruder_multi_material'关闭时，擦拭塔才支持防渗。"
 
-#: src/libslic3r/Print.cpp:1413
+#: src/libslic3r/Print.cpp:1426
 msgid "The Wipe Tower currently does not support volumetric E (use_volumetric_e=0)."
 msgstr "擦拭塔目前不支持体积E（使用体积E=0）。"
 
-#: src/libslic3r/Print.cpp:1415
+#: src/libslic3r/Print.cpp:1428
 msgid "The Wipe Tower is currently not supported for multimaterial sequential prints."
 msgstr "擦拭塔目前不支持多材质连续打印。"
 
-#: src/libslic3r/Print.cpp:1422
+#: src/libslic3r/Print.cpp:1435
 msgid "The Wipe Tower is not supported when supports are combined with variable layer height."
 msgstr "当支撑与可变层高结合使用时，不支持擦拭塔。"
 
-#: src/libslic3r/Print.cpp:1432
+#: src/libslic3r/Print.cpp:1445
 msgid "The Wipe Tower is only supported for multiple objects if they have equal layer heights"
 msgstr "仅当多个对象具有相等的图层高度时,才支持擦料塔"
 
-#: src/libslic3r/Print.cpp:1434
+#: src/libslic3r/Print.cpp:1447
 msgid ""
 "The Wipe Tower is only supported for multiple objects if they are printed over an equal number of "
 "raft layers"
 msgstr "只有在相同数量的基座层上打印的对象时, 才支持擦料塔"
 
-#: src/libslic3r/Print.cpp:1437
+#: src/libslic3r/Print.cpp:1450
 msgid ""
 "The Wipe Tower is only supported for multiple objects if they are printed with the same effective "
 "support contact distance."
 msgstr "仅当多个对象使用相同的有效支撑接触距离打印时，才支持擦拭塔。"
 
-#: src/libslic3r/Print.cpp:1439
+#: src/libslic3r/Print.cpp:1452
 msgid "The Wipe Tower is only supported for multiple objects if they are sliced equally."
 msgstr "只有在多个对象被平均切割的情况下, 才支持擦料塔。"
 
-#: src/libslic3r/Print.cpp:1464
+#: src/libslic3r/Print.cpp:1477
 msgid "The Wipe tower is only supported if all objects have the same variable layer height"
 msgstr "只有当所有对象具有相同的可变层高度时，才支持擦拭塔"
 
-#: src/libslic3r/Print.cpp:1500
+#: src/libslic3r/Print.cpp:1513
 msgid "One or more object were assigned an extruder that the printer does not have."
 msgstr "为一个或多个对象分配了打印机没有的挤出机。"
 
-#: src/libslic3r/Print.cpp:1541
+#: src/libslic3r/Print.cpp:1554
 #, boost-format
 msgid "Invalid relative value for %1%"
 msgstr "%1% 的相对值无效"
 
-#: src/libslic3r/Print.cpp:1552
+#: src/libslic3r/Print.cpp:1565
 #, boost-format
 msgid "%1%=%2% mm is too low to be printable at a layer height %3% mm"
 msgstr "%1%=%2%mm 太低，在图层高度 %3%mm 时无法打印"
 
-#: src/libslic3r/Print.cpp:1555
+#: src/libslic3r/Print.cpp:1568
 #, boost-format
 msgid "Excessive %1%=%2% mm to be printable with a nozzle diameter %3% mm"
 msgstr "过量 %1%=%2%mm 可打印，使用喷嘴直径 %3%mm"
 
-#: src/libslic3r/Print.cpp:1564
+#: src/libslic3r/Print.cpp:1577
 msgid "Raft interface layers must be between 1 and the number of raft layers."
 msgstr "Raft 界面层数必须介于 1 和 Raft 层数之间。"
 
-#: src/libslic3r/Print.cpp:1585
+#: src/libslic3r/Print.cpp:1598
 msgid ""
 "For the Wipe Tower to work with the soluble supports, the support layers need to be synchronized "
 "with the object layers."
 msgstr "要使擦料塔与可溶性支撑配合使用, 支撑层需要与对象图层同步。"
 
-#: src/libslic3r/Print.cpp:1589 src/slic3r/GUI/ConfigManipulation.cpp:271
+#: src/libslic3r/Print.cpp:1602 src/slic3r/GUI/ConfigManipulation.cpp:271
 msgid ""
 "The Wipe Tower currently supports the non-soluble supports only if they are printed with the "
 "current extruder without triggering a tool change. (both support_material_extruder and "
@@ -814,112 +814,112 @@ msgstr ""
 "只有在不触发工具更改的情况下, 使用当前挤出机打印的未溶性支撑塔目前才支持不可溶支撑于的支架。"
 "(support_material_extruder 和 support_material_interface_extruder 都需要设置为 0)。"
 
-#: src/libslic3r/Print.cpp:1598
+#: src/libslic3r/Print.cpp:1611
 msgid "Organic support tree tip diameter must not be smaller than support material extrusion width."
 msgstr "有机支撑树梢直径不得小于支撑材料挤出宽度。"
 
-#: src/libslic3r/Print.cpp:1600
+#: src/libslic3r/Print.cpp:1613
 msgid ""
 "Organic support branch diameter must not be smaller than 2x support material extrusion width."
 msgstr "有机支撑分支直径不得小于支撑材料挤出宽度的 2 倍。"
 
-#: src/libslic3r/Print.cpp:1602
+#: src/libslic3r/Print.cpp:1615
 msgid "Organic support branch diameter must not be smaller than support tree tip diameter."
 msgstr "有机支撑分支直径不得小于支撑树梢直径。"
 
-#: src/libslic3r/Print.cpp:1639
+#: src/libslic3r/Print.cpp:1652
 msgid "First layer height can't be greater than nozzle diameter"
 msgstr "第一层高度不能大于喷嘴直径"
 
-#: src/libslic3r/Print.cpp:1644
+#: src/libslic3r/Print.cpp:1657
 msgid "Layer height can't be greater than nozzle diameter"
 msgstr "层高度不能大于喷嘴直径"
 
-#: src/libslic3r/Print.cpp:1671
+#: src/libslic3r/Print.cpp:1684
 msgid ""
 "Relative extruder addressing requires resetting the extruder position at each layer to prevent "
 "loss of floating point accuracy. Add \"G92 E0\" to layer_gcode."
 msgstr "相对挤出机寻址要求在每层重置挤出机位置，以防止浮点精度损失。将 \"G92E0\" 添加到图层代码中。"
 
-#: src/libslic3r/Print.cpp:1673
+#: src/libslic3r/Print.cpp:1686
 msgid ""
 "\"G92 E0\" was found in before_layer_gcode, which is incompatible with absolute extruder "
 "addressing."
 msgstr "\"G92E0\" 出现在 before_layer_gcode 中，与绝对挤出机寻址不兼容。"
 
-#: src/libslic3r/Print.cpp:1675
+#: src/libslic3r/Print.cpp:1688
 msgid ""
 "\"G92 E0\" was found in layer_gcode, which is incompatible with absolute extruder addressing."
 msgstr "\"G92E0\" 出现在 layer_gcode 中，这与绝对挤出机寻址不兼容。"
 
-#: src/libslic3r/Print.cpp:2011
+#: src/libslic3r/Print.cpp:2024
 msgid "Generating skirt and brim"
 msgstr "生成环绕和裙边"
 
-#: src/libslic3r/Print.cpp:2087
+#: src/libslic3r/Print.cpp:2100
 msgid "Exporting G-code"
 msgstr "导出 G-Code"
 
-#: src/libslic3r/Print.cpp:2091
+#: src/libslic3r/Print.cpp:2104
 msgid "Generating G-code"
 msgstr "生成 G-Code"
 
-#: src/libslic3r/Print.cpp:2107
+#: src/libslic3r/Print.cpp:2120
 msgid "External post-processing may change the checked toolpath."
 msgstr "外部后处理可能改变已检查的工具路径。"
 
-#: src/libslic3r/Print.cpp:2335
+#: src/libslic3r/Print.cpp:2348
 msgid "Alert if supports needed"
 msgstr "如果需要支撑，则发出警报"
 
 #. TRN Alert when support is needed. Describes that the model has long bridging extrusions which may print badly
-#: src/libslic3r/Print.cpp:2341
+#: src/libslic3r/Print.cpp:2354
 msgid "Long bridging extrusions"
 msgstr "长桥 挤出"
 
 #. TRN Alert when support is needed. Describes bridge anchors/turns in the air, which will definitely print badly
-#: src/libslic3r/Print.cpp:2343
+#: src/libslic3r/Print.cpp:2356
 msgid "Floating bridge anchors"
 msgstr "浮桥锚"
 
 #. TRN Alert when support is needed. Describes that the print has large overhang area which will print badly or not print at all.
-#: src/libslic3r/Print.cpp:2347
+#: src/libslic3r/Print.cpp:2360
 msgid "Collapsing overhang"
 msgstr "塌陷悬垂"
 
 #. TRN Alert when support is needed. Describes extrusions that are not supported enough and come out curled or loose.
-#: src/libslic3r/Print.cpp:2350
+#: src/libslic3r/Print.cpp:2363
 msgid "Loose extrusions"
 msgstr "松散的挤出"
 
 #. TRN Alert when support is needed. Describes that the print has low bed adhesion and may became loose.
-#: src/libslic3r/Print.cpp:2354
+#: src/libslic3r/Print.cpp:2367
 msgid "Low bed adhesion"
 msgstr "床面附着力低"
 
 #. TRN Alert when support is needed. Describes that the object has part that is not connected to the bed and will not print at all without supports.
-#: src/libslic3r/Print.cpp:2356
+#: src/libslic3r/Print.cpp:2369
 msgid "Floating object part"
 msgstr "浮动对象部分"
 
 #. TRN Alert when support is needed. Describes that the object has thin part that may brake during printing
-#: src/libslic3r/Print.cpp:2358
+#: src/libslic3r/Print.cpp:2371
 msgid "Thin fragile part"
 msgstr "薄易损件"
 
 #. TRN this translation rule is used to translate lists of uknown size on single line. The first argument is element of the list,
 #. the second argument may be element or rest of the list. For most languages, this does not need translation, but some use different
 #. separator than comma and some use blank space in front of the separator.
-#: src/libslic3r/Print.cpp:2367
+#: src/libslic3r/Print.cpp:2380
 #, boost-format
 msgid "%1%, %2%"
 msgstr "%1%，%2%"
 
-#: src/libslic3r/Print.cpp:2466
+#: src/libslic3r/Print.cpp:2479
 msgid "Consider enabling supports."
 msgstr "考虑启用支撑。"
 
-#: src/libslic3r/Print.cpp:2468
+#: src/libslic3r/Print.cpp:2481
 msgid "Also consider enabling brim."
 msgstr "还要考虑启用边缘。"
 
@@ -2463,8 +2463,8 @@ msgid "Length of the cooling tube to limit space for cooling moves inside it."
 msgstr "冷却管的长度，以限制冷却管内部的冷却移动空间。"
 
 #: src/libslic3r/PrintConfig.cpp:2105 src/libslic3r/PrintConfig.cpp:2545
-#: src/libslic3r/PrintConfig.cpp:6225 src/libslic3r/PrintConfig.cpp:7823 src/slic3r/GUI/Tab.cpp:9823
-#: src/slic3r/GUI/Tab.cpp:9965 src/slic3r/Utils/Repetier.cpp:149 src/slic3r/Utils/Repetier.cpp:230
+#: src/libslic3r/PrintConfig.cpp:6225 src/libslic3r/PrintConfig.cpp:7823 src/slic3r/GUI/Tab.cpp:9830
+#: src/slic3r/GUI/Tab.cpp:9972 src/slic3r/Utils/Repetier.cpp:149 src/slic3r/Utils/Repetier.cpp:230
 msgid "Default"
 msgstr "默认"
 
@@ -2723,7 +2723,7 @@ msgstr "用于外部轮廓挤出宽度百分比计算的基准。仅在百分比
 #: src/libslic3r/PrintConfig.cpp:3970 src/libslic3r/PrintConfig.cpp:3992
 #: src/libslic3r/PrintConfig.cpp:4622 src/libslic3r/PrintConfig.cpp:4803
 #: src/libslic3r/PrintConfig.cpp:5459 src/libslic3r/PrintConfig.cpp:6093
-#: src/libslic3r/PrintConfig.cpp:6509 src/slic3r/GUI/Tab.cpp:6663
+#: src/libslic3r/PrintConfig.cpp:6509 src/slic3r/GUI/Tab.cpp:6670
 msgid "Nozzle diameter"
 msgstr "喷嘴直径"
 
@@ -3174,7 +3174,7 @@ msgstr "碰撞检测用机器模型"
 msgid "Path to the machine JSON. Its collision STL files are loaded relative to that file."
 msgstr "机器 JSON 文件的路径。碰撞检测用的 STL 文件按相对于该 JSON 文件的路径加载。"
 
-#: src/libslic3r/PrintConfig.cpp:2671 src/slic3r/GUI/Tab.cpp:6008
+#: src/libslic3r/PrintConfig.cpp:2671 src/slic3r/GUI/Tab.cpp:6009
 msgid "3D collision simulation"
 msgstr "三维碰撞模拟"
 
@@ -4992,10 +4992,10 @@ msgstr "机器限制的目的"
 #: src/libslic3r/PrintConfig.cpp:4286 src/libslic3r/PrintConfig.cpp:4303
 #: src/libslic3r/PrintConfig.cpp:4319 src/libslic3r/PrintConfig.cpp:4330
 #: src/libslic3r/PrintConfig.cpp:4340 src/libslic3r/PrintConfig.cpp:4350
-#: src/libslic3r/PrintConfig.cpp:4361 src/libslic3r/PrintConfig.cpp:4372 src/slic3r/GUI/Tab.cpp:6405
-#: src/slic3r/GUI/Tab.cpp:6416 src/slic3r/GUI/Tab.cpp:6426 src/slic3r/GUI/Tab.cpp:6506
-#: src/slic3r/GUI/Tab.cpp:6601 src/slic3r/GUI/Tab.cpp:7001 src/slic3r/GUI/Tab.cpp:7447
-#: src/slic3r/GUI/Tab.cpp:7473
+#: src/libslic3r/PrintConfig.cpp:4361 src/libslic3r/PrintConfig.cpp:4372 src/slic3r/GUI/Tab.cpp:6406
+#: src/slic3r/GUI/Tab.cpp:6417 src/slic3r/GUI/Tab.cpp:6427 src/slic3r/GUI/Tab.cpp:6507
+#: src/slic3r/GUI/Tab.cpp:6602 src/slic3r/GUI/Tab.cpp:7008 src/slic3r/GUI/Tab.cpp:7454
+#: src/slic3r/GUI/Tab.cpp:7480
 msgid "Machine limits"
 msgstr "机器限制"
 
@@ -8436,7 +8436,7 @@ msgstr "针头前端直径"
 #: src/libslic3r/PrintConfig.cpp:7456 src/libslic3r/PrintConfig.cpp:7813
 #: src/libslic3r/PrintConfig.cpp:7835 src/libslic3r/PrintConfig.cpp:7842
 #: src/slic3r/GUI/FrequentlyChangedParameters.cpp:115 src/slic3r/GUI/GUI_Factories.cpp:199
-#: src/slic3r/GUI/Tab.cpp:9958 src/slic3r/GUI/Tab.cpp:9960
+#: src/slic3r/GUI/Tab.cpp:9965 src/slic3r/GUI/Tab.cpp:9967
 msgid "Supports"
 msgstr "支持"
 
@@ -8588,7 +8588,7 @@ msgid ""
 "cascading."
 msgstr "两根柱子相互连接的最大距离。零值将禁止柱级联。"
 
-#: src/libslic3r/PrintConfig.cpp:7455 src/slic3r/GUI/Tab.cpp:10037
+#: src/libslic3r/PrintConfig.cpp:7455 src/slic3r/GUI/Tab.cpp:10044
 msgid "Object elevation"
 msgstr "对象高程"
 
@@ -8672,7 +8672,7 @@ msgid "Portrait"
 msgstr "肖像"
 
 #: src/libslic3r/PrintConfig.cpp:7524 src/libslic3r/PrintConfig.cpp:8024
-#: src/slic3r/GUI/Jobs/SLAImportDialog.hpp:123 src/slic3r/GUI/Tab.cpp:9594
+#: src/slic3r/GUI/Jobs/SLAImportDialog.hpp:123 src/slic3r/GUI/Tab.cpp:9601
 msgid "Fast"
 msgstr "快"
 
@@ -8684,7 +8684,7 @@ msgstr "快速倾斜"
 msgid "Time of the fast tilt"
 msgstr "快速倾斜的时间"
 
-#: src/libslic3r/PrintConfig.cpp:7533 src/libslic3r/PrintConfig.cpp:8023 src/slic3r/GUI/Tab.cpp:9595
+#: src/libslic3r/PrintConfig.cpp:7533 src/libslic3r/PrintConfig.cpp:8023 src/slic3r/GUI/Tab.cpp:9602
 msgid "Slow"
 msgstr "慢"
 
@@ -8696,7 +8696,7 @@ msgstr "缓慢倾斜"
 msgid "Time of the slow tilt"
 msgstr "缓慢倾斜的时间"
 
-#: src/libslic3r/PrintConfig.cpp:7542 src/libslic3r/PrintConfig.cpp:8025 src/slic3r/GUI/Tab.cpp:9596
+#: src/libslic3r/PrintConfig.cpp:7542 src/libslic3r/PrintConfig.cpp:8025 src/slic3r/GUI/Tab.cpp:9603
 msgid "High viscosity"
 msgstr "高粘性"
 
@@ -8939,7 +8939,7 @@ msgstr "使用垫"
 #: src/libslic3r/PrintConfig.cpp:7939 src/libslic3r/PrintConfig.cpp:7950
 #: src/libslic3r/PrintConfig.cpp:7959 src/libslic3r/PrintConfig.cpp:7968
 #: src/slic3r/GUI/FrequentlyChangedParameters.cpp:276 src/slic3r/GUI/GUI_Factories.cpp:200
-#: src/slic3r/GUI/Tab.cpp:9970 src/slic3r/GUI/Tab.cpp:9971 src/slic3r/GUI/Tab.cpp:10037
+#: src/slic3r/GUI/Tab.cpp:9977 src/slic3r/GUI/Tab.cpp:9978 src/slic3r/GUI/Tab.cpp:10044
 msgid "Pad"
 msgstr "垫"
 
@@ -8997,7 +8997,7 @@ msgstr "垫壁斜率"
 msgid "The slope of the pad wall relative to the bed plane. 90 degrees means straight walls."
 msgstr "垫壁相对于床平面的斜率。90 度表示直壁。"
 
-#: src/libslic3r/PrintConfig.cpp:7924 src/slic3r/GUI/Tab.cpp:10037
+#: src/libslic3r/PrintConfig.cpp:7924 src/slic3r/GUI/Tab.cpp:10044
 msgid "Pad around object"
 msgstr "对象周围填充"
 
@@ -9053,7 +9053,7 @@ msgstr "启用空心化"
 #: src/libslic3r/PrintConfig.cpp:7995 src/libslic3r/PrintConfig.cpp:8004
 #: src/libslic3r/SLA/Hollowing.cpp:93 src/libslic3r/SLA/Hollowing.cpp:98
 #: src/libslic3r/SLA/Hollowing.cpp:113 src/libslic3r/SLA/Hollowing.cpp:122
-#: src/slic3r/GUI/GUI_Factories.cpp:201 src/slic3r/GUI/Tab.cpp:9988 src/slic3r/GUI/Tab.cpp:9989
+#: src/slic3r/GUI/GUI_Factories.cpp:201 src/slic3r/GUI/Tab.cpp:9995 src/slic3r/GUI/Tab.cpp:9996
 msgid "Hollowing"
 msgstr "掏空"
 
@@ -9263,11 +9263,11 @@ msgstr "倾斜上升延迟"
 msgid "The delay between tilt-up cycles."
 msgstr "倾斜上升循环之间的延迟。"
 
-#: src/libslic3r/PrintConfig.cpp:9494
+#: src/libslic3r/PrintConfig.cpp:9496
 msgid "Load config file"
 msgstr "加载配置文件"
 
-#: src/libslic3r/PrintConfig.cpp:9495
+#: src/libslic3r/PrintConfig.cpp:9497
 msgid ""
 "Load configuration from the specified file. It can be used more than once to load options from "
 "multiple files."
@@ -9279,105 +9279,105 @@ msgstr "从指定文件加载配置。可以加载多次来从多个文件加载
 msgid "Help"
 msgstr "帮助"
 
-#: src/libslic3r/PrintConfig.cpp:9522
+#: src/libslic3r/PrintConfig.cpp:9524
 msgid "Show this help."
 msgstr "显示此帮助。"
 
-#: src/libslic3r/PrintConfig.cpp:9527
+#: src/libslic3r/PrintConfig.cpp:9529
 msgid "Help (FFF options)"
 msgstr "帮助（FFF 选项）"
 
-#: src/libslic3r/PrintConfig.cpp:9528
+#: src/libslic3r/PrintConfig.cpp:9530
 msgid "Show the full list of print/G-code configuration options."
 msgstr "显示打印/G-Code 配置选项的完整列表。"
 
-#: src/libslic3r/PrintConfig.cpp:9532
+#: src/libslic3r/PrintConfig.cpp:9534
 msgid "Help (SLA options)"
 msgstr "帮助（SLA 选项）"
 
-#: src/libslic3r/PrintConfig.cpp:9533
+#: src/libslic3r/PrintConfig.cpp:9535
 msgid "Show the full list of SLA print configuration options."
 msgstr "显示 SLA 打印配置选项的完整列表。"
 
-#: src/libslic3r/PrintConfig.cpp:9556
+#: src/libslic3r/PrintConfig.cpp:9558
 msgid "G-code viewer"
 msgstr "G-Code 查看器"
 
-#: src/libslic3r/PrintConfig.cpp:9557
+#: src/libslic3r/PrintConfig.cpp:9559
 msgid "Visualize an already sliced and saved G-code"
 msgstr "可视化已经切片并保存的 G-Code"
 
-#: src/libslic3r/PrintConfig.cpp:9564
+#: src/libslic3r/PrintConfig.cpp:9566
 msgid "Save config file"
 msgstr "保存配置文件"
 
-#: src/libslic3r/PrintConfig.cpp:9565
+#: src/libslic3r/PrintConfig.cpp:9567
 msgid "Save configuration to the specified file."
 msgstr "将配置保存到指定文件。"
 
-#: src/libslic3r/PrintConfig.cpp:9571
+#: src/libslic3r/PrintConfig.cpp:9573
 msgid "Output Model Info"
 msgstr "输出模型信息"
 
-#: src/libslic3r/PrintConfig.cpp:9572
+#: src/libslic3r/PrintConfig.cpp:9574
 msgid "Write information about the model to the console."
 msgstr "将有关模型的信息写入控制台。"
 
-#: src/libslic3r/PrintConfig.cpp:9576
+#: src/libslic3r/PrintConfig.cpp:9578
 msgid "Export OBJ"
 msgstr "导出 OBJ"
 
-#: src/libslic3r/PrintConfig.cpp:9577
+#: src/libslic3r/PrintConfig.cpp:9579
 msgid "Export the model(s) as OBJ."
 msgstr "将模型导出为 OBJ。"
 
-#: src/libslic3r/PrintConfig.cpp:9581
+#: src/libslic3r/PrintConfig.cpp:9583
 msgid "Export STL"
 msgstr "导出 STL"
 
-#: src/libslic3r/PrintConfig.cpp:9582
+#: src/libslic3r/PrintConfig.cpp:9584
 msgid "Export the model(s) as STL."
 msgstr "将模型导出为 STL。"
 
-#: src/libslic3r/PrintConfig.cpp:9588
+#: src/libslic3r/PrintConfig.cpp:9590
 msgid "Export ApiumSlicer Project"
 msgstr "?? ApiumSlicer ??"
 
-#: src/libslic3r/PrintConfig.cpp:9589
+#: src/libslic3r/PrintConfig.cpp:9591
 msgid "Export the model(s) as an ApiumSlicer Project (.a3d)."
 msgstr "?????? ApiumSlicer ?? (.a3d)?"
 
-#: src/libslic3r/PrintConfig.cpp:9596
+#: src/libslic3r/PrintConfig.cpp:9598
 msgid "Slice"
 msgstr "切片"
 
-#: src/libslic3r/PrintConfig.cpp:9598
+#: src/libslic3r/PrintConfig.cpp:9600
 msgid ""
 "Slice the model as FFF or SLA based on the printer_technology configuration value and export the "
 "result."
 msgstr "根据 printer_technology 配置值将模型按 FFF 或 SLA 切片并导出结果。"
 
-#: src/libslic3r/PrintConfig.cpp:9604
+#: src/libslic3r/PrintConfig.cpp:9606
 msgid "Export SLA"
 msgstr "导出 SLA"
 
-#: src/libslic3r/PrintConfig.cpp:9605
+#: src/libslic3r/PrintConfig.cpp:9607
 msgid "Slice the model and export SLA printing layers as PNG."
 msgstr "将模型切片并导出 SLA 打印图层为 PNG。"
 
-#: src/libslic3r/PrintConfig.cpp:9610 src/slic3r/GUI/KBShortcutsDialog.cpp:101
+#: src/libslic3r/PrintConfig.cpp:9612 src/slic3r/GUI/KBShortcutsDialog.cpp:101
 msgid "Export G-code"
 msgstr "导出 G-Code"
 
-#: src/libslic3r/PrintConfig.cpp:9611
+#: src/libslic3r/PrintConfig.cpp:9613
 msgid "Slice the model and export toolpaths as G-code."
 msgstr "切片模型并导出工具路径为 G-Code。"
 
-#: src/libslic3r/PrintConfig.cpp:9622
+#: src/libslic3r/PrintConfig.cpp:9624
 msgid "Align XY"
 msgstr "对齐 XY"
 
-#: src/libslic3r/PrintConfig.cpp:9623
+#: src/libslic3r/PrintConfig.cpp:9625
 msgid "Align the model to the given point."
 msgstr "将模型与给定点对齐。"
 
@@ -9385,135 +9385,135 @@ msgstr "将模型与给定点对齐。"
 msgid "Cut"
 msgstr "剪切"
 
-#: src/libslic3r/PrintConfig.cpp:9628
+#: src/libslic3r/PrintConfig.cpp:9630
 msgid "Cut model at the given Z."
 msgstr "在给定的 Z 处切割模型。"
 
-#: src/libslic3r/PrintConfig.cpp:9632
+#: src/libslic3r/PrintConfig.cpp:9634
 msgid "Center"
 msgstr "居中"
 
-#: src/libslic3r/PrintConfig.cpp:9633
+#: src/libslic3r/PrintConfig.cpp:9635
 msgid "Center the print around the given center."
 msgstr "将打印居中，以给定的中心为中心。"
 
-#: src/libslic3r/PrintConfig.cpp:9637
+#: src/libslic3r/PrintConfig.cpp:9639
 msgid "Don't arrange"
 msgstr "不自动布局"
 
-#: src/libslic3r/PrintConfig.cpp:9638
+#: src/libslic3r/PrintConfig.cpp:9640
 msgid "Do not rearrange the given models before merging and keep their original XY coordinates."
 msgstr "在合并之前，不要重新布局给定的模型并保留其原始 XY 坐标。"
 
-#: src/libslic3r/PrintConfig.cpp:9641
+#: src/libslic3r/PrintConfig.cpp:9643
 msgid "Ensure on bed"
 msgstr "确保在床上"
 
-#: src/libslic3r/PrintConfig.cpp:9642
+#: src/libslic3r/PrintConfig.cpp:9644
 msgid ""
 "Lift the object above the bed when it is partially below. Enabled by default, use --no-ensure-on-"
 "bed to disable."
 msgstr "当物体部分位于床下方时，将其抬到床上方。默认情况下，使用 --no-sure-on-bed 禁用。"
 
-#: src/libslic3r/PrintConfig.cpp:9646 src/slic3r/GUI/ExtraRenderers.cpp:63
+#: src/libslic3r/PrintConfig.cpp:9648 src/slic3r/GUI/ExtraRenderers.cpp:63
 #: src/slic3r/GUI/GCodeViewer.cpp:3965 src/slic3r/GUI/GCodeViewer.cpp:3973
-#: src/slic3r/GUI/Tab.cpp:458 src/slic3r/GUI/Tab.cpp:483 src/slic3r/GUI/Tab.cpp:6448
+#: src/slic3r/GUI/Tab.cpp:458 src/slic3r/GUI/Tab.cpp:483 src/slic3r/GUI/Tab.cpp:6449
 msgid "Duplicate"
 msgstr "复制"
 
-#: src/libslic3r/PrintConfig.cpp:9647
+#: src/libslic3r/PrintConfig.cpp:9649
 msgid "Multiply copies by this factor."
 msgstr "生成乘以此数量的副本。"
 
-#: src/libslic3r/PrintConfig.cpp:9651
+#: src/libslic3r/PrintConfig.cpp:9653
 msgid "Duplicate by grid"
 msgstr "按网格复制"
 
-#: src/libslic3r/PrintConfig.cpp:9652
+#: src/libslic3r/PrintConfig.cpp:9654
 msgid "Multiply copies by creating a grid."
 msgstr "通过创建网格来创建副本。"
 
-#: src/libslic3r/PrintConfig.cpp:9655 src/slic3r/GUI/GUI_Factories.cpp:1351
+#: src/libslic3r/PrintConfig.cpp:9657 src/slic3r/GUI/GUI_Factories.cpp:1351
 #: src/slic3r/GUI/GUI_ObjectList.cpp:2638
 msgid "Merge"
 msgstr "合并"
 
-#: src/libslic3r/PrintConfig.cpp:9656
+#: src/libslic3r/PrintConfig.cpp:9658
 msgid ""
 "Arrange the supplied models in a plate and merge them in a single model in order to perform "
 "actions once."
 msgstr "将提供的模型排列在一个板中，并将它们合并到单个模型中，以便执行一次操作。"
 
-#: src/libslic3r/PrintConfig.cpp:9660 src/slic3r/GUI/GUI_ObjectManipulation.cpp:729
+#: src/libslic3r/PrintConfig.cpp:9662 src/slic3r/GUI/GUI_ObjectManipulation.cpp:729
 #: src/slic3r/GUI/GUI_ObjectManipulation.cpp:769 src/slic3r/GUI/Gizmos/GLGizmoRotate.cpp:556
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:1175 src/slic3r/GUI/MachineCollisionDialog.cpp:1189
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:1214 src/slic3r/GUI/MachineCollisionDialog.cpp:1431
 msgid "Rotate"
 msgstr "旋转"
 
-#: src/libslic3r/PrintConfig.cpp:9661
+#: src/libslic3r/PrintConfig.cpp:9663
 msgid "Rotation angle around the Z axis in degrees."
 msgstr "围绕 Z 轴的旋转角度（以度表示）。"
 
-#: src/libslic3r/PrintConfig.cpp:9665
+#: src/libslic3r/PrintConfig.cpp:9667
 msgid "Rotate around X"
 msgstr "围绕 X 旋转"
 
-#: src/libslic3r/PrintConfig.cpp:9666
+#: src/libslic3r/PrintConfig.cpp:9668
 msgid "Rotation angle around the X axis in degrees."
 msgstr "围绕 X 轴的旋转角度（以度表示）。"
 
-#: src/libslic3r/PrintConfig.cpp:9670
+#: src/libslic3r/PrintConfig.cpp:9672
 msgid "Rotate around Y"
 msgstr "围绕 Y 旋转"
 
-#: src/libslic3r/PrintConfig.cpp:9671
+#: src/libslic3r/PrintConfig.cpp:9673
 msgid "Rotation angle around the Y axis in degrees."
 msgstr "围绕 Y 轴的旋转角度（以度表示）。"
 
-#: src/libslic3r/PrintConfig.cpp:9675 src/slic3r/GUI/GUI_ObjectManipulation.cpp:267
+#: src/libslic3r/PrintConfig.cpp:9677 src/slic3r/GUI/GUI_ObjectManipulation.cpp:267
 #: src/slic3r/GUI/GUI_ObjectManipulation.cpp:730 src/slic3r/GUI/GUI_ObjectManipulation.cpp:743
 #: src/slic3r/GUI/GUI_ObjectManipulation.cpp:760 src/slic3r/GUI/GUI_ObjectManipulation.cpp:770
 #: src/slic3r/GUI/Gizmos/GLGizmoMeasure.cpp:1494 src/slic3r/GUI/Gizmos/GLGizmoScale.cpp:122
 msgid "Scale"
 msgstr "比例"
 
-#: src/libslic3r/PrintConfig.cpp:9676
+#: src/libslic3r/PrintConfig.cpp:9678
 msgid "Scaling factor or percentage."
 msgstr "缩放因子或百分比。"
 
-#: src/libslic3r/PrintConfig.cpp:9680 src/slic3r/GUI/GUI_Factories.cpp:1545
+#: src/libslic3r/PrintConfig.cpp:9682 src/slic3r/GUI/GUI_Factories.cpp:1545
 #: src/slic3r/GUI/GUI_Factories.cpp:1577
 msgid "Split"
 msgstr "分裂"
 
-#: src/libslic3r/PrintConfig.cpp:9681
+#: src/libslic3r/PrintConfig.cpp:9683
 msgid "Detect unconnected parts in the given model(s) and split them into separate objects."
 msgstr "检测给定模型中的未连接部件，并将它们拆分为单独的对象。"
 
-#: src/libslic3r/PrintConfig.cpp:9684
+#: src/libslic3r/PrintConfig.cpp:9686
 msgid "Scale to Fit"
 msgstr "缩放至合适"
 
-#: src/libslic3r/PrintConfig.cpp:9685
+#: src/libslic3r/PrintConfig.cpp:9687
 msgid "Scale to fit the given volume."
 msgstr "缩放以适合给定的空间。"
 
-#: src/libslic3r/PrintConfig.cpp:9694
+#: src/libslic3r/PrintConfig.cpp:9696
 msgid "Ignore non-existent config files"
 msgstr "忽略不存在的配置文件"
 
-#: src/libslic3r/PrintConfig.cpp:9695
+#: src/libslic3r/PrintConfig.cpp:9697
 msgid "Do not fail if a file supplied to --load does not exist."
 msgstr "如果提供给 --load 的文件不存在，不会报错失败。"
 
-#: src/libslic3r/PrintConfig.cpp:9698
+#: src/libslic3r/PrintConfig.cpp:9700
 msgid ""
 "Forward-compatibility rule when loading configurations from config files and project files (3MF, "
 "AMF)."
 msgstr "从配置文件和项目文件（3MF、AMF）加载配置时的转发兼容性规则。"
 
-#: src/libslic3r/PrintConfig.cpp:9699
+#: src/libslic3r/PrintConfig.cpp:9701
 msgid ""
 "This version of ApiumSlicer may not understand configurations produced by the newest ApiumSlicer "
 "versions. For example, newer ApiumSlicer may extend the list of supported firmware flavors. One "
@@ -9522,60 +9522,60 @@ msgstr ""
 "此版本的 ApiumSlicer 可能无法理解由最新 ApiumSlicer 版本生成的配置。例如，较新的 ApiumSlicer 可能"
 "扩展支持的固件类型列表。用户可以选择中止，也可以静默或显示提示地使用默认值替代未知值。"
 
-#: src/libslic3r/PrintConfig.cpp:9703
+#: src/libslic3r/PrintConfig.cpp:9705
 msgid "Bail out on unknown configuration values"
 msgstr "对未知的配置值进行保护"
 
-#: src/libslic3r/PrintConfig.cpp:9704
+#: src/libslic3r/PrintConfig.cpp:9706
 msgid "Enable reading unknown configuration values by verbosely substituting them with defaults."
 msgstr "通过用默认值详细替换未知配置值来启用读取。"
 
-#: src/libslic3r/PrintConfig.cpp:9705
+#: src/libslic3r/PrintConfig.cpp:9707
 msgid "Enable reading unknown configuration values by silently substituting them with defaults."
 msgstr "通过用默认值替换未知配置值来启用读取。"
 
-#: src/libslic3r/PrintConfig.cpp:9710
+#: src/libslic3r/PrintConfig.cpp:9712
 msgid "Output File"
 msgstr "输出文件"
 
-#: src/libslic3r/PrintConfig.cpp:9711
+#: src/libslic3r/PrintConfig.cpp:9713
 msgid ""
 "The file where the output will be written (if not specified, it will be based on the input file)."
 msgstr "将写入输出的文件（如果未指定，则基于输入文件）。"
 
-#: src/libslic3r/PrintConfig.cpp:9715
+#: src/libslic3r/PrintConfig.cpp:9717
 msgid "Slicing benchmark report"
 msgstr "切片基准测试报告"
 
-#: src/libslic3r/PrintConfig.cpp:9716
+#: src/libslic3r/PrintConfig.cpp:9718
 msgid "Write FFF slicing metrics to a new JSON file when exporting G-code for one model."
 msgstr "导出单个模型的 G 代码时，将 FFF 切片性能指标写入新的 JSON 文件。"
 
-#: src/libslic3r/PrintConfig.cpp:9719
+#: src/libslic3r/PrintConfig.cpp:9721
 msgid "Data directory"
 msgstr "数据目录"
 
-#: src/libslic3r/PrintConfig.cpp:9720
+#: src/libslic3r/PrintConfig.cpp:9722
 msgid ""
 "Load and store settings at the given directory. This is useful for maintaining different profiles "
 "or including configurations from a network storage."
 msgstr "在给定目录加载和存储设置。这对于维护不同的配置文件或包括网络存储中的配置非常有用。"
 
-#: src/libslic3r/PrintConfig.cpp:9723
+#: src/libslic3r/PrintConfig.cpp:9725
 msgid "Maximum number of threads"
 msgstr "最大线程数"
 
-#: src/libslic3r/PrintConfig.cpp:9724
+#: src/libslic3r/PrintConfig.cpp:9726
 msgid ""
 "Sets the maximum number of threads the slicing process will use. If not defined, it will be "
 "decided automatically."
 msgstr "设置切片过程使用的最大线程数。如未定义，将自动决定。"
 
-#: src/libslic3r/PrintConfig.cpp:9728
+#: src/libslic3r/PrintConfig.cpp:9730
 msgid "Logging level"
 msgstr "日志级别"
 
-#: src/libslic3r/PrintConfig.cpp:9729
+#: src/libslic3r/PrintConfig.cpp:9731
 msgid ""
 "Sets logging sensitivity. 0:fatal, 1:error, 2:warning, 3:info, 4:debug, 5:trace\n"
 "For example. loglevel=2 logs fatal, error and warning level messages."
@@ -9583,43 +9583,43 @@ msgstr ""
 "设置日志敏感度。0:致命、1:错误、2:警告、3:信息、4:调试、5:跟踪\n"
 "例如。loglevel=2 记录致命、错误和警告级别的消息。"
 
-#: src/libslic3r/PrintConfig.cpp:9735
+#: src/libslic3r/PrintConfig.cpp:9737
 msgid "Automatic OpenGL antialiasing samples number selection"
 msgstr "自动选择 OpenGL 抗锯齿采样数"
 
-#: src/libslic3r/PrintConfig.cpp:9736
+#: src/libslic3r/PrintConfig.cpp:9738
 msgid "Automatically select the highest number of samples for OpenGL antialiasing."
 msgstr "自动选择 OpenGL 抗锯齿的最高采样数。"
 
-#: src/libslic3r/PrintConfig.cpp:9742
+#: src/libslic3r/PrintConfig.cpp:9744
 msgid "OpenGL version"
 msgstr "OpenGL版本"
 
-#: src/libslic3r/PrintConfig.cpp:9743
+#: src/libslic3r/PrintConfig.cpp:9745
 msgid "Select a specific version of OpenGL"
 msgstr "选择OpenGL的特定版本"
 
-#: src/libslic3r/PrintConfig.cpp:9748
+#: src/libslic3r/PrintConfig.cpp:9750
 msgid "OpenGL compatibility profile"
 msgstr "OpenGL 兼容性配置"
 
-#: src/libslic3r/PrintConfig.cpp:9749
+#: src/libslic3r/PrintConfig.cpp:9751
 msgid "Enable OpenGL compatibility profile"
 msgstr "启用 OpenGL 兼容性配置"
 
-#: src/libslic3r/PrintConfig.cpp:9754
+#: src/libslic3r/PrintConfig.cpp:9756
 msgid "OpenGL debug output"
 msgstr "OpenGL调试输出"
 
-#: src/libslic3r/PrintConfig.cpp:9755
+#: src/libslic3r/PrintConfig.cpp:9757
 msgid "Activate OpenGL debug output on graphic cards which support it (OpenGL 4.3 or higher)"
 msgstr "在支持的显卡上激活 OpenGL 调试输出（OpenGL 4.3 或更高版本）"
 
-#: src/libslic3r/PrintConfig.cpp:9761
+#: src/libslic3r/PrintConfig.cpp:9763
 msgid "Single instance mode"
 msgstr "单实例模式"
 
-#: src/libslic3r/PrintConfig.cpp:9762
+#: src/libslic3r/PrintConfig.cpp:9764
 msgid ""
 "If enabled, the command line arguments are sent to an existing instance of GUI ApiumSlicer, or an "
 "existing ApiumSlicer window is activated. Overrides the \"single_instance\" configuration value "
@@ -9628,29 +9628,29 @@ msgstr ""
 "启用后，命令行参数会发送到现有的 ApiumSlicer 图形界面实例，或者激活现有的 ApiumSlicer 窗口。此设置"
 "会覆盖应用程序首选项中的“single_instance”配置值。"
 
-#: src/libslic3r/PrintConfig.cpp:9767
+#: src/libslic3r/PrintConfig.cpp:9769
 msgid "Delete files after loading"
 msgstr "加载后删除文件"
 
-#: src/libslic3r/PrintConfig.cpp:9768
+#: src/libslic3r/PrintConfig.cpp:9770
 msgid "Delete files after loading."
 msgstr "加载后删除文件。"
 
-#: src/libslic3r/PrintConfig.cpp:9772
+#: src/libslic3r/PrintConfig.cpp:9774
 msgid "Render with a software renderer"
 msgstr "使用软件渲染器渲染"
 
-#: src/libslic3r/PrintConfig.cpp:9773
+#: src/libslic3r/PrintConfig.cpp:9775
 msgid ""
 "Render with a software renderer. The bundled MESA software renderer is loaded instead of the "
 "default OpenGL driver."
 msgstr "使用软件渲染器进行渲染。加载捆绑的 MESA 软件呈现器,而不是默认的 OpenGL 驱动程序。"
 
-#: src/libslic3r/PrintConfig.cpp:9801
+#: src/libslic3r/PrintConfig.cpp:9803
 msgid "Current z-hop"
 msgstr "当前 Z 抬升"
 
-#: src/libslic3r/PrintConfig.cpp:9802
+#: src/libslic3r/PrintConfig.cpp:9804
 msgid "Contains z-hop present at the beginning of the custom G-code block."
 msgstr "包含自定义 G-code 块开始时已有的 Z 抬升。"
 
@@ -9658,7 +9658,7 @@ msgstr "包含自定义 G-code 块开始时已有的 Z 抬升。"
 msgid "Position"
 msgstr "位置"
 
-#: src/libslic3r/PrintConfig.cpp:9811
+#: src/libslic3r/PrintConfig.cpp:9813
 msgid ""
 "Position of the extruder at the beginning of the custom G-code block. If the custom G-code "
 "travels somewhere else, it should write to this variable so ApiumSlicer knows where it travels "
@@ -9667,11 +9667,11 @@ msgstr ""
 "自定义 G-code 块开始时挤出机的位置。如果自定义 G-code 移动到其他位置，应写入此变量，以便 "
 "ApiumSlicer 恢复控制后知道从何处开始移动。"
 
-#: src/libslic3r/PrintConfig.cpp:9815 src/slic3r/GUI/Tab.cpp:6943
+#: src/libslic3r/PrintConfig.cpp:9817 src/slic3r/GUI/Tab.cpp:6950
 msgid "Retraction"
 msgstr "回抽"
 
-#: src/libslic3r/PrintConfig.cpp:9816
+#: src/libslic3r/PrintConfig.cpp:9818
 msgid ""
 "Retraction state at the beginning of the custom G-code block. If the custom G-code moves the "
 "extruder axis, it should write to this variable so ApiumSlicer deretracts correctly when it gets "
@@ -9680,233 +9680,233 @@ msgstr ""
 "自定义 G-code 块开始时的回抽状态。如果自定义 G-code 移动了挤出机轴，应写入此变量，以便 "
 "ApiumSlicer 恢复控制后正确执行回抽恢复。"
 
-#: src/libslic3r/PrintConfig.cpp:9820
+#: src/libslic3r/PrintConfig.cpp:9822
 msgid "Extra deretraction"
 msgstr "额外回抽恢复"
 
-#: src/libslic3r/PrintConfig.cpp:9821
+#: src/libslic3r/PrintConfig.cpp:9823
 msgid "Currently planned extra extruder priming after deretraction."
 msgstr "当前计划在回抽恢复后额外进行的挤出机预充量。"
 
-#: src/libslic3r/PrintConfig.cpp:9824
+#: src/libslic3r/PrintConfig.cpp:9826
 msgid "Absolute E position"
 msgstr "绝对 E 位置"
 
-#: src/libslic3r/PrintConfig.cpp:9825
+#: src/libslic3r/PrintConfig.cpp:9827
 msgid "Current position of the extruder axis. Only used with absolute extruder addressing."
 msgstr "挤出机轴的当前位置。仅与绝对式挤出机寻址一起使用。"
 
-#: src/libslic3r/PrintConfig.cpp:9833 src/slic3r/GUI/Tab.cpp:2666 src/slic3r/GUI/Tab.cpp:2942
+#: src/libslic3r/PrintConfig.cpp:9835 src/slic3r/GUI/Tab.cpp:2666 src/slic3r/GUI/Tab.cpp:2942
 msgid "Current extruder"
 msgstr "当前挤出机"
 
-#: src/libslic3r/PrintConfig.cpp:9834
+#: src/libslic3r/PrintConfig.cpp:9836
 msgid "Zero-based index of currently used extruder."
 msgstr "当前使用挤出机的索引编号。编号从零开始。"
 
-#: src/libslic3r/PrintConfig.cpp:9837
+#: src/libslic3r/PrintConfig.cpp:9839
 msgid "Current object index"
 msgstr "当前对象编号"
 
-#: src/libslic3r/PrintConfig.cpp:9838
+#: src/libslic3r/PrintConfig.cpp:9840
 msgid "Specific for sequential printing. Zero-based index of currently printed object."
 msgstr "专门用于顺序打印。当前打印对象的索引编号，编号从零开始。"
 
-#: src/libslic3r/PrintConfig.cpp:9841
+#: src/libslic3r/PrintConfig.cpp:9843
 msgid "Has single extruder MM priming"
 msgstr "单挤出机多材料预挤出"
 
-#: src/libslic3r/PrintConfig.cpp:9842
+#: src/libslic3r/PrintConfig.cpp:9844
 msgid "Are the extra multi-material priming regions used in this print?"
 msgstr "此打印中是否使用额外的多材料预注区域？"
 
-#: src/libslic3r/PrintConfig.cpp:9845
+#: src/libslic3r/PrintConfig.cpp:9847
 msgid "Has wipe tower"
 msgstr "有擦拭塔"
 
-#: src/libslic3r/PrintConfig.cpp:9846
+#: src/libslic3r/PrintConfig.cpp:9848
 msgid "Whether or not wipe tower is being generated in the print."
 msgstr "打印中是否生成擦拭塔。"
 
-#: src/libslic3r/PrintConfig.cpp:9849
+#: src/libslic3r/PrintConfig.cpp:9851
 msgid "Initial extruder"
 msgstr "初始挤出机"
 
-#: src/libslic3r/PrintConfig.cpp:9850
+#: src/libslic3r/PrintConfig.cpp:9852
 msgid "Zero-based index of the first extruder used in the print. Same as initial_tool."
 msgstr "打印中使用的第一个挤出机的从零开始的索引。与初始工具相同。"
 
 #. TRN: Meaning 'filament type of the initial filament'
-#: src/libslic3r/PrintConfig.cpp:9854
+#: src/libslic3r/PrintConfig.cpp:9856
 msgid "Initial filament type"
 msgstr "初始耗材类型"
 
-#: src/libslic3r/PrintConfig.cpp:9855
+#: src/libslic3r/PrintConfig.cpp:9857
 msgid "String containing filament type of the first used extruder."
 msgstr "包含第一个所用挤出机耗材类型的字符串。"
 
-#: src/libslic3r/PrintConfig.cpp:9858
+#: src/libslic3r/PrintConfig.cpp:9860
 msgid "Initial tool"
 msgstr "初始工具"
 
-#: src/libslic3r/PrintConfig.cpp:9859
+#: src/libslic3r/PrintConfig.cpp:9861
 msgid "Zero-based index of the first extruder used in the print. Same as initial_extruder."
 msgstr "打印中使用的第一个挤出机的从零开始的索引。与 initial_extruder 相同。"
 
-#: src/libslic3r/PrintConfig.cpp:9862
+#: src/libslic3r/PrintConfig.cpp:9864
 msgid "Is extruder used?"
 msgstr "挤出机是否启用？"
 
-#: src/libslic3r/PrintConfig.cpp:9863
+#: src/libslic3r/PrintConfig.cpp:9865
 msgid "Vector of booleans stating whether a given extruder is used in the print."
 msgstr "布尔值向量，说明打印中是否使用给定的挤出机。"
 
-#: src/libslic3r/PrintConfig.cpp:9871
+#: src/libslic3r/PrintConfig.cpp:9873
 msgid "Volume per extruder"
 msgstr "各挤出机的体积"
 
-#: src/libslic3r/PrintConfig.cpp:9872
+#: src/libslic3r/PrintConfig.cpp:9874
 msgid "Total filament volume extruded per extruder during the entire print."
 msgstr "整个打印过程中每个挤出机挤出的总耗材体积"
 
-#: src/libslic3r/PrintConfig.cpp:9875 src/libslic3r/PrintConfig.cpp:9883
+#: src/libslic3r/PrintConfig.cpp:9877 src/libslic3r/PrintConfig.cpp:9885
 msgid "Print time (normal mode)"
 msgstr "打印耗时（正常模式）"
 
-#: src/libslic3r/PrintConfig.cpp:9876
+#: src/libslic3r/PrintConfig.cpp:9878
 msgid ""
 "Estimated print time when printed in normal mode (i.e. not in silent mode). Same as print_time."
 msgstr "在普通模式（即非静音模式）下打印时的预计打印耗时。与“打印耗时”类似。"
 
-#: src/libslic3r/PrintConfig.cpp:9879
+#: src/libslic3r/PrintConfig.cpp:9881
 msgid "Number of printing extruders"
 msgstr "打印挤出机数量"
 
-#: src/libslic3r/PrintConfig.cpp:9880
+#: src/libslic3r/PrintConfig.cpp:9882
 msgid "Number of extruders used during the print."
 msgstr "打印期间使用的挤出机数量。"
 
-#: src/libslic3r/PrintConfig.cpp:9884
+#: src/libslic3r/PrintConfig.cpp:9886
 msgid ""
 "Estimated print time when printed in normal mode (i.e. not in silent mode). Same as "
 "normal_print_time."
 msgstr "在正常模式（即非静音模式）下打印时的预计打印耗时。与“普通打印耗时”类似。"
 
-#: src/libslic3r/PrintConfig.cpp:9887
+#: src/libslic3r/PrintConfig.cpp:9889
 msgid "Used filament types"
 msgstr "所用耗材类型"
 
-#: src/libslic3r/PrintConfig.cpp:9888
+#: src/libslic3r/PrintConfig.cpp:9890
 msgid "Comma-separated list of all filament types used during the print."
 msgstr "打印期间使用的所有耗材类型，以逗号分隔。"
 
-#: src/libslic3r/PrintConfig.cpp:9891
+#: src/libslic3r/PrintConfig.cpp:9893
 msgid "Print time (silent mode)"
 msgstr "打印耗时（静音模式）"
 
-#: src/libslic3r/PrintConfig.cpp:9892
+#: src/libslic3r/PrintConfig.cpp:9894
 msgid "Estimated print time when printed in silent mode."
 msgstr "在静音模式下打印时的预计打印耗时。"
 
-#: src/libslic3r/PrintConfig.cpp:9895
+#: src/libslic3r/PrintConfig.cpp:9897
 msgid "Total cost"
 msgstr "总成本"
 
-#: src/libslic3r/PrintConfig.cpp:9896
+#: src/libslic3r/PrintConfig.cpp:9898
 msgid "Total cost of all material used in the print. Calculated from cost in Filament Settings."
 msgstr "打印中使用的所有材料的总成本。根据“耗材设置”中的成本计算。"
 
-#: src/libslic3r/PrintConfig.cpp:9899 src/libslic3r/PrintConfig.cpp:9927
+#: src/libslic3r/PrintConfig.cpp:9901 src/libslic3r/PrintConfig.cpp:9929
 msgid "Total weight"
 msgstr "总重量"
 
-#: src/libslic3r/PrintConfig.cpp:9900 src/libslic3r/PrintConfig.cpp:9928
+#: src/libslic3r/PrintConfig.cpp:9902 src/libslic3r/PrintConfig.cpp:9930
 msgid "Total weight of the print. Calculated from density in Filament Settings."
 msgstr "打印件总重量。根据“耗材设置”中的密度计算。"
 
-#: src/libslic3r/PrintConfig.cpp:9903
+#: src/libslic3r/PrintConfig.cpp:9905
 msgid "Total wipe tower cost"
 msgstr "擦拭塔总成本"
 
-#: src/libslic3r/PrintConfig.cpp:9904
+#: src/libslic3r/PrintConfig.cpp:9906
 msgid ""
 "Total cost of the material wasted on the wipe tower. Calculated from cost in Filament Settings."
 msgstr "擦料塔上浪费材料的总成本。根据“耗材设置”中的成本计算。"
 
-#: src/libslic3r/PrintConfig.cpp:9907
+#: src/libslic3r/PrintConfig.cpp:9909
 msgid "Wipe tower volume"
 msgstr "擦拭塔体积"
 
-#: src/libslic3r/PrintConfig.cpp:9908
+#: src/libslic3r/PrintConfig.cpp:9910
 msgid "Total filament volume extruded on the wipe tower."
 msgstr "擦拭塔上已挤出耗材的总体积。"
 
-#: src/libslic3r/PrintConfig.cpp:9911 src/slic3r/GUI/GCodeViewer.cpp:4362
+#: src/libslic3r/PrintConfig.cpp:9913 src/slic3r/GUI/GCodeViewer.cpp:4362
 #: src/slic3r/GUI/GCodeViewer.cpp:4402 src/slic3r/GUI/GCodeViewer.cpp:4506
 #: src/slic3r/GUI/GCodeViewer.cpp:4508 src/slic3r/GUI/GCodeViewer.cpp:4846
 #: src/slic3r/GUI/GCodeViewer.cpp:4852
 msgid "Used filament"
 msgstr "消耗耗材"
 
-#: src/libslic3r/PrintConfig.cpp:9912
+#: src/libslic3r/PrintConfig.cpp:9914
 msgid "Total length of filament used in the print."
 msgstr "打印中使用的耗材的总长度。"
 
-#: src/libslic3r/PrintConfig.cpp:9915
+#: src/libslic3r/PrintConfig.cpp:9917
 msgid "Total number of toolchanges"
 msgstr "换刀总次数"
 
-#: src/libslic3r/PrintConfig.cpp:9916
+#: src/libslic3r/PrintConfig.cpp:9918
 msgid "Number of toolchanges during the print."
 msgstr "打印期间的换刀次数。"
 
-#: src/libslic3r/PrintConfig.cpp:9919
+#: src/libslic3r/PrintConfig.cpp:9921
 msgid "Total volume"
 msgstr "总体积"
 
-#: src/libslic3r/PrintConfig.cpp:9920
+#: src/libslic3r/PrintConfig.cpp:9922
 msgid "Total volume of filament used during the entire print."
 msgstr "整个打印过程中使用的耗材总体积。"
 
-#: src/libslic3r/PrintConfig.cpp:9923
+#: src/libslic3r/PrintConfig.cpp:9925
 msgid "Weight per extruder"
 msgstr "各挤出机的重量"
 
-#: src/libslic3r/PrintConfig.cpp:9924
+#: src/libslic3r/PrintConfig.cpp:9926
 msgid ""
 "Weight per extruder extruded during the entire print. Calculated from density in Filament "
 "Settings."
 msgstr "整个打印期间各挤出机挤出的重量。根据“耗材设置”中的密度计算。"
 
-#: src/libslic3r/PrintConfig.cpp:9931
+#: src/libslic3r/PrintConfig.cpp:9933
 msgid "Total layer count"
 msgstr "总层数"
 
-#: src/libslic3r/PrintConfig.cpp:9932
+#: src/libslic3r/PrintConfig.cpp:9934
 msgid "Number of layers in the entire print."
 msgstr "整个打印中的层数量。"
 
-#: src/libslic3r/PrintConfig.cpp:9940
+#: src/libslic3r/PrintConfig.cpp:9942
 msgid "Number of objects"
 msgstr "对象数量"
 
-#: src/libslic3r/PrintConfig.cpp:9941
+#: src/libslic3r/PrintConfig.cpp:9943
 msgid "Total number of objects in the print."
 msgstr "打印中的对象总数。"
 
-#: src/libslic3r/PrintConfig.cpp:9944
+#: src/libslic3r/PrintConfig.cpp:9946
 msgid "Number of instances"
 msgstr "实例数量"
 
-#: src/libslic3r/PrintConfig.cpp:9945
+#: src/libslic3r/PrintConfig.cpp:9947
 msgid "Total number of object instances in the print, summed over all objects."
 msgstr "打印中所有对象实例的总数，所有对象相加。"
 
-#: src/libslic3r/PrintConfig.cpp:9948
+#: src/libslic3r/PrintConfig.cpp:9950
 msgid "Scale per object"
 msgstr "每个对象的缩放"
 
-#: src/libslic3r/PrintConfig.cpp:9949
+#: src/libslic3r/PrintConfig.cpp:9951
 msgid ""
 "Contains a string with the information about what scaling was applied to the individual objects. "
 "Indexing of the objects is zero-based (first object has index 0).\n"
@@ -9916,229 +9916,229 @@ msgstr ""
 "为 0）。\n"
 "示例：“x:100% y:50% z:100%”。"
 
-#: src/libslic3r/PrintConfig.cpp:9954
+#: src/libslic3r/PrintConfig.cpp:9956
 msgid "Input filename without extension"
 msgstr "输入文件名（无扩展名）"
 
-#: src/libslic3r/PrintConfig.cpp:9955
+#: src/libslic3r/PrintConfig.cpp:9957
 msgid "Source filename of the first object, without extension."
 msgstr "第一个对象的源文件名，无扩展名。"
 
-#: src/libslic3r/PrintConfig.cpp:9962
+#: src/libslic3r/PrintConfig.cpp:9964
 msgid "The vector has two elements: x and y coordinate of the point. Values in mm."
 msgstr "该向量包含两个元素：点的 x 和 y 坐标。值以毫米为单位。"
 
-#: src/libslic3r/PrintConfig.cpp:9963
+#: src/libslic3r/PrintConfig.cpp:9965
 msgid "The vector has two elements: x and y dimension of the bounding box. Values in mm."
 msgstr "该向量包含两个元素：边界框的 x 和 y 尺寸。值以毫米为单位。"
 
-#: src/libslic3r/PrintConfig.cpp:9966
+#: src/libslic3r/PrintConfig.cpp:9968
 msgid "First layer convex hull"
 msgstr "首层凸包"
 
-#: src/libslic3r/PrintConfig.cpp:9967
+#: src/libslic3r/PrintConfig.cpp:9969
 msgid ""
 "Vector of points of the first layer convex hull. Each element has the following format: '[x, y]' "
 "(x and y are floating-point numbers in mm)."
 msgstr "第一层凸包的点向量。每个元素的格式如下：“[x, y]”（x 和 y 是以毫米为单位的浮点数）。"
 
-#: src/libslic3r/PrintConfig.cpp:9971
+#: src/libslic3r/PrintConfig.cpp:9973
 msgid "Bottom-left corner of first layer bounding box"
 msgstr "第一层边界框的左下角"
 
-#: src/libslic3r/PrintConfig.cpp:9975
+#: src/libslic3r/PrintConfig.cpp:9977
 msgid "Top-right corner of first layer bounding box"
 msgstr "第一层边界框的右上角"
 
-#: src/libslic3r/PrintConfig.cpp:9979
+#: src/libslic3r/PrintConfig.cpp:9981
 msgid "Size of the first layer bounding box"
 msgstr "第一层边界框"
 
-#: src/libslic3r/PrintConfig.cpp:9983
+#: src/libslic3r/PrintConfig.cpp:9985
 msgid "Bottom-left corner of print bed bounding box"
 msgstr "热床边界框的左下角"
 
-#: src/libslic3r/PrintConfig.cpp:9987
+#: src/libslic3r/PrintConfig.cpp:9989
 msgid "Top-right corner of print bed bounding box"
 msgstr "热床边界框的右上角"
 
-#: src/libslic3r/PrintConfig.cpp:9991
+#: src/libslic3r/PrintConfig.cpp:9993
 msgid "Size of the print bed bounding box"
 msgstr "热床边界框"
 
-#: src/libslic3r/PrintConfig.cpp:10000
+#: src/libslic3r/PrintConfig.cpp:10002
 msgid "Timestamp"
 msgstr "时间戳"
 
-#: src/libslic3r/PrintConfig.cpp:10001
+#: src/libslic3r/PrintConfig.cpp:10003
 msgid "String containing current time in yyyyMMdd-hhmmss format."
 msgstr "包含当前时间的字符串，格式为yyyyMMdd-hhmmss。"
 
-#: src/libslic3r/PrintConfig.cpp:10004
+#: src/libslic3r/PrintConfig.cpp:10006
 msgid "Year"
 msgstr "年"
 
-#: src/libslic3r/PrintConfig.cpp:10007
+#: src/libslic3r/PrintConfig.cpp:10009
 msgid "Month"
 msgstr "月"
 
-#: src/libslic3r/PrintConfig.cpp:10010
+#: src/libslic3r/PrintConfig.cpp:10012
 msgid "Day"
 msgstr "天"
 
-#: src/libslic3r/PrintConfig.cpp:10013
+#: src/libslic3r/PrintConfig.cpp:10015
 msgid "Hour"
 msgstr "时"
 
-#: src/libslic3r/PrintConfig.cpp:10016
+#: src/libslic3r/PrintConfig.cpp:10018
 msgid "Minute"
 msgstr "分"
 
-#: src/libslic3r/PrintConfig.cpp:10019
+#: src/libslic3r/PrintConfig.cpp:10021
 msgid "Second"
 msgstr "秒"
 
-#: src/libslic3r/PrintConfig.cpp:10027
+#: src/libslic3r/PrintConfig.cpp:10029
 msgid "Number of extruders"
 msgstr "挤出机数量"
 
-#: src/libslic3r/PrintConfig.cpp:10028
+#: src/libslic3r/PrintConfig.cpp:10030
 msgid "Total number of extruders, regardless of whether they are used in the current print."
 msgstr "挤出机总数，无论当前打印中是否使用它们。"
 
-#: src/libslic3r/PrintConfig.cpp:10031
+#: src/libslic3r/PrintConfig.cpp:10033
 msgid "Print preset name"
 msgstr "打印预设名称"
 
-#: src/libslic3r/PrintConfig.cpp:10032
+#: src/libslic3r/PrintConfig.cpp:10034
 msgid "Name of the print preset used for slicing."
 msgstr "用于切片的打印预设的名称。"
 
-#: src/libslic3r/PrintConfig.cpp:10035
+#: src/libslic3r/PrintConfig.cpp:10037
 msgid "Filament preset name"
 msgstr "耗材预设名称"
 
-#: src/libslic3r/PrintConfig.cpp:10036
+#: src/libslic3r/PrintConfig.cpp:10038
 msgid ""
 "Names of the filament presets used for slicing. The variable is a vector containing one name for "
 "each extruder."
 msgstr "用于切片的耗材预设的名称。该变量是一个向量，包含每个挤出机的名称。"
 
-#: src/libslic3r/PrintConfig.cpp:10040
+#: src/libslic3r/PrintConfig.cpp:10042
 msgid "Printer preset name"
 msgstr "打印机预设名称"
 
-#: src/libslic3r/PrintConfig.cpp:10041
+#: src/libslic3r/PrintConfig.cpp:10043
 msgid "Name of the printer preset used for slicing."
 msgstr "用于切片的打印机预设的名称。"
 
-#: src/libslic3r/PrintConfig.cpp:10044
+#: src/libslic3r/PrintConfig.cpp:10046
 msgid "Physical printer name"
 msgstr "实际打印件名称"
 
-#: src/libslic3r/PrintConfig.cpp:10045
+#: src/libslic3r/PrintConfig.cpp:10047
 msgid "Name of the physical printer used for slicing."
 msgstr "用于切片的，实际的打印机的名字。"
 
-#: src/libslic3r/PrintConfig.cpp:10048
+#: src/libslic3r/PrintConfig.cpp:10050
 msgid "Project version tag"
 msgstr "项目版本标签"
 
-#: src/libslic3r/PrintConfig.cpp:10049
+#: src/libslic3r/PrintConfig.cpp:10051
 msgid "Active project version tag for versioned projects (for example: \"_v02\")."
 msgstr "版本化项目当前启用的项目版本标签（例如：“_v02”）。"
 
-#: src/libslic3r/PrintConfig.cpp:10052
+#: src/libslic3r/PrintConfig.cpp:10054
 msgid "Versioning user name"
 msgstr "版本控制用户名"
 
-#: src/libslic3r/PrintConfig.cpp:10053
+#: src/libslic3r/PrintConfig.cpp:10055
 msgid "Author name used by project versioning."
 msgstr "项目版本控制使用的作者姓名。"
 
-#: src/libslic3r/PrintConfig.cpp:10056
+#: src/libslic3r/PrintConfig.cpp:10058
 msgid "Versioning user email"
 msgstr "版本控制用户邮箱"
 
-#: src/libslic3r/PrintConfig.cpp:10057
+#: src/libslic3r/PrintConfig.cpp:10059
 msgid "Author email used by project versioning."
 msgstr "项目版本控制使用的作者邮箱。"
 
-#: src/libslic3r/PrintConfig.cpp:10060
+#: src/libslic3r/PrintConfig.cpp:10062
 msgid "Versioning user initials"
 msgstr "版本控制用户姓名首字母"
 
-#: src/libslic3r/PrintConfig.cpp:10061
+#: src/libslic3r/PrintConfig.cpp:10063
 msgid "Initials derived from the versioning user name."
 msgstr "从版本控制用户名生成的姓名首字母。"
 
-#: src/libslic3r/PrintConfig.cpp:10086
+#: src/libslic3r/PrintConfig.cpp:10088
 msgid "Layer number"
 msgstr "层编号"
 
-#: src/libslic3r/PrintConfig.cpp:10087
+#: src/libslic3r/PrintConfig.cpp:10089
 msgid "Zero-based index of the current layer (i.e. first layer is number 0)."
 msgstr "当前层从零开始的索引（即第一层编号为 0）。"
 
-#: src/libslic3r/PrintConfig.cpp:10090
+#: src/libslic3r/PrintConfig.cpp:10092
 msgid "Layer Z"
 msgstr "层的 Z 坐标"
 
-#: src/libslic3r/PrintConfig.cpp:10091
+#: src/libslic3r/PrintConfig.cpp:10093
 msgid "Height of the current layer above the print bed, measured to the top of the layer."
 msgstr "打印床上方当前层的高度，测量到层的顶部。"
 
-#: src/libslic3r/PrintConfig.cpp:10094
+#: src/libslic3r/PrintConfig.cpp:10096
 msgid "Maximal layer Z"
 msgstr "最顶层 Z 坐标"
 
-#: src/libslic3r/PrintConfig.cpp:10095
+#: src/libslic3r/PrintConfig.cpp:10097
 msgid "Height of the last layer above the print bed."
 msgstr "最顶层相对打印板高度"
 
-#: src/libslic3r/PrintConfig.cpp:10098
+#: src/libslic3r/PrintConfig.cpp:10100
 msgid "Current extruder index"
 msgstr "当前挤出机索引"
 
-#: src/libslic3r/PrintConfig.cpp:10099
+#: src/libslic3r/PrintConfig.cpp:10101
 msgid "Zero-based index of currently used extruder (i.e. first extruder has index 0)."
 msgstr "当前所用挤出机从零开始的索引（即第一个挤出机索引为 0）。"
 
-#: src/libslic3r/PrintConfig.cpp:10102
+#: src/libslic3r/PrintConfig.cpp:10104
 msgid "Previous extruder"
 msgstr "上一个挤出机"
 
-#: src/libslic3r/PrintConfig.cpp:10103
+#: src/libslic3r/PrintConfig.cpp:10105
 msgid ""
 "Index of the extruder that is being unloaded. The index is zero based (first extruder has index "
 "0)."
 msgstr "正在卸载的挤出机索引。索引从零开始（第一个挤出机索引为 0）。"
 
-#: src/libslic3r/PrintConfig.cpp:10106
+#: src/libslic3r/PrintConfig.cpp:10108
 msgid "Next extruder"
 msgstr "下一个挤出机"
 
-#: src/libslic3r/PrintConfig.cpp:10107
+#: src/libslic3r/PrintConfig.cpp:10109
 msgid ""
 "Index of the extruder that is being loaded. The index is zero based (first extruder has index 0)."
 msgstr "正在装载的挤出机索引。索引从零开始（第一个挤出机索引为 0）。"
 
-#: src/libslic3r/PrintConfig.cpp:10110
+#: src/libslic3r/PrintConfig.cpp:10112
 msgid "Toolchange Z"
 msgstr "换刀 Z 高度"
 
-#: src/libslic3r/PrintConfig.cpp:10111
+#: src/libslic3r/PrintConfig.cpp:10113
 msgid ""
 "Height above the print bed when the toolchange takes place. Usually the same as layer_z, but can "
 "be different."
 msgstr "换刀时距打印床的高度。通常与 layer_z 相同，但也可能不同。"
 
 #. TRN: This is a label in custom g-code editor dialog, belonging to color_change_extruder. Denoted index of the extruder for which color change is performed.
-#: src/libslic3r/PrintConfig.cpp:10115
+#: src/libslic3r/PrintConfig.cpp:10117
 msgid "Color change extruder"
 msgstr "换色挤出机"
 
-#: src/libslic3r/PrintConfig.cpp:10116
+#: src/libslic3r/PrintConfig.cpp:10118
 msgid ""
 "Index of the extruder for which color change will be performed. The index is zero based (first "
 "extruder has index 0)."
@@ -10322,7 +10322,7 @@ msgstr "信息："
 
 #: src/libslic3r/SlicingNotification.cpp:22 src/slic3r/GUI/NotificationManager.cpp:2292
 #: src/slic3r/GUI/NotificationManager.cpp:2300 src/slic3r/GUI/NotificationManager.cpp:2311
-#: src/slic3r/GUI/Plater.cpp:2899
+#: src/slic3r/GUI/Plater.cpp:2905
 msgid "WARNING:"
 msgstr "警告:"
 
@@ -10979,7 +10979,7 @@ msgstr "内部名称"
 #: src/slic3r/GUI/AdvancedProfileCompareDialog.cpp:1869
 #: src/slic3r/GUI/AdvancedProfileCompareDialog.cpp:1875
 #: src/slic3r/GUI/AdvancedProfileCompareDialog.cpp:1885 src/slic3r/GUI/GLCanvas3D.cpp:9177
-#: src/slic3r/GUI/Plater.cpp:3235 src/slic3r/GUI/Plater.cpp:4427
+#: src/slic3r/GUI/Plater.cpp:3241 src/slic3r/GUI/Plater.cpp:4433
 msgid "Invalid data"
 msgstr "无效数据"
 
@@ -11915,7 +11915,7 @@ msgid "Chosen directory for downloads does not exist."
 msgstr "选择的下载目录不存在。"
 
 #: src/slic3r/GUI/ConfigWizard.cpp:2026 src/slic3r/GUI/GUI_Factories.cpp:1018
-#: src/slic3r/GUI/Plater.cpp:3678
+#: src/slic3r/GUI/Plater.cpp:3684
 msgid "Reload from disk"
 msgstr "从磁盘重新加载"
 
@@ -12076,7 +12076,7 @@ msgstr[0] ""
 msgid "Firmware Type"
 msgstr "固件类型"
 
-#: src/slic3r/GUI/ConfigWizard.cpp:2379 src/slic3r/GUI/Tab.cpp:5914
+#: src/slic3r/GUI/ConfigWizard.cpp:2379 src/slic3r/GUI/Tab.cpp:5915
 msgid "Firmware"
 msgstr "固件"
 
@@ -12948,7 +12948,7 @@ msgstr "编辑限制区域"
 #: src/slic3r/GUI/ExtraRenderers.cpp:65 src/slic3r/GUI/GCodeViewer.cpp:3967
 #: src/slic3r/GUI/GCodeViewer.cpp:3975 src/slic3r/GUI/GUI_Factories.cpp:1381
 #: src/slic3r/GUI/Gizmos/GLGizmoSVG.cpp:2813 src/slic3r/GUI/Tab.cpp:460 src/slic3r/GUI/Tab.cpp:485
-#: src/slic3r/GUI/Tab.cpp:6450
+#: src/slic3r/GUI/Tab.cpp:6451
 msgid "Mirror"
 msgstr "镜像"
 
@@ -14052,7 +14052,7 @@ msgstr "打开 ASCII G-code 文件以进行编辑。"
 msgid "Search"
 msgstr "搜索"
 
-#: src/slic3r/GUI/GCodeEditor.cpp:391 src/slic3r/GUI/Tab.cpp:8675
+#: src/slic3r/GUI/GCodeEditor.cpp:391 src/slic3r/GUI/Tab.cpp:8682
 msgid "Replace with"
 msgstr "替换为"
 
@@ -14837,13 +14837,13 @@ msgid "Add..."
 msgstr "添加..."
 
 #: src/slic3r/GUI/GLCanvas3D.cpp:7437 src/slic3r/GUI/KBShortcutsDialog.cpp:110
-#: src/slic3r/GUI/Plater.cpp:6997 src/slic3r/GUI/Tab.cpp:8916
+#: src/slic3r/GUI/Plater.cpp:7003 src/slic3r/GUI/Tab.cpp:8923
 msgid "Delete all"
 msgstr "全部删除"
 
 #: src/slic3r/GUI/GLCanvas3D.cpp:7469 src/slic3r/GUI/Gizmos/GLGizmoCreatePattern.cpp:37
 #: src/slic3r/GUI/Gizmos/GLGizmoCreatePattern.cpp:492 src/slic3r/GUI/KBShortcutsDialog.cpp:148
-#: src/slic3r/GUI/Plater.cpp:7115
+#: src/slic3r/GUI/Plater.cpp:7121
 msgid "Create Pattern"
 msgstr "创建阵列"
 
@@ -14903,9 +14903,9 @@ msgstr "下一个重做操作： %1%"
 msgid "Unsliced bed"
 msgstr "未切片的打印床"
 
-#: src/slic3r/GUI/GLCanvas3D.cpp:9174 src/slic3r/GUI/Plater.cpp:3278 src/slic3r/GUI/Plater.cpp:8335
-#: src/slic3r/GUI/Plater.cpp:8337 src/slic3r/GUI/Plater.cpp:8365 src/slic3r/GUI/Plater.cpp:8379
-#: src/slic3r/GUI/Tab.cpp:2838 src/slic3r/GUI/Tab.cpp:9996
+#: src/slic3r/GUI/GLCanvas3D.cpp:9174 src/slic3r/GUI/Plater.cpp:3284 src/slic3r/GUI/Plater.cpp:8341
+#: src/slic3r/GUI/Plater.cpp:8343 src/slic3r/GUI/Plater.cpp:8371 src/slic3r/GUI/Plater.cpp:8385
+#: src/slic3r/GUI/Tab.cpp:2838 src/slic3r/GUI/Tab.cpp:10003
 msgid "Slicing"
 msgstr "切片"
 
@@ -15054,9 +15054,9 @@ msgstr "Snap 连接不能替代常规 Linux 设备权限和 udev 权限。"
 #: src/slic3r/GUI/Gizmos/GLGizmoEmboss.cpp:2988 src/slic3r/GUI/Gizmos/GLGizmoFdmSupports.cpp:556
 #: src/slic3r/GUI/Gizmos/GLGizmoFdmSupports.cpp:564 src/slic3r/GUI/Gizmos/GLGizmoFdmSupports.cpp:584
 #: src/slic3r/GUI/PhysicalPrinterDialog.cpp:937 src/slic3r/GUI/PhysicalPrinterDialog.cpp:956
-#: src/slic3r/GUI/PhysicalPrinterDialog.cpp:986 src/slic3r/GUI/Plater.cpp:6015
-#: src/slic3r/GUI/Plater.cpp:6023 src/slic3r/GUI/Plater.cpp:6093 src/slic3r/GUI/Plater.cpp:6101
-#: src/slic3r/GUI/Plater.cpp:8943 src/slic3r/GUI/WifiConfigDialog.cpp:256
+#: src/slic3r/GUI/PhysicalPrinterDialog.cpp:986 src/slic3r/GUI/Plater.cpp:6021
+#: src/slic3r/GUI/Plater.cpp:6029 src/slic3r/GUI/Plater.cpp:6099 src/slic3r/GUI/Plater.cpp:6107
+#: src/slic3r/GUI/Plater.cpp:8949 src/slic3r/GUI/WifiConfigDialog.cpp:256
 #: src/slic3r/GUI/WipeTowerDialog.cpp:70 src/slic3r/Utils/PresetUpdaterWrapper.cpp:60
 msgid "Warning"
 msgstr "警告"
@@ -15271,7 +15271,7 @@ msgstr ""
 "G-code 导出、发送和上传已禁用。\n"
 "请升级到完整版以导出 G-code。"
 
-#: src/slic3r/GUI/GUI_App.cpp:912 src/slic3r/GUI/Plater.cpp:7626
+#: src/slic3r/GUI/GUI_App.cpp:912 src/slic3r/GUI/Plater.cpp:7632
 msgid "Preview mode"
 msgstr "预览模式"
 
@@ -16080,7 +16080,7 @@ msgstr "输出为STL/OBJ"
 msgid "Reload the selected volumes from disk"
 msgstr "从磁盘重新加载所选卷"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1025 src/slic3r/GUI/Plater.cpp:3548
+#: src/slic3r/GUI/GUI_Factories.cpp:1025 src/slic3r/GUI/Plater.cpp:3554
 msgid "Replace model"
 msgstr "替换模型"
 
@@ -16136,19 +16136,19 @@ msgstr "移动到中心"
 msgid "Move selected objects to bed center"
 msgstr "将选中的对象移动到打印床中心"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1327 src/slic3r/GUI/Plater.cpp:7393
+#: src/slic3r/GUI/GUI_Factories.cpp:1327 src/slic3r/GUI/Plater.cpp:7399
 msgid "Convert from imperial units"
 msgstr "换算成英制单位"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1328 src/slic3r/GUI/Plater.cpp:7394
+#: src/slic3r/GUI/GUI_Factories.cpp:1328 src/slic3r/GUI/Plater.cpp:7400
 msgid "Revert conversion from imperial units"
 msgstr "恢复英制单位的换算"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1329 src/slic3r/GUI/Plater.cpp:7395
+#: src/slic3r/GUI/GUI_Factories.cpp:1329 src/slic3r/GUI/Plater.cpp:7401
 msgid "Convert from meters"
 msgstr "从米换算"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1330 src/slic3r/GUI/Plater.cpp:7395
+#: src/slic3r/GUI/GUI_Factories.cpp:1330 src/slic3r/GUI/Plater.cpp:7401
 msgid "Revert conversion from meters"
 msgstr "从仪表恢复转换"
 
@@ -16206,11 +16206,11 @@ msgid "Add Shape"
 msgstr "添加形状"
 
 #: src/slic3r/GUI/GUI_Factories.cpp:1501 src/slic3r/GUI/KBShortcutsDialog.cpp:166
-#: src/slic3r/GUI/ObjectClippingController.cpp:485 src/slic3r/GUI/Plater.cpp:4724
+#: src/slic3r/GUI/ObjectClippingController.cpp:485 src/slic3r/GUI/Plater.cpp:4730
 msgid "Clipping view"
 msgstr "裁剪视图"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1502 src/slic3r/GUI/Plater.cpp:4725
+#: src/slic3r/GUI/GUI_Factories.cpp:1502 src/slic3r/GUI/Plater.cpp:4731
 msgid "Clip the visible scene using this object as the range"
 msgstr "使用此对象作为范围裁剪可见场景"
 
@@ -16333,7 +16333,7 @@ msgid "Select target object"
 msgstr "选择目标对象"
 
 #: src/slic3r/GUI/GUI_ObjectList.cpp:546 src/slic3r/GUI/GUI_ObjectList.cpp:586
-#: src/slic3r/GUI/Plater.cpp:9751
+#: src/slic3r/GUI/Plater.cpp:9757
 msgid "Toolhead"
 msgstr "工具头"
 
@@ -19840,7 +19840,7 @@ msgstr "使用配置打开项目 AMF/3MF，清除模板"
 #: src/slic3r/GUI/KBShortcutsDialog.cpp:93 src/slic3r/GUI/MainFrame.cpp:2090
 #: src/slic3r/GUI/MainFrame.cpp:2257 src/slic3r/GUI/MainFrame.cpp:2353
 #: src/slic3r/GUI/MainFrame.cpp:2681 src/slic3r/GUI/MainFrame.cpp:2754
-#: src/slic3r/GUI/Plater.cpp:8142
+#: src/slic3r/GUI/Plater.cpp:8148
 msgid "Save project"
 msgstr "保存项目"
 
@@ -19860,7 +19860,7 @@ msgstr "导入配置文件 (.ini)"
 msgid "Load Config from ini/amf/a3d/3mf/gcode and merge"
 msgstr "从 ini/amf/3mf/gcode 加载配置并合并"
 
-#: src/slic3r/GUI/KBShortcutsDialog.cpp:102 src/slic3r/GUI/Plater.cpp:9550
+#: src/slic3r/GUI/KBShortcutsDialog.cpp:102 src/slic3r/GUI/Plater.cpp:9556
 msgid "Send G-code"
 msgstr "发送 G-Code"
 
@@ -19945,7 +19945,7 @@ msgstr "显示键盘快捷键列表"
 msgid "Commands"
 msgstr "命令"
 
-#: src/slic3r/GUI/KBShortcutsDialog.cpp:146 src/slic3r/GUI/Plater.cpp:9464
+#: src/slic3r/GUI/KBShortcutsDialog.cpp:146 src/slic3r/GUI/Plater.cpp:9470
 msgid "Arrange"
 msgstr "整理"
 
@@ -20240,8 +20240,8 @@ msgstr "显示/隐藏图例"
 msgid "Show/Hide G-code window"
 msgstr "显示/隐藏 G-Code 窗口"
 
-#: src/slic3r/GUI/KBShortcutsDialog.cpp:248 src/slic3r/GUI/Plater.cpp:4929
-#: src/slic3r/GUI/Tab.cpp:6817
+#: src/slic3r/GUI/KBShortcutsDialog.cpp:248 src/slic3r/GUI/Plater.cpp:4935
+#: src/slic3r/GUI/Tab.cpp:6824
 msgid "Preview"
 msgstr "预览"
 
@@ -22083,7 +22083,7 @@ msgid "Select G-code file to load settings from:"
 msgstr "选择用于加载设置的 G-code 文件:"
 
 #: src/slic3r/GUI/MainFrame.cpp:3923 src/slic3r/GUI/MainFrame.cpp:4078
-#: src/slic3r/GUI/Plater.cpp:6541
+#: src/slic3r/GUI/Plater.cpp:6547
 msgid "Import G-code settings"
 msgstr "导入 G-code 设置"
 
@@ -22124,7 +22124,7 @@ msgid ""
 msgstr "部分导出的打印机包含存储在系统密码库中的密码。是否以纯文本形式将密码包含在导出文件中？"
 
 #: src/slic3r/GUI/MainFrame.cpp:4182 src/slic3r/GUI/PhysicalPrinterDialog.cpp:221
-#: src/slic3r/GUI/Plater.cpp:8463 src/slic3r/GUI/UserAccountCommunication.cpp:129
+#: src/slic3r/GUI/Plater.cpp:8469 src/slic3r/GUI/UserAccountCommunication.cpp:129
 msgid "Failed to load credentials from the system password store."
 msgstr "无法从系统密码库加载凭据。"
 
@@ -22301,27 +22301,27 @@ msgstr "批量导出完成。"
 msgid "Download"
 msgstr "下载"
 
-#: src/slic3r/GUI/NotificationManager.hpp:926
+#: src/slic3r/GUI/NotificationManager.hpp:927
 msgid "Some objects are not visible during editing."
 msgstr "某些对象在编辑期间不可见。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:927
+#: src/slic3r/GUI/NotificationManager.hpp:928
 msgid "3D Mouse disconnected."
 msgstr "3D 鼠标断开连接。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:928
+#: src/slic3r/GUI/NotificationManager.hpp:929
 msgid "Configuration update is available."
 msgstr "配置更新可用。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:928 src/slic3r/GUI/NotificationManager.hpp:935
+#: src/slic3r/GUI/NotificationManager.hpp:929 src/slic3r/GUI/NotificationManager.hpp:936
 msgid "See more."
 msgstr "查看更多。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:935
+#: src/slic3r/GUI/NotificationManager.hpp:936
 msgid "Configuration update is available. Update contains new printer releases."
 msgstr "有可用的配置更新。更新包含新发布的打印机。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:943
+#: src/slic3r/GUI/NotificationManager.hpp:944
 msgid ""
 "You have just added a G-code for color change, but its value is empty.\n"
 "To export the G-code correctly, check the \"Color Change G-code\" in \"Printer Settings > Custom "
@@ -22330,38 +22330,38 @@ msgstr ""
 "您刚刚添加了用于颜色更改的 G-Code，但其值为空。\n"
 "要正确导出 G-Code，请检查“打印机设置>自定义 G-Code ”中的“颜色更改 G-Code ”"
 
-#: src/slic3r/GUI/NotificationManager.hpp:946
+#: src/slic3r/GUI/NotificationManager.hpp:947
 msgid "No color change event was added to the print. The print does not look like a sign."
 msgstr "未向打印添加颜色更改事件。这个指纹看起来不像一个标志。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:948
+#: src/slic3r/GUI/NotificationManager.hpp:949
 msgid "Desktop integration was successful."
 msgstr "桌面集成是成功的。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:950
+#: src/slic3r/GUI/NotificationManager.hpp:951
 msgid "Desktop integration failed."
 msgstr "桌面集成失败。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:952
+#: src/slic3r/GUI/NotificationManager.hpp:953
 msgid "Undo desktop integration was successful."
 msgstr "撤销桌面集成成功。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:954
+#: src/slic3r/GUI/NotificationManager.hpp:955
 msgid "Undo desktop integration failed."
 msgstr "撤消桌面集成失败。"
 
-#: src/slic3r/GUI/NotificationManager.hpp:955
+#: src/slic3r/GUI/NotificationManager.hpp:956
 msgid "Exporting."
 msgstr "出口。"
 
 #. TRN: The text is followed by a hyperlink saying "here." It is necessary to split it in two phrases, sorry.
-#: src/slic3r/GUI/NotificationManager.hpp:960
+#: src/slic3r/GUI/NotificationManager.hpp:961
 msgid ""
 "ApiumSlicer received a download request from Printables.com, but it's not allowed. You can allow "
 "it"
 msgstr "ApiumSlicer 收到来自 Printables.com 的下载请求，但当前不允许。你可以允许该请求"
 
-#: src/slic3r/GUI/NotificationManager.hpp:961
+#: src/slic3r/GUI/NotificationManager.hpp:962
 msgid "here."
 msgstr "这里。"
 
@@ -22377,8 +22377,8 @@ msgstr "绘制接缝"
 msgid "Sinking"
 msgstr "下沉"
 
-#: src/slic3r/GUI/ObjectDataViewModel.cpp:138 src/slic3r/GUI/Tab.cpp:9444
-#: src/slic3r/GUI/Tab.cpp:9954
+#: src/slic3r/GUI/ObjectDataViewModel.cpp:138 src/slic3r/GUI/Tab.cpp:9451
+#: src/slic3r/GUI/Tab.cpp:9961
 msgid "Layers"
 msgstr "图层"
 
@@ -22455,7 +22455,7 @@ msgid "This printer will be shown in the presets list as"
 msgstr "此打印机将在预设列表中显示为"
 
 #: src/slic3r/GUI/PhysicalPrinterDialog.cpp:186 src/slic3r/GUI/PhysicalPrinterDialog.cpp:212
-#: src/slic3r/GUI/Plater.cpp:8454 src/slic3r/GUI/UserAccountCommunication.cpp:94
+#: src/slic3r/GUI/Plater.cpp:8460 src/slic3r/GUI/UserAccountCommunication.cpp:94
 #: src/slic3r/GUI/UserAccountCommunication.cpp:120
 msgid "This system doesn't support storing passwords securely"
 msgstr "此系统不支持安全存储密码"
@@ -22598,14 +22598,14 @@ msgstr ""
 "- 关闭 ApiumSlicer；\n"
 "- 加载或创建新项目"
 
-#: src/slic3r/GUI/Plater.cpp:535 src/slic3r/GUI/Plater.cpp:536 src/slic3r/GUI/Plater.cpp:3272
-#: src/slic3r/GUI/Plater.cpp:3278 src/slic3r/GUI/Plater.cpp:4454 src/slic3r/GUI/Plater.cpp:4457
-#: src/slic3r/GUI/Plater.cpp:8345 src/slic3r/GUI/Plater.cpp:8382 src/slic3r/GUI/Plater.cpp:9175
-#: src/slic3r/GUI/Plater.cpp:9176 src/slic3r/GUI/Sidebar.cpp:1275
+#: src/slic3r/GUI/Plater.cpp:535 src/slic3r/GUI/Plater.cpp:536 src/slic3r/GUI/Plater.cpp:3278
+#: src/slic3r/GUI/Plater.cpp:3284 src/slic3r/GUI/Plater.cpp:4460 src/slic3r/GUI/Plater.cpp:4463
+#: src/slic3r/GUI/Plater.cpp:8351 src/slic3r/GUI/Plater.cpp:8388 src/slic3r/GUI/Plater.cpp:9181
+#: src/slic3r/GUI/Plater.cpp:9182 src/slic3r/GUI/Sidebar.cpp:1275
 msgid "Slice now"
 msgstr "现在切片"
 
-#: src/slic3r/GUI/Plater.cpp:543 src/slic3r/GUI/Plater.cpp:3266 src/slic3r/GUI/Plater.cpp:9182
+#: src/slic3r/GUI/Plater.cpp:543 src/slic3r/GUI/Plater.cpp:3272 src/slic3r/GUI/Plater.cpp:9188
 msgid "Preview is out of date. Please re-slice to regenerate G-code."
 msgstr "Preview is out of date. Please re-slice to regenerate G-code."
 
@@ -22619,7 +22619,7 @@ msgstr "成功卸载。设备 %s(%s) 现在可以安全地从计算机上删除�
 msgid "Ejecting of device %s(%s) has failed."
 msgstr "弹出设备 %s(%s) 失败。"
 
-#: src/slic3r/GUI/Plater.cpp:1142 src/slic3r/GUI/Plater.cpp:5729
+#: src/slic3r/GUI/Plater.cpp:1142 src/slic3r/GUI/Plater.cpp:5735
 msgid "New Project"
 msgstr "新项目"
 
@@ -22922,17 +22922,17 @@ msgstr "模型在增厚计算过程中发生了变化。请重试。"
 msgid "Painted features were removed because the model was thickened."
 msgstr "模型增厚后，涂绘标记已移除。"
 
-#: src/slic3r/GUI/Plater.cpp:2823
+#: src/slic3r/GUI/Plater.cpp:2824
 msgid "An object has custom support enforcers which will not be used because supports are disabled."
 msgstr "对象具有自定义支持强制器，由于支持已禁用，因此将不使用这些强制器。"
 
-#: src/slic3r/GUI/Plater.cpp:2825
+#: src/slic3r/GUI/Plater.cpp:2826
 msgid "Enable supports for enforcers only."
 msgstr "仅为强制支撑区域启用支撑。"
 
 #. TRN: Text of a notification, followed by (single) hyperlink to two of the config options. The sentence had to be split because of the hyperlink, sorry.
 #. The hyperlink part of the sentence reads "'Bed temperature by extruder' and 'Wipe tower extruder'", and it is also to be translated.
-#: src/slic3r/GUI/Plater.cpp:2839
+#: src/slic3r/GUI/Plater.cpp:2840
 msgid ""
 "Bed temperatures for the used filaments differ significantly.\n"
 "For multi-material prints it is recommended to set the "
@@ -22942,17 +22942,22 @@ msgstr ""
 
 #. TRN: The other part of the sentence starting "Bed temperatures for the used" (also in the dictionary). Sorry for splitting it, technical reasons -
 #. this part of the sentence is a hyperlink.
-#: src/slic3r/GUI/Plater.cpp:2843
+#: src/slic3r/GUI/Plater.cpp:2844
 msgid "'Bed temperature by extruder' and 'Wipe tower extruder'"
 msgstr "“按挤出机设置打印床温度”和“擦料塔挤出机”"
 
-#: src/slic3r/GUI/Plater.cpp:2851
+#: src/slic3r/GUI/Plater.cpp:2852
+msgid ""
+"The extruders used for this print have different filament diameters. Check the filament settings."
+msgstr "本次打印使用的挤出机设置了不同的耗材直径。请检查耗材设置。"
+
+#: src/slic3r/GUI/Plater.cpp:2857
 msgid ""
 "Filament shrinkage will not be used because filament shrinkage for the used filaments differs "
 "significantly."
 msgstr "不会使用耗材收缩率，因为所用耗材的收缩率差异很大。"
 
-#: src/slic3r/GUI/Plater.cpp:2855
+#: src/slic3r/GUI/Plater.cpp:2861
 msgid ""
 "Using the wipe tower for extruders with different nozzle diameters is experimental, so proceed "
 "with caution."
@@ -22960,7 +22965,7 @@ msgstr "对不同喷嘴直径的挤出机使用擦料塔仍属实验性功能，
 
 #. TRN: This is a first part of the notification text:
 #. "Printing supports with different nozzle diameters is experimental. For best results, switch to Organic supports and assign a specific extruder for supports."
-#: src/slic3r/GUI/Plater.cpp:2861
+#: src/slic3r/GUI/Plater.cpp:2867
 msgid ""
 "Printing supports with different nozzle diameters is experimental. For best results, switch to "
 "Organic supports and"
@@ -22968,11 +22973,11 @@ msgstr "使用不同喷嘴直径打印支撑仍属实验性功能。为获得最
 
 #. TRN: This is a second part (hyperlink) of the notification text:
 #. "Printing supports with different nozzle diameters is experimental. For best results, switch to Organic supports and assign a specific extruder for supports."
-#: src/slic3r/GUI/Plater.cpp:2865
+#: src/slic3r/GUI/Plater.cpp:2871
 msgid "assign a specific extruder for supports."
 msgstr "为支撑指定特定挤出机。"
 
-#: src/slic3r/GUI/Plater.cpp:2873
+#: src/slic3r/GUI/Plater.cpp:2879
 msgid ""
 "At least one object has painted adhesion pads in Brim mode, but its Brim type is not set to "
 "'Painted brim pads'.\n"
@@ -22981,69 +22986,69 @@ msgstr ""
 "至少一个对象在裙边模式下绘制了附着垫，但其裙边类型未设为“绘制的裙边垫”。\n"
 "切片时将忽略这些绘制的垫片。"
 
-#: src/slic3r/GUI/Plater.cpp:3347
+#: src/slic3r/GUI/Plater.cpp:3353
 msgid "Another export job is currently running."
 msgstr "当前正在运行另一个导出作业。"
 
-#: src/slic3r/GUI/Plater.cpp:3436
+#: src/slic3r/GUI/Plater.cpp:3442
 msgid "Replace from:"
 msgstr "替换自:"
 
-#: src/slic3r/GUI/Plater.cpp:3454
+#: src/slic3r/GUI/Plater.cpp:3460
 msgid "Unable to replace with more than one volume"
 msgstr "无法替换为多个卷"
 
-#: src/slic3r/GUI/Plater.cpp:3454 src/slic3r/GUI/Plater.cpp:3543
+#: src/slic3r/GUI/Plater.cpp:3460 src/slic3r/GUI/Plater.cpp:3549
 msgid "Error during replace"
 msgstr "更换过程中出错"
 
-#: src/slic3r/GUI/Plater.cpp:3535
+#: src/slic3r/GUI/Plater.cpp:3541
 msgid "Select the new file"
 msgstr "选择新文件"
 
-#: src/slic3r/GUI/Plater.cpp:3543
+#: src/slic3r/GUI/Plater.cpp:3549
 msgid "File for the replace wasn't selected"
 msgstr "未选择替换文件"
 
-#: src/slic3r/GUI/Plater.cpp:3630
+#: src/slic3r/GUI/Plater.cpp:3636
 msgid "Please select the file to reload"
 msgstr "请选择要重新加载的文件"
 
-#: src/slic3r/GUI/Plater.cpp:3661 src/slic3r/GUI/Plater.cpp:5915 src/slic3r/GUI/Plater.cpp:5925
+#: src/slic3r/GUI/Plater.cpp:3667 src/slic3r/GUI/Plater.cpp:5921 src/slic3r/GUI/Plater.cpp:5931
 msgid "The selected file"
 msgstr "选定的文件"
 
-#: src/slic3r/GUI/Plater.cpp:3662
+#: src/slic3r/GUI/Plater.cpp:3668
 msgid "differs from the original file"
 msgstr "与原始文件不同"
 
-#: src/slic3r/GUI/Plater.cpp:3662
+#: src/slic3r/GUI/Plater.cpp:3668
 msgid "Do you want to replace it"
 msgstr "你想替换它吗"
 
-#: src/slic3r/GUI/Plater.cpp:3682 src/slic3r/GUI/Plater.cpp:3688
+#: src/slic3r/GUI/Plater.cpp:3688 src/slic3r/GUI/Plater.cpp:3694
 msgid "Reload from:"
 msgstr "从以下位置重新加载:"
 
-#: src/slic3r/GUI/Plater.cpp:3805
+#: src/slic3r/GUI/Plater.cpp:3811
 msgid "Unable to reload:"
 msgstr "无法重新加载:"
 
-#: src/slic3r/GUI/Plater.cpp:3810
+#: src/slic3r/GUI/Plater.cpp:3816
 msgid "Error during reload"
 msgstr "重新加载时出错"
 
-#: src/slic3r/GUI/Plater.cpp:3828
+#: src/slic3r/GUI/Plater.cpp:3834
 msgid "Reload all from disk"
 msgstr "从磁盘重新加载所有"
 
-#: src/slic3r/GUI/Plater.cpp:4012
+#: src/slic3r/GUI/Plater.cpp:4018
 msgid "You are using template filament preset."
 msgid_plural "You are using template filament presets."
 msgstr[0] "你正在使用模板耗材预设。"
 
-#: src/slic3r/GUI/Plater.cpp:4290 src/slic3r/GUI/Search.cpp:92 src/slic3r/GUI/Search.cpp:456
-#: src/slic3r/GUI/Tab.cpp:6543
+#: src/slic3r/GUI/Plater.cpp:4296 src/slic3r/GUI/Search.cpp:92 src/slic3r/GUI/Search.cpp:456
+#: src/slic3r/GUI/Tab.cpp:6544
 msgid "Stealth"
 msgstr "隐形"
 
@@ -23051,43 +23056,43 @@ msgstr "隐形"
 msgid "Normal"
 msgstr "正常"
 
-#: src/slic3r/GUI/Plater.cpp:4439
+#: src/slic3r/GUI/Plater.cpp:4445
 msgid "Slicing Cancelled."
 msgstr "切片取消。"
 
-#: src/slic3r/GUI/Plater.cpp:4662
+#: src/slic3r/GUI/Plater.cpp:4668
 msgid "Start Performance Review"
 msgstr "开始性能分析"
 
-#: src/slic3r/GUI/Plater.cpp:4663
+#: src/slic3r/GUI/Plater.cpp:4669
 msgid "Run a reproducible rendering benchmark for the active plate"
 msgstr "为当前平台运行可复现的渲染基准测试"
 
-#: src/slic3r/GUI/Plater.cpp:4669
+#: src/slic3r/GUI/Plater.cpp:4675
 msgid "Record 15 Seconds of Preview Interaction"
 msgstr "录制 15 秒预览交互"
 
-#: src/slic3r/GUI/Plater.cpp:4921
+#: src/slic3r/GUI/Plater.cpp:4927
 msgid "3D editor view"
 msgstr "3D 编辑器视图"
 
-#: src/slic3r/GUI/Plater.cpp:4947
+#: src/slic3r/GUI/Plater.cpp:4953
 msgid "Switch to Mesh view"
 msgstr "切换到网格视图"
 
-#: src/slic3r/GUI/Plater.cpp:4956
+#: src/slic3r/GUI/Plater.cpp:4962
 msgid "Switch to X-Ray view"
 msgstr "切换到 X-Ray 视图"
 
-#: src/slic3r/GUI/Plater.cpp:4964
+#: src/slic3r/GUI/Plater.cpp:4970
 msgid "Switch to Solid view"
 msgstr "切换到实体视图"
 
-#: src/slic3r/GUI/Plater.cpp:5533
+#: src/slic3r/GUI/Plater.cpp:5539
 msgid "Undo / Redo is processing"
 msgstr "撤消/重做正在处理"
 
-#: src/slic3r/GUI/Plater.cpp:5535
+#: src/slic3r/GUI/Plater.cpp:5541
 #, boost-format
 msgid ""
 "Switching the printer technology from %1% to %2%.\n"
@@ -23096,19 +23101,19 @@ msgstr ""
 "将打印机技术从 %1% 切换到 %2%。\n"
 "修改了某些 %1% 的预设，切换打印机技术后这些预设将丢失。"
 
-#: src/slic3r/GUI/Plater.cpp:5714
+#: src/slic3r/GUI/Plater.cpp:5720
 msgid "Creating a new project while the current project is modified."
 msgstr "在修改当前项目时创建新项目。"
 
-#: src/slic3r/GUI/Plater.cpp:5717
+#: src/slic3r/GUI/Plater.cpp:5723
 msgid "Creating a new project while some presets are modified."
 msgstr "在修改某些预设时创建新项目。"
 
-#: src/slic3r/GUI/Plater.cpp:5718
+#: src/slic3r/GUI/Plater.cpp:5724
 msgid "You can keep presets modifications to the new project or discard them"
 msgstr "可以保留对新项目的预设修改，也可以放弃它们"
 
-#: src/slic3r/GUI/Plater.cpp:5719
+#: src/slic3r/GUI/Plater.cpp:5725
 msgid ""
 "You can keep presets modifications to the new project, discard them or save changes as new "
 "presets.\n"
@@ -23117,175 +23122,175 @@ msgstr ""
 "可以保留对新项目的预设修改、放弃它们或将更改另存为新预设。\n"
 "注意，如果更改将被保存，那么新项目将不会保留它们"
 
-#: src/slic3r/GUI/Plater.cpp:5724
+#: src/slic3r/GUI/Plater.cpp:5730
 msgid "Creating a new project"
 msgstr "创建新项目"
 
-#: src/slic3r/GUI/Plater.cpp:5758
+#: src/slic3r/GUI/Plater.cpp:5764
 msgid "Load Project"
 msgstr "加载项目"
 
-#: src/slic3r/GUI/Plater.cpp:5794
+#: src/slic3r/GUI/Plater.cpp:5800
 msgid "Import Object"
 msgstr "导入对象"
 
-#: src/slic3r/GUI/Plater.cpp:5798
+#: src/slic3r/GUI/Plater.cpp:5804
 msgid "Import Objects"
 msgstr "导入对象"
 
-#: src/slic3r/GUI/Plater.cpp:5828
+#: src/slic3r/GUI/Plater.cpp:5834
 msgid "Import SLA archive"
 msgstr "导入 SLA 存档"
 
-#: src/slic3r/GUI/Plater.cpp:5915 src/slic3r/GUI/Plater.cpp:5925
+#: src/slic3r/GUI/Plater.cpp:5921 src/slic3r/GUI/Plater.cpp:5931
 msgid "does not contain valid gcode."
 msgstr "不包含有效的 gcode。"
 
-#: src/slic3r/GUI/Plater.cpp:5916 src/slic3r/GUI/Plater.cpp:5926
+#: src/slic3r/GUI/Plater.cpp:5922 src/slic3r/GUI/Plater.cpp:5932
 msgid "Error while loading .gcode file"
 msgstr "加载 .gcode 文件时出错"
 
-#: src/slic3r/GUI/Plater.cpp:6001 src/slic3r/GUI/Plater.cpp:6079
+#: src/slic3r/GUI/Plater.cpp:6007 src/slic3r/GUI/Plater.cpp:6085
 msgid "Unable to open the selected file."
 msgstr "无法打开所选文件。"
 
-#: src/slic3r/GUI/Plater.cpp:6015
+#: src/slic3r/GUI/Plater.cpp:6021
 msgid "The selected file is already in ASCII format."
 msgstr "所选文件已经是 ASCII 格式。"
 
-#: src/slic3r/GUI/Plater.cpp:6031 src/slic3r/GUI/Plater.cpp:6109
+#: src/slic3r/GUI/Plater.cpp:6037 src/slic3r/GUI/Plater.cpp:6115
 #: src/slic3r/GUI/UpdateDialogs.cpp:251
 #, boost-format
 msgid "File %1% already exists. Do you wish to overwrite it?"
 msgstr "文件%1%已存在。是否要覆盖它？"
 
-#: src/slic3r/GUI/Plater.cpp:6039 src/slic3r/GUI/Plater.cpp:6117
+#: src/slic3r/GUI/Plater.cpp:6045 src/slic3r/GUI/Plater.cpp:6123
 msgid "Unable to open output file."
 msgstr "无法打开输出文件。"
 
-#: src/slic3r/GUI/Plater.cpp:6055 src/slic3r/GUI/Plater.cpp:6134
+#: src/slic3r/GUI/Plater.cpp:6061 src/slic3r/GUI/Plater.cpp:6140
 msgid "Error converting G-code file"
 msgstr "转换 G-code 文件时出错"
 
-#: src/slic3r/GUI/Plater.cpp:6063
+#: src/slic3r/GUI/Plater.cpp:6069
 msgid "Successfully created G-code ASCII file"
 msgstr "已成功创建 G-code ASCII 文件"
 
-#: src/slic3r/GUI/Plater.cpp:6064
+#: src/slic3r/GUI/Plater.cpp:6070
 msgid "Convert G-code file to ASCII format"
 msgstr "将 G-code 文件转换为 ASCII 格式"
 
-#: src/slic3r/GUI/Plater.cpp:6093
+#: src/slic3r/GUI/Plater.cpp:6099
 msgid "The selected file is already in binary format."
 msgstr "所选文件已经是二进制格式。"
 
-#: src/slic3r/GUI/Plater.cpp:6142
+#: src/slic3r/GUI/Plater.cpp:6148
 msgid "Successfully created G-code binary file"
 msgstr "已成功创建 G-code 二进制文件"
 
-#: src/slic3r/GUI/Plater.cpp:6143
+#: src/slic3r/GUI/Plater.cpp:6149
 msgid "Convert G-code file to binary format"
 msgstr "将 G-code 文件转换为二进制格式"
 
-#: src/slic3r/GUI/Plater.cpp:6205
+#: src/slic3r/GUI/Plater.cpp:6211
 #, boost-format
 msgid "%1% - Multiple projects file"
 msgstr "%1% - 多个项目文件"
 
-#: src/slic3r/GUI/Plater.cpp:6215
+#: src/slic3r/GUI/Plater.cpp:6221
 msgid "There are several files being loaded, including Project files."
 msgstr "有几个文件正在加载，包括项目文件。"
 
-#: src/slic3r/GUI/Plater.cpp:6215 src/slic3r/GUI/Plater.cpp:6218
+#: src/slic3r/GUI/Plater.cpp:6221 src/slic3r/GUI/Plater.cpp:6224
 msgid "Select an action to apply to all files."
 msgstr "选择一个动作，应用于所有文件。"
 
-#: src/slic3r/GUI/Plater.cpp:6218
+#: src/slic3r/GUI/Plater.cpp:6224
 msgid "There are several files being loaded."
 msgstr "有几个文件正在加载。"
 
-#: src/slic3r/GUI/Plater.cpp:6220 src/slic3r/GUI/Plater.cpp:6535 src/slic3r/GUI/Plater.cpp:6665
+#: src/slic3r/GUI/Plater.cpp:6226 src/slic3r/GUI/Plater.cpp:6541 src/slic3r/GUI/Plater.cpp:6671
 msgid "Action"
 msgstr "行动"
 
-#: src/slic3r/GUI/Plater.cpp:6241
+#: src/slic3r/GUI/Plater.cpp:6247
 msgid "Import 3D models"
 msgstr "导入3D模型"
 
-#: src/slic3r/GUI/Plater.cpp:6254
+#: src/slic3r/GUI/Plater.cpp:6260
 msgid "Start a new instance of ApiumSlicer"
 msgstr "启动新的 ApiumSlicer 实例"
 
-#: src/slic3r/GUI/Plater.cpp:6268
+#: src/slic3r/GUI/Plater.cpp:6274
 msgid "Select one to load as project"
 msgstr "选择一个作为项目加载"
 
-#: src/slic3r/GUI/Plater.cpp:6279
+#: src/slic3r/GUI/Plater.cpp:6285
 msgid "Select only one file to load the configuration."
 msgstr "只选择一个文件来加载配置。"
 
 #. TRN %1% is archive path
-#: src/slic3r/GUI/Plater.cpp:6326
+#: src/slic3r/GUI/Plater.cpp:6332
 #, boost-format
 msgid "Loading of a ZIP archive on path %1% has failed."
 msgstr "加载路径为%1%的ZIP档案失败。"
 
 #. TRN: First argument = path to file, second argument = error description
-#: src/slic3r/GUI/Plater.cpp:6386
+#: src/slic3r/GUI/Plater.cpp:6392
 #, boost-format
 msgid "Failed to unzip file to %1%: %2%"
 msgstr "解压文件到%1%失败：%2%"
 
-#: src/slic3r/GUI/Plater.cpp:6396
+#: src/slic3r/GUI/Plater.cpp:6402
 #, boost-format
 msgid "Failed to find unzipped file at %1%. Unzipping of file has failed."
 msgstr "未能找到位于 %1% 的解压文件。解压缩文件失败。"
 
-#: src/slic3r/GUI/Plater.cpp:6525 src/slic3r/GUI/Plater.cpp:6723
+#: src/slic3r/GUI/Plater.cpp:6531 src/slic3r/GUI/Plater.cpp:6729
 msgid "Drag and drop G-code file"
 msgstr "拖放 G-Code 文件"
 
-#: src/slic3r/GUI/Plater.cpp:6532
+#: src/slic3r/GUI/Plater.cpp:6538
 msgid "Select an action to apply to the G-code file"
 msgstr "选择要对 G-code 文件执行的操作"
 
-#: src/slic3r/GUI/Plater.cpp:6540
+#: src/slic3r/GUI/Plater.cpp:6546
 msgid "Open in G-code Viewer"
 msgstr "在 G-code 查看器中打开"
 
-#: src/slic3r/GUI/Plater.cpp:6644
+#: src/slic3r/GUI/Plater.cpp:6650
 msgid "Load project file"
 msgstr "加载项目文件"
 
-#: src/slic3r/GUI/Plater.cpp:6653
+#: src/slic3r/GUI/Plater.cpp:6659
 msgid "Open as project"
 msgstr "作为项目打开"
 
-#: src/slic3r/GUI/Plater.cpp:6654
+#: src/slic3r/GUI/Plater.cpp:6660
 msgid "Import 3D models only"
 msgstr "仅导入3D模型"
 
-#: src/slic3r/GUI/Plater.cpp:6655
+#: src/slic3r/GUI/Plater.cpp:6661
 msgid "Import config only"
 msgstr "仅导入配置"
 
-#: src/slic3r/GUI/Plater.cpp:6657
+#: src/slic3r/GUI/Plater.cpp:6663
 msgid "Start new ApiumSlicer instance"
 msgstr "启动新 ApiumSlicer 实例"
 
-#: src/slic3r/GUI/Plater.cpp:6660
+#: src/slic3r/GUI/Plater.cpp:6666
 msgid "Select an action to apply to the file"
 msgstr "选择要应用于文件的操作"
 
-#: src/slic3r/GUI/Plater.cpp:6681
+#: src/slic3r/GUI/Plater.cpp:6687
 msgid "Don't show again"
 msgstr "别再出现了"
 
-#: src/slic3r/GUI/Plater.cpp:6722
+#: src/slic3r/GUI/Plater.cpp:6728
 msgid "You can open only one .gcode file at a time."
 msgstr "你一次只能打开一个 .gcode 文件。"
 
-#: src/slic3r/GUI/Plater.cpp:6830
+#: src/slic3r/GUI/Plater.cpp:6836
 #, boost-format
 msgid ""
 "You have several files for loading and \"%1%\" is one of them.\n"
@@ -23300,11 +23305,11 @@ msgstr ""
 "\n"
 "仍要继续吗？"
 
-#: src/slic3r/GUI/Plater.cpp:6834 src/slic3r/GUI/Plater.cpp:6850
+#: src/slic3r/GUI/Plater.cpp:6840 src/slic3r/GUI/Plater.cpp:6856
 msgid "Drag and drop several files"
 msgstr "拖放多个文件"
 
-#: src/slic3r/GUI/Plater.cpp:6847
+#: src/slic3r/GUI/Plater.cpp:6853
 msgid ""
 "You have several files for loading.\n"
 "Please note that only geometry will be uploaded from all 3MF-based files.\n"
@@ -23316,57 +23321,57 @@ msgstr ""
 "\n"
 "仍要继续吗？"
 
-#: src/slic3r/GUI/Plater.cpp:6859
+#: src/slic3r/GUI/Plater.cpp:6865
 msgid "Load File"
 msgstr "加载文件"
 
-#: src/slic3r/GUI/Plater.cpp:6864
+#: src/slic3r/GUI/Plater.cpp:6870
 msgid "Load Files"
 msgstr "加载文件"
 
-#: src/slic3r/GUI/Plater.cpp:6997
+#: src/slic3r/GUI/Plater.cpp:7003
 msgid "All objects will be removed, continue?"
 msgstr "将删除所有对象，是否继续？"
 
-#: src/slic3r/GUI/Plater.cpp:7010
+#: src/slic3r/GUI/Plater.cpp:7016
 msgid "Delete Selected Objects"
 msgstr "删除选定对象"
 
-#: src/slic3r/GUI/Plater.cpp:7154
+#: src/slic3r/GUI/Plater.cpp:7160
 msgid "Could not create the pattern."
 msgstr "无法创建阵列。"
 
-#: src/slic3r/GUI/Plater.cpp:7165
+#: src/slic3r/GUI/Plater.cpp:7171
 msgid "Increase Instances"
 msgstr "增加实例"
 
-#: src/slic3r/GUI/Plater.cpp:7242
+#: src/slic3r/GUI/Plater.cpp:7248
 msgid "Decrease Instances"
 msgstr "减少实例"
 
-#: src/slic3r/GUI/Plater.cpp:7300
+#: src/slic3r/GUI/Plater.cpp:7306
 msgid "Enter the number of copies:"
 msgstr "输入副本数:"
 
-#: src/slic3r/GUI/Plater.cpp:7301
+#: src/slic3r/GUI/Plater.cpp:7307
 msgid "Copies of the selected object"
 msgstr "选定对象的副本"
 
-#: src/slic3r/GUI/Plater.cpp:7304
+#: src/slic3r/GUI/Plater.cpp:7310
 #, c-format, boost-format
 msgid "Set numbers of copies to %d"
 msgstr "将副本数设置为 %d"
 
-#: src/slic3r/GUI/Plater.cpp:7328
+#: src/slic3r/GUI/Plater.cpp:7334
 msgid "Fill bed"
 msgstr "填充床"
 
-#: src/slic3r/GUI/Plater.cpp:7479
+#: src/slic3r/GUI/Plater.cpp:7485
 msgid "Painted adhesion pads were removed after cutting the object."
 msgstr "切割对象后，已移除绘制的附着垫。"
 
 #. TRN The placeholder %1% is the file extension the user has selected.
-#: src/slic3r/GUI/Plater.cpp:7498
+#: src/slic3r/GUI/Plater.cpp:7504
 #, boost-format
 msgid ""
 "Cannot save binary G-code with %1% extension.\n"
@@ -23378,7 +23383,7 @@ msgstr ""
 "请使用其他扩展名，或在“打印机设置”中禁用<a href=%2%>二进制 G-code 导出</a>。"
 
 #. TRN The placeholder %1% is the file extension the user has selected.
-#: src/slic3r/GUI/Plater.cpp:7504
+#: src/slic3r/GUI/Plater.cpp:7510
 #, boost-format
 msgid ""
 "Cannot save ASCII G-code with %1% extension.\n"
@@ -23389,27 +23394,27 @@ msgstr ""
 "\n"
 "请使用其他扩展名，或在“打印机设置”中启用<a href=%2%>二进制 G-code 导出</a>。"
 
-#: src/slic3r/GUI/Plater.cpp:7565
+#: src/slic3r/GUI/Plater.cpp:7571
 msgid "The provided file name is not valid."
 msgstr "提供的文件名无效。"
 
-#: src/slic3r/GUI/Plater.cpp:7566
+#: src/slic3r/GUI/Plater.cpp:7572
 msgid "The following characters are not allowed by a FAT file system:"
 msgstr "FAT 文件系统不允许使用以下字符:"
 
-#: src/slic3r/GUI/Plater.cpp:7584
+#: src/slic3r/GUI/Plater.cpp:7590
 msgid "Save G-code file as:"
 msgstr "将 G-Code 文件另存为:"
 
-#: src/slic3r/GUI/Plater.cpp:7584
+#: src/slic3r/GUI/Plater.cpp:7590
 msgid "Save SL1 / SL1S file as:"
 msgstr "将 SL1 / SL1S 文件另存为:"
 
-#: src/slic3r/GUI/Plater.cpp:7608
+#: src/slic3r/GUI/Plater.cpp:7614
 msgid "Choose export directory:"
 msgstr "选择导出目录："
 
-#: src/slic3r/GUI/Plater.cpp:7625
+#: src/slic3r/GUI/Plater.cpp:7631
 msgid ""
 "This build runs in Preview mode.\n"
 "\n"
@@ -23419,11 +23424,11 @@ msgstr ""
 "\n"
 "请升级到完整版以导出、发送或上传 G-code。"
 
-#: src/slic3r/GUI/Plater.cpp:7785
+#: src/slic3r/GUI/Plater.cpp:7791
 msgid "Export beds"
 msgstr "导出打印床"
 
-#: src/slic3r/GUI/Plater.cpp:7851
+#: src/slic3r/GUI/Plater.cpp:7857
 msgid ""
 "Export the model with or without embossing?\n"
 "\n"
@@ -23434,23 +23439,23 @@ msgstr ""
 "\n"
 "包含浮雕时，凸起细节将与模型合并，凹刻细节将从模型中减去。这可能需要一些时间。"
 
-#: src/slic3r/GUI/Plater.cpp:7854
+#: src/slic3r/GUI/Plater.cpp:7860
 msgid "Export embossing"
 msgstr "导出浮雕"
 
-#: src/slic3r/GUI/Plater.cpp:7855
+#: src/slic3r/GUI/Plater.cpp:7861
 msgid "With embossing"
 msgstr "包含浮雕"
 
-#: src/slic3r/GUI/Plater.cpp:7855
+#: src/slic3r/GUI/Plater.cpp:7861
 msgid "Without embossing"
 msgstr "不含浮雕"
 
-#: src/slic3r/GUI/Plater.cpp:7886
+#: src/slic3r/GUI/Plater.cpp:7892
 msgid "Unable to perform boolean operation on model meshes. Only positive parts will be exported."
 msgstr "无法对模型网格进行布尔运算。只有正数部分会被导出。"
 
-#: src/slic3r/GUI/Plater.cpp:8025
+#: src/slic3r/GUI/Plater.cpp:8031
 #, boost-format
 msgid ""
 "The model could not be exported. No file was written.\n"
@@ -23461,7 +23466,7 @@ msgstr ""
 "\n"
 "详细信息：%1%"
 
-#: src/slic3r/GUI/Plater.cpp:8111
+#: src/slic3r/GUI/Plater.cpp:8117
 msgid ""
 "Are you sure you want to store original SVGs with their local paths into the 3MF file?\n"
 "If you hit 'NO', all SVGs in the project will not be editable any more."
@@ -23469,11 +23474,11 @@ msgstr ""
 "确定要将原始 SVG 及其本地路径存入 3MF 文件吗？\n"
 "如果选择“否”，项目中的所有 SVG 将无法再编辑。"
 
-#: src/slic3r/GUI/Plater.cpp:8113
+#: src/slic3r/GUI/Plater.cpp:8119
 msgid "Private protection"
 msgstr "隐私保护"
 
-#: src/slic3r/GUI/Plater.cpp:8142
+#: src/slic3r/GUI/Plater.cpp:8148
 msgid ""
 "The plater is empty.\n"
 "Do you want to save the project?"
@@ -23481,59 +23486,59 @@ msgstr ""
 "盘子是空的。\n"
 "你想保存这个项目吗？"
 
-#: src/slic3r/GUI/Plater.cpp:8231 src/slic3r/GUI/Plater.cpp:8235
+#: src/slic3r/GUI/Plater.cpp:8237 src/slic3r/GUI/Plater.cpp:8241
 msgid "Unable to save file"
 msgstr "无法保存文件"
 
-#: src/slic3r/GUI/Plater.cpp:8232
+#: src/slic3r/GUI/Plater.cpp:8238
 msgid "Error saving ApiumSlicer project file"
 msgstr "?? ApiumSlicer ???????"
 
-#: src/slic3r/GUI/Plater.cpp:8500
+#: src/slic3r/GUI/Plater.cpp:8506
 msgid "Failed to select a printer."
 msgstr "无法选择打印机。"
 
-#: src/slic3r/GUI/Plater.cpp:8522
+#: src/slic3r/GUI/Plater.cpp:8528
 msgid "Failed to read response from Prusa Connect server. Upload is cancelled."
 msgstr "无法读取 Prusa Connect 服务器的响应。上传已取消。"
 
-#: src/slic3r/GUI/Plater.cpp:8620 src/slic3r/GUI/Sidebar.cpp:1312
+#: src/slic3r/GUI/Plater.cpp:8626 src/slic3r/GUI/Sidebar.cpp:1312
 msgid "Send all to Connect"
 msgstr "全部发送到 Connect"
 
-#: src/slic3r/GUI/Plater.cpp:8688
+#: src/slic3r/GUI/Plater.cpp:8694
 msgid "The sliced plate changed. Please open the upload dialog again."
 msgstr "已切片的打印板发生了变化。请重新打开上传对话框。"
 
-#: src/slic3r/GUI/Plater.cpp:8833
+#: src/slic3r/GUI/Plater.cpp:8839
 msgid "Is the printer ready? Is the print sheet in place, empty and clean?"
 msgstr "打印机准备好了吗？打印材料是否到位，空且干净？"
 
-#: src/slic3r/GUI/Plater.cpp:8833 src/slic3r/GUI/PrintHostDialogs.cpp:136
+#: src/slic3r/GUI/Plater.cpp:8839 src/slic3r/GUI/PrintHostDialogs.cpp:136
 msgid "Upload and Print"
 msgstr "上传和打印"
 
-#: src/slic3r/GUI/Plater.cpp:8942
+#: src/slic3r/GUI/Plater.cpp:8948
 msgid ""
 "Changing the extrusion mode or printer will remove all multi-material painting assignments. "
 "Continue?"
 msgstr "更改挤出模式或打印机将删除所有多材料涂色分配。是否继续？"
 
-#: src/slic3r/GUI/Plater.cpp:9149
+#: src/slic3r/GUI/Plater.cpp:9155
 msgid "Zoneheater mode changed from variable. Existing variable zoneheater power data was kept."
 msgstr "区域加热器模式已从可变模式更改。现有的可变区域加热器功率数据已保留。"
 
-#: src/slic3r/GUI/Plater.cpp:9150
+#: src/slic3r/GUI/Plater.cpp:9156
 msgid "Zoneheater mode is not active or zoneheater is disabled. Existing zoneheater data was kept."
 msgstr "区域加热器模式未启用或区域加热器已禁用。现有区域加热器数据已保留。"
 
-#: src/slic3r/GUI/Plater.cpp:9446
+#: src/slic3r/GUI/Plater.cpp:9452
 msgid ""
 "Sequential arrange for a single bed is only allowed when all instances of the affected objects "
 "are on the same bed."
 msgstr "仅当相关对象的所有实例都位于同一打印床时，才允许对单个打印床进行顺序排列。"
 
-#: src/slic3r/GUI/Plater.cpp:9487
+#: src/slic3r/GUI/Plater.cpp:9493
 #, c-format, boost-format
 msgid ""
 "Arrangement ignored the following objects which can't fit into a single bed:\n"
@@ -23542,60 +23547,60 @@ msgstr ""
 "排列忽略了下列不能放在一张床上的对象:\n"
 "%s"
 
-#: src/slic3r/GUI/Plater.cpp:9549 src/slic3r/GUI/Sidebar.cpp:1274 src/slic3r/GUI/Sidebar.cpp:1596
+#: src/slic3r/GUI/Plater.cpp:9555 src/slic3r/GUI/Sidebar.cpp:1274 src/slic3r/GUI/Sidebar.cpp:1596
 msgid "Export G-Code"
 msgstr "导出 G-Code"
 
-#: src/slic3r/GUI/Plater.cpp:9549
+#: src/slic3r/GUI/Plater.cpp:9555
 msgid "Export"
 msgstr "导出"
 
-#: src/slic3r/GUI/Plater.cpp:9550 src/slic3r/GUI/Sidebar.cpp:1256
+#: src/slic3r/GUI/Plater.cpp:9556 src/slic3r/GUI/Sidebar.cpp:1256
 msgid "Send to printer"
 msgstr "发送到打印机"
 
-#: src/slic3r/GUI/Plater.cpp:9624
+#: src/slic3r/GUI/Plater.cpp:9630
 msgid "Painted adhesion pads were removed because the object's mesh was modified."
 msgstr "由于对象网格已修改，已移除绘制的附着垫。"
 
-#: src/slic3r/GUI/Plater.cpp:9747
+#: src/slic3r/GUI/Plater.cpp:9753
 msgid "Map unavailable toolheads"
 msgstr "映射不可用的工具头"
 
-#: src/slic3r/GUI/Plater.cpp:9754
+#: src/slic3r/GUI/Plater.cpp:9760
 msgid "Source toolhead"
 msgstr "源工具头"
 
-#: src/slic3r/GUI/Plater.cpp:9783
+#: src/slic3r/GUI/Plater.cpp:9789
 msgid "Select the target part for the copied modifiers."
 msgstr "请选择复制的修改器所作用的目标部件。"
 
-#: src/slic3r/GUI/Plater.cpp:9783
+#: src/slic3r/GUI/Plater.cpp:9789
 msgid "Modifier target"
 msgstr "修改器目标"
 
-#: src/slic3r/GUI/Plater.cpp:9833
+#: src/slic3r/GUI/Plater.cpp:9839
 msgid "Could not copy the selection."
 msgstr "无法复制所选内容。"
 
-#: src/slic3r/GUI/Plater.cpp:9846 src/slic3r/GUI/Plater.cpp:9931
+#: src/slic3r/GUI/Plater.cpp:9852 src/slic3r/GUI/Plater.cpp:9937
 msgid "Paste From Clipboard"
 msgstr "从剪贴板粘贴"
 
-#: src/slic3r/GUI/Plater.cpp:9851
+#: src/slic3r/GUI/Plater.cpp:9857
 msgid "The copied models use an incompatible clipboard format or printer technology."
 msgstr "复制的模型使用了不兼容的剪贴板格式或打印技术。"
 
-#: src/slic3r/GUI/Plater.cpp:9879
+#: src/slic3r/GUI/Plater.cpp:9885
 msgid "Pasting models..."
 msgstr "正在粘贴模型..."
 
-#: src/slic3r/GUI/Plater.cpp:9881
+#: src/slic3r/GUI/Plater.cpp:9887
 #, boost-format
 msgid "Pasting models... %1% MiB received"
 msgstr "正在粘贴模型... 已接收 %1% MiB"
 
-#: src/slic3r/GUI/Plater.cpp:9940 src/slic3r/GUI/Plater.cpp:9944
+#: src/slic3r/GUI/Plater.cpp:9946 src/slic3r/GUI/Plater.cpp:9950
 msgid "Could not paste the copied models."
 msgstr "无法粘贴复制的模型。"
 
@@ -24321,7 +24326,7 @@ msgstr "更改挤出机颜色"
 msgid "Show/Hide template presets"
 msgstr "显示/隐藏模板预设"
 
-#: src/slic3r/GUI/PresetComboBoxes.cpp:900 src/slic3r/GUI/Tab.cpp:7649
+#: src/slic3r/GUI/PresetComboBoxes.cpp:900 src/slic3r/GUI/Tab.cpp:7656
 msgid "Edit Webinterface"
 msgstr "编辑网页界面"
 
@@ -24756,12 +24761,17 @@ msgstr "打印文件"
 msgid "This folder is empty."
 msgstr "此文件夹为空。"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:676
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:678
 #, boost-format
 msgid "Name taken. Suggested name: %1%"
 msgstr "名称已被占用。建议名称：%1%"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:689
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:679
+#, boost-format
+msgid "File name on printer: %1%"
+msgstr "打印机上的文件名：%1%"
+
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:694
 msgid "Checking file name..."
 msgstr "正在检查文件名..."
 
@@ -24927,12 +24937,12 @@ msgid "Just switch to \"%1%\" preset"
 msgstr "只需切换到 \"%1%\" 预设"
 
 #. TRN: This is a label of a column of parameters in settings to be used when the area is above certain threshold.
-#: src/slic3r/GUI/Search.cpp:94 src/slic3r/GUI/Tab.cpp:9547
+#: src/slic3r/GUI/Search.cpp:94 src/slic3r/GUI/Tab.cpp:9554
 msgid "Above"
 msgstr "上方"
 
 #. TRN: This is a label of a column of parameters in settings to be used when the area is below certain threshold.
-#: src/slic3r/GUI/Search.cpp:94 src/slic3r/GUI/Tab.cpp:9544
+#: src/slic3r/GUI/Search.cpp:94 src/slic3r/GUI/Tab.cpp:9551
 msgid "Below"
 msgstr "下方"
 
@@ -25102,7 +25112,7 @@ msgid "Cost (money)"
 msgstr "成本 (金钱)"
 
 #: src/slic3r/GUI/Sidebar.cpp:233 src/slic3r/GUI/Sidebar.cpp:1832 src/slic3r/GUI/Sidebar.cpp:1834
-#: src/slic3r/GUI/Sidebar.cpp:1919 src/slic3r/GUI/Sidebar.cpp:1924
+#: src/slic3r/GUI/Sidebar.cpp:1919 src/slic3r/GUI/Sidebar.cpp:1923
 msgid "Estimated printing time"
 msgstr "预计打印时间"
 
@@ -25215,11 +25225,7 @@ msgstr "消耗耗材 (in³)"
 msgid "(including spool)"
 msgstr "（包括线轴）"
 
-#: src/slic3r/GUI/Sidebar.cpp:1921
-msgid "normal mode"
-msgstr "正常模式"
-
-#: src/slic3r/GUI/Sidebar.cpp:1928
+#: src/slic3r/GUI/Sidebar.cpp:1926
 msgid "stealth mode"
 msgstr "隐身模式"
 
@@ -25872,7 +25878,7 @@ msgstr "符号配置文件名"
 msgid "Unable to parse custom parameters."
 msgstr "无法解析自定义参数。"
 
-#: src/slic3r/GUI/Tab.cpp:2127 src/slic3r/GUI/Tab.cpp:9952
+#: src/slic3r/GUI/Tab.cpp:2127 src/slic3r/GUI/Tab.cpp:9959
 msgid "Layers and perimeters"
 msgstr "层和轮廓"
 
@@ -26011,7 +26017,7 @@ msgstr "挤出宽度"
 msgid "Fuzzy skin (experimental)"
 msgstr "模糊皮肤（实验）"
 
-#: src/slic3r/GUI/Tab.cpp:2821 src/slic3r/GUI/Tab.cpp:10000
+#: src/slic3r/GUI/Tab.cpp:2821 src/slic3r/GUI/Tab.cpp:10007
 msgid "Output options"
 msgstr "输出选项"
 
@@ -26024,31 +26030,31 @@ msgstr ""
 "注意：使用此选项时，排列功能会自动考虑打印机几何形状以防止碰撞。大多数 Prusa 打印机内置了挤出机几"
 "何形状，其他打印机则使用“打印机设置”中数值定义的通用模型。"
 
-#: src/slic3r/GUI/Tab.cpp:2847 src/slic3r/GUI/Tab.cpp:10001
+#: src/slic3r/GUI/Tab.cpp:2847 src/slic3r/GUI/Tab.cpp:10008
 msgid "Output file"
 msgstr "输出文件"
 
-#: src/slic3r/GUI/Tab.cpp:2867 src/slic3r/GUI/Tab.cpp:5222 src/slic3r/GUI/Tab.cpp:6158
+#: src/slic3r/GUI/Tab.cpp:2867 src/slic3r/GUI/Tab.cpp:5222 src/slic3r/GUI/Tab.cpp:6159
 msgid "Custom parameters"
 msgstr "自定义参数"
 
 #: src/slic3r/GUI/Tab.cpp:2887 src/slic3r/GUI/Tab.cpp:2888 src/slic3r/GUI/Tab.cpp:5230
-#: src/slic3r/GUI/Tab.cpp:5231 src/slic3r/GUI/Tab.cpp:5491 src/slic3r/GUI/Tab.cpp:6167
-#: src/slic3r/GUI/Tab.cpp:6168 src/slic3r/GUI/Tab.cpp:6251 src/slic3r/GUI/Tab.cpp:6252
-#: src/slic3r/GUI/Tab.cpp:6416 src/slic3r/GUI/Tab.cpp:7448 src/slic3r/GUI/Tab.cpp:8676
-#: src/slic3r/GUI/Tab.cpp:9097 src/slic3r/GUI/Tab.cpp:9472 src/slic3r/GUI/Tab.cpp:9473
+#: src/slic3r/GUI/Tab.cpp:5231 src/slic3r/GUI/Tab.cpp:5491 src/slic3r/GUI/Tab.cpp:6168
+#: src/slic3r/GUI/Tab.cpp:6169 src/slic3r/GUI/Tab.cpp:6252 src/slic3r/GUI/Tab.cpp:6253
+#: src/slic3r/GUI/Tab.cpp:6417 src/slic3r/GUI/Tab.cpp:7455 src/slic3r/GUI/Tab.cpp:8683
+#: src/slic3r/GUI/Tab.cpp:9104 src/slic3r/GUI/Tab.cpp:9479 src/slic3r/GUI/Tab.cpp:9480
 msgid "Notes"
 msgstr "备注"
 
 #: src/slic3r/GUI/Tab.cpp:2894 src/slic3r/GUI/Tab.cpp:5238 src/slic3r/GUI/Tab.cpp:5492
-#: src/slic3r/GUI/Tab.cpp:6174 src/slic3r/GUI/Tab.cpp:6258 src/slic3r/GUI/Tab.cpp:6416
-#: src/slic3r/GUI/Tab.cpp:7449 src/slic3r/GUI/Tab.cpp:9098 src/slic3r/GUI/Tab.cpp:9480
-#: src/slic3r/GUI/Tab.cpp:10006
+#: src/slic3r/GUI/Tab.cpp:6175 src/slic3r/GUI/Tab.cpp:6259 src/slic3r/GUI/Tab.cpp:6417
+#: src/slic3r/GUI/Tab.cpp:7456 src/slic3r/GUI/Tab.cpp:9105 src/slic3r/GUI/Tab.cpp:9487
+#: src/slic3r/GUI/Tab.cpp:10013
 msgid "Dependencies"
 msgstr "依赖"
 
-#: src/slic3r/GUI/Tab.cpp:2895 src/slic3r/GUI/Tab.cpp:5239 src/slic3r/GUI/Tab.cpp:6175
-#: src/slic3r/GUI/Tab.cpp:6259 src/slic3r/GUI/Tab.cpp:9481 src/slic3r/GUI/Tab.cpp:10007
+#: src/slic3r/GUI/Tab.cpp:2895 src/slic3r/GUI/Tab.cpp:5239 src/slic3r/GUI/Tab.cpp:6176
+#: src/slic3r/GUI/Tab.cpp:6260 src/slic3r/GUI/Tab.cpp:9488 src/slic3r/GUI/Tab.cpp:10014
 msgid "Profile dependencies"
 msgstr "配置文件依赖"
 
@@ -26117,13 +26123,13 @@ msgstr "添加打印设置覆盖"
 msgid "Search print settings"
 msgstr "搜索打印设置"
 
-#: src/slic3r/GUI/Tab.cpp:3769 src/slic3r/GUI/Tab.cpp:3796 src/slic3r/GUI/Tab.cpp:9843
-#: src/slic3r/GUI/Tab.cpp:9925
+#: src/slic3r/GUI/Tab.cpp:3769 src/slic3r/GUI/Tab.cpp:3796 src/slic3r/GUI/Tab.cpp:9850
+#: src/slic3r/GUI/Tab.cpp:9932
 msgid "This setting is locked because its override checkbox is disabled."
 msgstr "此设置已锁定，因为其覆盖复选框已禁用。"
 
 #. TRN: Page title in Material Settings in SLA mode.
-#: src/slic3r/GUI/Tab.cpp:3842 src/slic3r/GUI/Tab.cpp:9880
+#: src/slic3r/GUI/Tab.cpp:3842 src/slic3r/GUI/Tab.cpp:9887
 msgid "Material Overrides"
 msgstr "耗材参数替换"
 
@@ -26185,8 +26191,8 @@ msgstr "请输入绝对风扇速度、带符号的风扇速度偏移量或带符
 msgid "Invalid advanced fan speed"
 msgstr "高级风扇速度无效"
 
-#: src/slic3r/GUI/Tab.cpp:4831 src/slic3r/GUI/Tab.cpp:4832 src/slic3r/GUI/Tab.cpp:9403
-#: src/slic3r/GUI/Tab.cpp:9405 src/slic3r/GUI/Tab.hpp:564
+#: src/slic3r/GUI/Tab.cpp:4831 src/slic3r/GUI/Tab.cpp:4832 src/slic3r/GUI/Tab.cpp:9410
+#: src/slic3r/GUI/Tab.cpp:9412 src/slic3r/GUI/Tab.hpp:564
 msgid "Material"
 msgstr "材料"
 
@@ -26299,7 +26305,7 @@ msgstr ""
 "Klipper G-code风格不支持将机器限制发送到G代码。\n"
 "选项切换为“用于时间估计”。"
 
-#: src/slic3r/GUI/Tab.cpp:5721 src/slic3r/GUI/Tab.cpp:6190
+#: src/slic3r/GUI/Tab.cpp:5721 src/slic3r/GUI/Tab.cpp:6191
 msgid "Size and coordinates"
 msgstr "大小和坐标"
 
@@ -26312,16 +26318,16 @@ msgstr "功能"
 msgid "Slicer Warnings"
 msgstr "Slicer Warnings"
 
-#: src/slic3r/GUI/Tab.cpp:5825
+#: src/slic3r/GUI/Tab.cpp:5826
 #, boost-format
 msgid "Reducing the extruder count permanently removes the settings for: %1%. Continue?"
 msgstr "减少挤出机数量将永久删除以下设置：%1%。是否继续？"
 
-#: src/slic3r/GUI/Tab.cpp:5826
+#: src/slic3r/GUI/Tab.cpp:5827
 msgid "Reduce extruder count"
 msgstr "减少挤出机数量"
 
-#: src/slic3r/GUI/Tab.cpp:5863
+#: src/slic3r/GUI/Tab.cpp:5864
 msgid ""
 "This is a single extruder multimaterial printer, \n"
 "all extruders must have the same nozzle diameter, 'High flow' state, and maximum nozzle "
@@ -26332,11 +26338,11 @@ msgstr ""
 "所有挤出机必须具有相同的喷嘴直径、High flow 状态和最大喷嘴温度。\n"
 "是否将所有挤出机的这些值更改为第一个挤出机的值？"
 
-#: src/slic3r/GUI/Tab.cpp:5866 src/slic3r/GUI/Tab.cpp:6692 src/slic3r/GUI/Tab.cpp:6720
+#: src/slic3r/GUI/Tab.cpp:5867 src/slic3r/GUI/Tab.cpp:6699 src/slic3r/GUI/Tab.cpp:6727
 msgid "Extruder settings do not match"
 msgstr "挤出机设置不匹配"
 
-#: src/slic3r/GUI/Tab.cpp:5959
+#: src/slic3r/GUI/Tab.cpp:5960
 msgid ""
 "The selected G-code flavor does not support the machine limitation for Stealth mode.\n"
 "Stealth mode will not be applied and will be disabled."
@@ -26344,167 +26350,167 @@ msgstr ""
 "所选的G-code风格不支持隐形模式的机器限制。\n"
 "隐形模式将不会应用，并且将被禁用。"
 
-#: src/slic3r/GUI/Tab.cpp:5967
+#: src/slic3r/GUI/Tab.cpp:5968
 msgid "G-code flavor is switched"
 msgstr "G-code风格已切换"
 
-#: src/slic3r/GUI/Tab.cpp:5978
+#: src/slic3r/GUI/Tab.cpp:5979
 msgid "Thumbnails"
 msgstr "缩略图"
 
-#: src/slic3r/GUI/Tab.cpp:5981
+#: src/slic3r/GUI/Tab.cpp:5982
 msgid "Small"
 msgstr "小"
 
-#: src/slic3r/GUI/Tab.cpp:5986
+#: src/slic3r/GUI/Tab.cpp:5987
 msgid "Big"
 msgstr "大"
 
-#: src/slic3r/GUI/Tab.cpp:6004
+#: src/slic3r/GUI/Tab.cpp:6005
 msgid "Sequential printing limits"
 msgstr "顺序打印限制"
 
-#: src/slic3r/GUI/Tab.cpp:6017 src/slic3r/GUI/Tab.cpp:6018
+#: src/slic3r/GUI/Tab.cpp:6018 src/slic3r/GUI/Tab.cpp:6019
 msgid "Clear machine model"
 msgstr "清除机器模型"
 
-#: src/slic3r/GUI/Tab.cpp:6021
+#: src/slic3r/GUI/Tab.cpp:6022
 msgid "Edit machine model…"
 msgstr "编辑机器模型…"
 
-#: src/slic3r/GUI/Tab.cpp:6062
+#: src/slic3r/GUI/Tab.cpp:6063
 msgid "Start G-Code options"
 msgstr "启动G-Code选项"
 
-#: src/slic3r/GUI/Tab.cpp:6197
+#: src/slic3r/GUI/Tab.cpp:6198
 msgid "Display"
 msgstr "显示"
 
-#: src/slic3r/GUI/Tab.cpp:6212 src/slic3r/GUI/Tab.cpp:9510
+#: src/slic3r/GUI/Tab.cpp:6213 src/slic3r/GUI/Tab.cpp:9517
 msgid "Tilt"
 msgstr "倾斜"
 
-#: src/slic3r/GUI/Tab.cpp:6216
+#: src/slic3r/GUI/Tab.cpp:6217
 msgid "Tilt time"
 msgstr "倾斜时间"
 
-#: src/slic3r/GUI/Tab.cpp:6223 src/slic3r/GUI/Tab.cpp:9451
+#: src/slic3r/GUI/Tab.cpp:6224 src/slic3r/GUI/Tab.cpp:9458
 msgid "Corrections"
 msgstr "修正"
 
-#: src/slic3r/GUI/Tab.cpp:6236 src/slic3r/GUI/Tab.cpp:9447
+#: src/slic3r/GUI/Tab.cpp:6237 src/slic3r/GUI/Tab.cpp:9454
 msgid "Exposure"
 msgstr "曝光"
 
-#: src/slic3r/GUI/Tab.cpp:6243
+#: src/slic3r/GUI/Tab.cpp:6244
 msgid "Output"
 msgstr "输出"
 
-#: src/slic3r/GUI/Tab.cpp:6542
+#: src/slic3r/GUI/Tab.cpp:6543
 msgid "Values in this column are for Normal mode"
 msgstr "此列中的值用于正常模式"
 
-#: src/slic3r/GUI/Tab.cpp:6543
+#: src/slic3r/GUI/Tab.cpp:6544
 msgid "Values in this column are for Stealth mode"
 msgstr "此列中的值用于隐身模式"
 
-#: src/slic3r/GUI/Tab.cpp:6550
+#: src/slic3r/GUI/Tab.cpp:6551
 msgid "Maximum feedrates"
 msgstr "最大进给率"
 
-#: src/slic3r/GUI/Tab.cpp:6555
+#: src/slic3r/GUI/Tab.cpp:6556
 msgid "Maximum accelerations"
 msgstr "最大加速度"
 
-#: src/slic3r/GUI/Tab.cpp:6564
+#: src/slic3r/GUI/Tab.cpp:6565
 msgid "Jerk limits"
 msgstr "抖动限制"
 
-#: src/slic3r/GUI/Tab.cpp:6572
+#: src/slic3r/GUI/Tab.cpp:6573
 msgid "Minimum feedrates"
 msgstr "最小进给率"
 
-#: src/slic3r/GUI/Tab.cpp:6614
+#: src/slic3r/GUI/Tab.cpp:6615
 msgid "Printhead"
 msgstr "打印头"
 
-#: src/slic3r/GUI/Tab.cpp:6661
+#: src/slic3r/GUI/Tab.cpp:6668
 msgid ""
 "This is a single extruder multimaterial printer, diameters of all extruders will be set to the "
 "new value. Do you want to proceed?"
 msgstr "这是一台单挤出机多材料打印机，所有挤出机的直径都将设置为新的值。是否要继续？"
 
-#: src/slic3r/GUI/Tab.cpp:6690
+#: src/slic3r/GUI/Tab.cpp:6697
 msgid ""
 "This is a single extruder multimaterial printer, 'high_flow' state of all extruders will be set "
 "to the new value. Do you want to proceed?"
 msgstr "这是一台单挤出机多材料打印机，所有挤出机的“high_flow”状态都将设为新值。是否继续？"
 
-#: src/slic3r/GUI/Tab.cpp:6718
+#: src/slic3r/GUI/Tab.cpp:6725
 msgid ""
 "This is a single extruder multimaterial printer, maximum nozzle temperature of all extruders will "
 "be set to the new value. Do you want to proceed?"
 msgstr "这是单挤出机多材料打印机。所有挤出机的最大喷嘴温度都将设为新值。是否继续？"
 
-#: src/slic3r/GUI/Tab.cpp:6764
+#: src/slic3r/GUI/Tab.cpp:6771
 #, boost-format
 msgid "Printhead labels must be unique. \"%1%\" is already used by another printhead."
 msgstr "打印头名称必须唯一。\"%1%\" 已被另一个打印头使用。"
 
-#: src/slic3r/GUI/Tab.cpp:6765
+#: src/slic3r/GUI/Tab.cpp:6772
 msgid "Duplicate printhead label"
 msgstr "重复的打印头名称"
 
-#: src/slic3r/GUI/Tab.cpp:6792
+#: src/slic3r/GUI/Tab.cpp:6799
 #, boost-format
 msgid "Printhead firmware tokens must be unique. \"%1%\" is already used by another printhead."
 msgstr "打印头固件标识必须唯一。\"%1%\" 已被另一个打印头使用。"
 
-#: src/slic3r/GUI/Tab.cpp:6793
+#: src/slic3r/GUI/Tab.cpp:6800
 msgid "Duplicate printhead firmware token"
 msgstr "重复的打印头固件标识"
 
-#: src/slic3r/GUI/Tab.cpp:6820
+#: src/slic3r/GUI/Tab.cpp:6827
 msgid "Reset to Material Color"
 msgstr "重置为耗材颜色"
 
-#: src/slic3r/GUI/Tab.cpp:6856
+#: src/slic3r/GUI/Tab.cpp:6863
 msgid "Apply below setting to other extruders"
 msgstr "将以下设置应用于其他挤出机"
 
-#: src/slic3r/GUI/Tab.cpp:6901
+#: src/slic3r/GUI/Tab.cpp:6908
 msgid "Layer height limits"
 msgstr "层高度限制"
 
-#: src/slic3r/GUI/Tab.cpp:6928
+#: src/slic3r/GUI/Tab.cpp:6935
 msgid "Position (for multi-extruder printers)"
 msgstr "位置（适用于多挤出打印机）"
 
-#: src/slic3r/GUI/Tab.cpp:6931
+#: src/slic3r/GUI/Tab.cpp:6938
 msgid "Travel lift"
 msgstr "空驶抬升"
 
-#: src/slic3r/GUI/Tab.cpp:6938
+#: src/slic3r/GUI/Tab.cpp:6945
 msgid "Only lift"
 msgstr "仅抬升"
 
-#: src/slic3r/GUI/Tab.cpp:6955
+#: src/slic3r/GUI/Tab.cpp:6962
 msgid "Retraction when tool is disabled (advanced settings for multi-extruder setups)"
 msgstr "工具禁用时的回抽 (多挤出机设置的高级设置)"
 
-#: src/slic3r/GUI/Tab.cpp:6959
+#: src/slic3r/GUI/Tab.cpp:6966
 msgid "Retraction triggers"
 msgstr "回抽触发条件"
 
-#: src/slic3r/GUI/Tab.cpp:7022 src/slic3r/GUI/Tab.cpp:7030
+#: src/slic3r/GUI/Tab.cpp:7029 src/slic3r/GUI/Tab.cpp:7037
 msgid "Single extruder MM setup"
 msgstr "单挤出机 MM 设置"
 
-#: src/slic3r/GUI/Tab.cpp:7031
+#: src/slic3r/GUI/Tab.cpp:7038
 msgid "Single extruder multimaterial parameters"
 msgstr "单挤出机多材料参数"
 
-#: src/slic3r/GUI/Tab.cpp:7348
+#: src/slic3r/GUI/Tab.cpp:7355
 msgid ""
 "The Wipe option is not available when using the Firmware Retraction mode.\n"
 "\n"
@@ -26514,95 +26520,95 @@ msgstr ""
 "\n"
 "我应禁用它，以便启用固件回抽？"
 
-#: src/slic3r/GUI/Tab.cpp:7350
+#: src/slic3r/GUI/Tab.cpp:7357
 msgid "Firmware Retraction"
 msgstr "固件回抽"
 
-#: src/slic3r/GUI/Tab.cpp:7730
+#: src/slic3r/GUI/Tab.cpp:7737
 msgid "New printer preset selected"
 msgstr "已选择新打印机预设"
 
-#: src/slic3r/GUI/Tab.cpp:8166
+#: src/slic3r/GUI/Tab.cpp:8173
 msgid "Advanced profile comparison/edit"
 msgstr "高级配置文件比较/编辑"
 
-#: src/slic3r/GUI/Tab.cpp:8167
+#: src/slic3r/GUI/Tab.cpp:8174
 msgid "Compare preset with another"
 msgstr "将预设与另一个进行比较"
 
-#: src/slic3r/GUI/Tab.cpp:8217
+#: src/slic3r/GUI/Tab.cpp:8224
 msgid "Detached"
 msgstr "独立的"
 
-#: src/slic3r/GUI/Tab.cpp:8313
+#: src/slic3r/GUI/Tab.cpp:8320
 msgid "The physical printer below is based on the preset, you are going to rename."
 msgid_plural "The physical printers below are based on the preset, you are going to rename."
 msgstr[0] "下面的物理打印机是基于预设的，你要重新命名。"
 
-#: src/slic3r/GUI/Tab.cpp:8318
+#: src/slic3r/GUI/Tab.cpp:8325
 msgid "Note, that the selected preset will be renamed in this printer too."
 msgid_plural "Note, that the selected preset will be renamed in these printers too."
 msgstr[0] "请注意，所选预设也将在此打印机中重命名。"
 
-#: src/slic3r/GUI/Tab.cpp:8395
+#: src/slic3r/GUI/Tab.cpp:8402
 msgid "remove"
 msgstr "移除"
 
-#: src/slic3r/GUI/Tab.cpp:8395
+#: src/slic3r/GUI/Tab.cpp:8402
 msgid "delete"
 msgstr "删除"
 
-#: src/slic3r/GUI/Tab.cpp:8403
+#: src/slic3r/GUI/Tab.cpp:8410
 msgid "It's a last preset for this physical printer."
 msgstr "这是这台物理打印机的最后一次预设。"
 
-#: src/slic3r/GUI/Tab.cpp:8409
+#: src/slic3r/GUI/Tab.cpp:8416
 #, boost-format
 msgid "Are you sure you want to delete \"%1%\" preset from the physical printer \"%2%\"?"
 msgstr "是否确实要从物理打印机 \"%2%\" 中删除 \"%1%\" 预设？"
 
-#: src/slic3r/GUI/Tab.cpp:8421
+#: src/slic3r/GUI/Tab.cpp:8428
 msgid "The physical printer below is based on the preset, you are going to delete."
 msgid_plural "The physical printers below are based on the preset, you are going to delete."
 msgstr[0] "下面的物理打印机基于此预设，您将要删除。"
 
-#: src/slic3r/GUI/Tab.cpp:8426
+#: src/slic3r/GUI/Tab.cpp:8433
 msgid "Note, that the selected preset will be deleted from this printer too."
 msgid_plural "Note, that the selected preset will be deleted from these printers too."
 msgstr[0] "请注意，选定的预设也将从这些打印机中删除。"
 
-#: src/slic3r/GUI/Tab.cpp:8431
+#: src/slic3r/GUI/Tab.cpp:8438
 msgid "The physical printer below is based only on the preset, you are going to delete."
 msgid_plural "The physical printers below are based only on the preset, you are going to delete."
 msgstr[0] "下面的物理打印机仅基于此预设，您将要删除。"
 
-#: src/slic3r/GUI/Tab.cpp:8436
+#: src/slic3r/GUI/Tab.cpp:8443
 msgid "Note, that this printer will be deleted after deleting the selected preset."
 msgid_plural "Note, that these printers will be deleted after deleting the selected preset."
 msgstr[0] "请注意，删除选定预设后，这些打印机将被删除。"
 
 #. TRN "remove/delete"
-#: src/slic3r/GUI/Tab.cpp:8442
+#: src/slic3r/GUI/Tab.cpp:8449
 #, boost-format
 msgid "Are you sure you want to %1% the selected preset?"
 msgstr "是否确实要将所选预设 %1%？"
 
 #. TRN Settings Tabs: Button in toolbar: "Remove/Delete"
-#: src/slic3r/GUI/Tab.cpp:8447
+#: src/slic3r/GUI/Tab.cpp:8454
 #, boost-format
 msgid "%1% Preset"
 msgstr "%1% 预设"
 
-#: src/slic3r/GUI/Tab.cpp:8537 src/slic3r/GUI/Tab.cpp:8958 src/slic3r/GUI/Tab.cpp:9000
-#: src/slic3r/GUI/Tab.cpp:9040
+#: src/slic3r/GUI/Tab.cpp:8544 src/slic3r/GUI/Tab.cpp:8965 src/slic3r/GUI/Tab.cpp:9007
+#: src/slic3r/GUI/Tab.cpp:9047
 msgid "Set"
 msgstr "设置"
 
-#: src/slic3r/GUI/Tab.cpp:8768
+#: src/slic3r/GUI/Tab.cpp:8775
 msgid "Regular expression"
 msgstr "正则表达式"
 
-#: src/slic3r/GUI/Tab.cpp:8772
+#: src/slic3r/GUI/Tab.cpp:8779
 msgid "Case insensitive"
 msgstr "不区分大小写"
 
@@ -26610,19 +26616,19 @@ msgstr "不区分大小写"
 msgid "Whole word"
 msgstr "整字"
 
-#: src/slic3r/GUI/Tab.cpp:8780
+#: src/slic3r/GUI/Tab.cpp:8787
 msgid "Match single line"
 msgstr "匹配单线"
 
-#: src/slic3r/GUI/Tab.cpp:8918
+#: src/slic3r/GUI/Tab.cpp:8925
 msgid "Are you sure you want to delete all substitutions?"
 msgstr "是否确实要删除所有替换？"
 
-#: src/slic3r/GUI/Tab.cpp:9136
+#: src/slic3r/GUI/Tab.cpp:9143
 msgid "Machine limits will be emitted to G-code and used to estimate print time."
 msgstr "机器限制将发送到 G-Code，并用于估计打印时间。"
 
-#: src/slic3r/GUI/Tab.cpp:9139
+#: src/slic3r/GUI/Tab.cpp:9146
 msgid ""
 "Machine limits will NOT be emitted to G-code, however they will be used to estimate print time, "
 "which may therefore not be accurate as the printer may apply a different set of machine limits."
@@ -26630,27 +26636,27 @@ msgstr ""
 "机器限制不会发送到 G-Code，但它们将用于估计打印时间，因此可能不准确，因为打印机可能会应用不同的机"
 "器限制集。"
 
-#: src/slic3r/GUI/Tab.cpp:9143
+#: src/slic3r/GUI/Tab.cpp:9150
 msgid "Machine limits are not set, therefore the print time estimate may not be accurate."
 msgstr "未设置机器限制，因此打印时间估计可能不准确。"
 
-#: src/slic3r/GUI/Tab.cpp:9165
+#: src/slic3r/GUI/Tab.cpp:9172
 msgid "LOCKED LOCK"
 msgstr "锁定锁"
 
 #. TRN Description for "LOCKED LOCK"
-#: src/slic3r/GUI/Tab.cpp:9167
+#: src/slic3r/GUI/Tab.cpp:9174
 msgid ""
 "indicates that the settings are the same as the system (or default) values for the current option "
 "group"
 msgstr "指示设置与当前选项组的系统(或默认值)值相同"
 
-#: src/slic3r/GUI/Tab.cpp:9169
+#: src/slic3r/GUI/Tab.cpp:9176
 msgid "UNLOCKED LOCK"
 msgstr "解锁锁"
 
 #. TRN Description for "UNLOCKED LOCK"
-#: src/slic3r/GUI/Tab.cpp:9171
+#: src/slic3r/GUI/Tab.cpp:9178
 msgid ""
 "indicates that some settings were changed and are not equal to the system (or default) values for "
 "the current option group.\n"
@@ -26660,12 +26666,12 @@ msgstr ""
 "指示某些设置已更改,并且不等于当前选项组的系统(或默认值)值。\n"
 "单击\"锁定锁定\"图标可将当前选项组的所有设置重置为系统(或默认值)值。"
 
-#: src/slic3r/GUI/Tab.cpp:9176
+#: src/slic3r/GUI/Tab.cpp:9183
 msgid "WHITE BULLET"
 msgstr "灰色点"
 
 #. TRN Description for "WHITE BULLET"
-#: src/slic3r/GUI/Tab.cpp:9178
+#: src/slic3r/GUI/Tab.cpp:9185
 msgid ""
 "for the left button: indicates a non-system (or non-default) preset,\n"
 "for the right button: indicates that the settings hasn't been modified."
@@ -26673,12 +26679,12 @@ msgstr ""
 "对于左侧按钮:指示非系统(或非默认)预设，\n"
 "对于右侧按钮:指示设置尚未修改。"
 
-#: src/slic3r/GUI/Tab.cpp:9181
+#: src/slic3r/GUI/Tab.cpp:9188
 msgid "BACK ARROW"
 msgstr "后箭头"
 
 #. TRN Description for "BACK ARROW"
-#: src/slic3r/GUI/Tab.cpp:9183
+#: src/slic3r/GUI/Tab.cpp:9190
 msgid ""
 "indicates that the settings were changed and are not equal to the last saved preset for the "
 "current option group.\n"
@@ -26688,22 +26694,22 @@ msgstr ""
 "指示设置已更改,不等于当前选项组的最后一个保存预设。\n"
 "单击\"后退箭头\"图标可将当前选项组的所有设置重置为上次保存的预设。"
 
-#: src/slic3r/GUI/Tab.cpp:9188
+#: src/slic3r/GUI/Tab.cpp:9195
 msgid "EDIT VALUE"
 msgstr "编辑数值"
 
 #. TRN Description for "EDIT VALUE" in the Help dialog (the icon is currently used only to edit custom gcodes).
-#: src/slic3r/GUI/Tab.cpp:9190
+#: src/slic3r/GUI/Tab.cpp:9197
 msgid "clicking this icon opens a dialog allowing to edit this value."
 msgstr "单击此图标可打开用于编辑该值的对话框。"
 
-#: src/slic3r/GUI/Tab.cpp:9197
+#: src/slic3r/GUI/Tab.cpp:9204
 msgid ""
 "LOCKED LOCK icon indicates that the settings are the same as the system (or default) values for "
 "the current option group"
 msgstr "锁定锁定图标表示设置与当前选项组的系统(或默认值)值相同"
 
-#: src/slic3r/GUI/Tab.cpp:9199
+#: src/slic3r/GUI/Tab.cpp:9206
 msgid ""
 "UNLOCKED LOCK icon indicates that some settings were changed and are not equal to the system (or "
 "default) values for the current option group.\n"
@@ -26712,17 +26718,17 @@ msgstr ""
 "锁定的锁图标指示某些设置已更改,并且不等于当前选项组的系统(或默认值)值。\n"
 "单击此处可将当前选项组的所有设置重置为系统(或默认值)值。"
 
-#: src/slic3r/GUI/Tab.cpp:9202
+#: src/slic3r/GUI/Tab.cpp:9209
 msgid "WHITE BULLET icon indicates a non system (or non default) preset."
 msgstr "灰色点图标表示非系统(或非默认)预设。"
 
-#: src/slic3r/GUI/Tab.cpp:9205
+#: src/slic3r/GUI/Tab.cpp:9212
 msgid ""
 "WHITE BULLET icon indicates that the settings are the same as in the last saved preset for the "
 "current option group."
 msgstr "灰色点图标表示设置与当前选项组上次保存的预设中的设置相同。"
 
-#: src/slic3r/GUI/Tab.cpp:9207
+#: src/slic3r/GUI/Tab.cpp:9214
 msgid ""
 "BACK ARROW icon indicates that the settings were changed and are not equal to the last saved "
 "preset for the current option group.\n"
@@ -26731,11 +26737,11 @@ msgstr ""
 "后退箭头图标表示设置已更改，不等于当前选项组的最后保存预设。\n"
 "单击此处可将当前选项组的所有设置重置为上次保存的预设。"
 
-#: src/slic3r/GUI/Tab.cpp:9213
+#: src/slic3r/GUI/Tab.cpp:9220
 msgid "LOCKED LOCK icon indicates that the value is the same as the system (or default) value."
 msgstr "锁定锁定图标表示该值与系统(或默认值)值相同。"
 
-#: src/slic3r/GUI/Tab.cpp:9214
+#: src/slic3r/GUI/Tab.cpp:9221
 msgid ""
 "UNLOCKED LOCK icon indicates that the value was changed and is not equal to the system (or "
 "default) value.\n"
@@ -26744,11 +26750,11 @@ msgstr ""
 "锁定的锁 图标指示该值已更改,不等于系统(或默认值)值。\n"
 "单击以将当前值重置为系统(或默认值)值。"
 
-#: src/slic3r/GUI/Tab.cpp:9220
+#: src/slic3r/GUI/Tab.cpp:9227
 msgid "WHITE BULLET icon indicates that the value is the same as in the last saved preset."
 msgstr "灰色点图标表示该值与上次保存的预设中的值相同。"
 
-#: src/slic3r/GUI/Tab.cpp:9221
+#: src/slic3r/GUI/Tab.cpp:9228
 msgid ""
 "BACK ARROW icon indicates that the value was changed and is not equal to the last saved preset.\n"
 "Click to reset current value to the last saved preset."
@@ -26756,62 +26762,62 @@ msgstr ""
 "后退箭头图标指示该值已更改，不等于上次保存的预设。\n"
 "单击以将当前值重置为上次保存的预设。"
 
-#: src/slic3r/GUI/Tab.cpp:9501 src/slic3r/GUI/Tab.cpp:9504 src/slic3r/GUI/Tab.cpp:9514
+#: src/slic3r/GUI/Tab.cpp:9508 src/slic3r/GUI/Tab.cpp:9511 src/slic3r/GUI/Tab.cpp:9521
 msgid "Material printing profile"
 msgstr "材料打印配置文件"
 
-#: src/slic3r/GUI/Tab.cpp:9545
+#: src/slic3r/GUI/Tab.cpp:9552
 msgid "Values in this column are applied when layer area is smaller than area_fill."
 msgstr "当层面积小于 area_fill 时，应用此列中的值。"
 
-#: src/slic3r/GUI/Tab.cpp:9548
+#: src/slic3r/GUI/Tab.cpp:9555
 msgid "Values in this column are applied when layer area is larger than area_fill."
 msgstr "当层面积大于 area_fill 时，应用此列中的值。"
 
 #. TRN: 'Profile' in this context denotes a group of parameters used to configure
 #. layer separation procedure for SLA printers.
-#: src/slic3r/GUI/Tab.cpp:9573
+#: src/slic3r/GUI/Tab.cpp:9580
 msgid "Profile settings"
 msgstr "配置文件设置"
 
-#: src/slic3r/GUI/Tab.cpp:9594
+#: src/slic3r/GUI/Tab.cpp:9601
 msgid "Set default values for fast print speed"
 msgstr "设置快速打印速度的默认值"
 
-#: src/slic3r/GUI/Tab.cpp:9595
+#: src/slic3r/GUI/Tab.cpp:9602
 msgid "Set default values for slow print speed"
 msgstr "设置慢速打印速度的默认值"
 
-#: src/slic3r/GUI/Tab.cpp:9596
+#: src/slic3r/GUI/Tab.cpp:9603
 msgid "Set default values for high viscosity print speed"
 msgstr "设置高黏度打印速度的默认值"
 
-#: src/slic3r/GUI/Tab.cpp:9691
+#: src/slic3r/GUI/Tab.cpp:9698
 #, boost-format
 msgid "The current Z-axis height correction is: %1% mm"
 msgstr "当前 Z 轴高度校正为：%1% mm"
 
-#: src/slic3r/GUI/Tab.cpp:9769
+#: src/slic3r/GUI/Tab.cpp:9776
 msgid "Support head"
 msgstr "支撑头"
 
-#: src/slic3r/GUI/Tab.cpp:9774
+#: src/slic3r/GUI/Tab.cpp:9781
 msgid "Support pillar"
 msgstr "支撑支柱"
 
-#: src/slic3r/GUI/Tab.cpp:9797
+#: src/slic3r/GUI/Tab.cpp:9804
 msgid "Connection of the support sticks and junctions"
 msgstr "支撑杆和接头的连接"
 
-#: src/slic3r/GUI/Tab.cpp:9823 src/slic3r/GUI/Tab.cpp:9965
+#: src/slic3r/GUI/Tab.cpp:9830 src/slic3r/GUI/Tab.cpp:9972
 msgid "Branching"
 msgstr "分支"
 
-#: src/slic3r/GUI/Tab.cpp:9967
+#: src/slic3r/GUI/Tab.cpp:9974
 msgid "Automatic generation"
 msgstr "自动生成"
 
-#: src/slic3r/GUI/Tab.cpp:10035
+#: src/slic3r/GUI/Tab.cpp:10042
 #, boost-format
 msgid ""
 "\"%1%\" is disabled because \"%2%\" is on in \"%3%\" category.\n"

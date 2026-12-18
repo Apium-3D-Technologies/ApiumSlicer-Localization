@@ -320,48 +320,48 @@ msgstr "SL1 SVG archive"
 
 #: src/libslic3r/GCode.cpp:679 src/libslic3r/GCode.cpp:4037 src/libslic3r/PrintConfig.cpp:5549
 #: src/libslic3r/PrintConfig.cpp:5568 src/libslic3r/SlicingNotification.cpp:273
-#: src/slic3r/GUI/Tab.cpp:5200 src/slic3r/GUI/Tab.cpp:6050
+#: src/slic3r/GUI/Tab.cpp:5200 src/slic3r/GUI/Tab.cpp:6051
 msgid "Start G-code"
 msgstr "Start G-code"
 
 #: src/libslic3r/GCode.cpp:680 src/libslic3r/GCode.cpp:4313 src/libslic3r/PrintConfig.cpp:2155
 #: src/libslic3r/PrintConfig.cpp:2165 src/libslic3r/SlicingNotification.cpp:274
-#: src/slic3r/GUI/Tab.cpp:5211 src/slic3r/GUI/Tab.cpp:6065
+#: src/slic3r/GUI/Tab.cpp:5211 src/slic3r/GUI/Tab.cpp:6066
 msgid "End G-code"
 msgstr "End G-code"
 
 #: src/libslic3r/GCode.cpp:681 src/libslic3r/GCode.cpp:7306 src/libslic3r/PrintConfig.cpp:1507
-#: src/libslic3r/SlicingNotification.cpp:275 src/slic3r/GUI/Tab.cpp:6077
+#: src/libslic3r/SlicingNotification.cpp:275 src/slic3r/GUI/Tab.cpp:6078
 msgid "Before layer change G-code"
 msgstr "Before layer change G-code"
 
 #: src/libslic3r/GCode.cpp:682 src/libslic3r/GCode.cpp:7355 src/libslic3r/PrintConfig.cpp:4200
-#: src/libslic3r/SlicingNotification.cpp:276 src/slic3r/GUI/Tab.cpp:6089
+#: src/libslic3r/SlicingNotification.cpp:276 src/slic3r/GUI/Tab.cpp:6090
 msgid "After layer change G-code"
 msgstr "After layer change G-code"
 
 #: src/libslic3r/GCode.cpp:683 src/libslic3r/GCode.cpp:11923 src/libslic3r/PrintConfig.cpp:6480
-#: src/libslic3r/SlicingNotification.cpp:277 src/slic3r/GUI/Tab.cpp:6101
+#: src/libslic3r/SlicingNotification.cpp:277 src/slic3r/GUI/Tab.cpp:6102
 msgid "Tool change G-code"
 msgstr "Tool change G-code"
 
 #: src/libslic3r/GCode.cpp:684 src/libslic3r/GCode.cpp:4133
-#: src/libslic3r/SlicingNotification.cpp:278 src/slic3r/GUI/Tab.cpp:6113
+#: src/libslic3r/SlicingNotification.cpp:278 src/slic3r/GUI/Tab.cpp:6114
 msgid "Between objects G-code (for sequential printing)"
 msgstr "Between objects G-code (for sequential printing)"
 
 #: src/libslic3r/GCode.cpp:685 src/libslic3r/GCode.cpp:5873
-#: src/libslic3r/SlicingNotification.cpp:281 src/slic3r/GUI/Tab.cpp:6125
+#: src/libslic3r/SlicingNotification.cpp:281 src/slic3r/GUI/Tab.cpp:6126
 msgid "Color Change G-code"
 msgstr "Color Change G-code"
 
 #: src/libslic3r/GCode.cpp:686 src/libslic3r/GCode.cpp:5878 src/libslic3r/PrintConfig.cpp:5594
-#: src/libslic3r/SlicingNotification.cpp:282 src/slic3r/GUI/Tab.cpp:6136
+#: src/libslic3r/SlicingNotification.cpp:282 src/slic3r/GUI/Tab.cpp:6137
 msgid "Pause Print G-code"
 msgstr "Pause Print G-code"
 
 #: src/libslic3r/GCode.cpp:687 src/libslic3r/GCode.cpp:5895
-#: src/libslic3r/SlicingNotification.cpp:283 src/slic3r/GUI/Tab.cpp:6147
+#: src/libslic3r/SlicingNotification.cpp:283 src/slic3r/GUI/Tab.cpp:6148
 msgid "Template Custom G-code"
 msgstr "Template Custom G-code"
 
@@ -377,8 +377,8 @@ msgstr "Filament End G-code"
 
 #: src/libslic3r/GCode.cpp:705 src/libslic3r/GCode.cpp:5900 src/libslic3r/PrintConfig.cpp:5603
 #: src/libslic3r/SlicingNotification.cpp:284 src/slic3r/GUI/GCodeViewer.cpp:1169
-#: src/slic3r/GUI/Tab.cpp:5199 src/slic3r/GUI/Tab.cpp:6045 src/slic3r/GUI/Tab.cpp:6416
-#: src/slic3r/GUI/Tab.cpp:6426 src/slic3r/GUI/Tab.cpp:9106
+#: src/slic3r/GUI/Tab.cpp:5199 src/slic3r/GUI/Tab.cpp:6046 src/slic3r/GUI/Tab.cpp:6417
+#: src/slic3r/GUI/Tab.cpp:6427 src/slic3r/GUI/Tab.cpp:9113
 msgid "Custom G-code"
 msgstr "Custom G-code"
 
@@ -411,7 +411,7 @@ msgstr "Invalid numeric input."
 msgid "Nozzle temperature slider"
 msgstr "Nozzle temperature slider"
 
-#: src/libslic3r/GCode.cpp:1389 src/libslic3r/Print.cpp:996 src/libslic3r/PrintConfig.cpp:9076
+#: src/libslic3r/GCode.cpp:1389 src/libslic3r/Print.cpp:1009 src/libslic3r/PrintConfig.cpp:9078
 msgid ""
 "Invalid zoneheater gradient: begin must be less than end, object positions must be within 0-100%, "
 "and powers must be within 0-100%."
@@ -614,83 +614,83 @@ msgstr ""
 "The minimal chamber temperature for T%1% is %2% °C, which exceeds the printer's maximum heated "
 "chamber temperature of %3% °C."
 
-#: src/libslic3r/Print.cpp:757
+#: src/libslic3r/Print.cpp:770
 msgid "All objects are outside of the print volume."
 msgstr "All objects are outside of the print volume."
 
-#: src/libslic3r/Print.cpp:760
+#: src/libslic3r/Print.cpp:773
 msgid "The supplied settings will cause an empty print."
 msgstr "The supplied settings will cause an empty print."
 
-#: src/libslic3r/Print.cpp:1024
+#: src/libslic3r/Print.cpp:1037
 msgid "Zoneheater commands were skipped because requirements are not met:"
 msgstr "Zoneheater commands were skipped because requirements are not met:"
 
-#: src/libslic3r/Print.cpp:1081
+#: src/libslic3r/Print.cpp:1094
 msgid "center percent clamped to [0,100]"
 msgstr "center percent clamped to [0,100]"
 
-#: src/libslic3r/Print.cpp:1082
+#: src/libslic3r/Print.cpp:1095
 msgid "center mm clamped to >= 0"
 msgstr "center mm clamped to >= 0"
 
-#: src/libslic3r/Print.cpp:1083
+#: src/libslic3r/Print.cpp:1096
 msgid "center width clamped to layer model width"
 msgstr "center width clamped to layer model width"
 
-#: src/libslic3r/Print.cpp:1084
+#: src/libslic3r/Print.cpp:1097
 msgid "edge percent clamped to [0,100]"
 msgstr "edge percent clamped to [0,100]"
 
-#: src/libslic3r/Print.cpp:1085
+#: src/libslic3r/Print.cpp:1098
 msgid "edge mm clamped to >= 0"
 msgstr "edge mm clamped to >= 0"
 
-#: src/libslic3r/Print.cpp:1086
+#: src/libslic3r/Print.cpp:1099
 msgid "edge width clamped to layer model width"
 msgstr "edge width clamped to layer model width"
 
-#: src/libslic3r/Print.cpp:1099
+#: src/libslic3r/Print.cpp:1112
 msgid "center/edge overlap (center overrides edge, hard transition)"
 msgstr "center/edge overlap (center overrides edge, hard transition)"
 
-#: src/libslic3r/Print.cpp:1104
+#: src/libslic3r/Print.cpp:1117
 msgid "Zoneheater cranial widths were clamped:"
 msgstr "Zoneheater cranial widths were clamped:"
 
-#: src/libslic3r/Print.cpp:1112
+#: src/libslic3r/Print.cpp:1125
 msgid "Zoneheater cranial center/edge overlap detected:"
 msgstr "Zoneheater cranial center/edge overlap detected:"
 
-#: src/libslic3r/Print.cpp:1140
+#: src/libslic3r/Print.cpp:1153
 msgid "ring travel length clamped to >= 0"
 msgstr "ring travel length clamped to >= 0"
 
-#: src/libslic3r/Print.cpp:1144
+#: src/libslic3r/Print.cpp:1157
 msgid "ring travel speed must be > 0 (ring compensation disabled)"
 msgstr "ring travel speed must be > 0 (ring compensation disabled)"
 
-#: src/libslic3r/Print.cpp:1150
+#: src/libslic3r/Print.cpp:1163
 msgid "ring power before clamped to [0,max]"
 msgstr "ring power before clamped to [0,max]"
 
-#: src/libslic3r/Print.cpp:1152
+#: src/libslic3r/Print.cpp:1165
 msgid "ring power after clamped to [0,max]"
 msgstr "ring power after clamped to [0,max]"
 
-#: src/libslic3r/Print.cpp:1156
+#: src/libslic3r/Print.cpp:1169
 msgid "ring skip-below-width clamped to >= 0"
 msgstr "ring skip-below-width clamped to >= 0"
 
-#: src/libslic3r/Print.cpp:1172
+#: src/libslic3r/Print.cpp:1185
 msgid "Zoneheater cranial ring compensation values adjusted:"
 msgstr "Zoneheater cranial ring compensation values adjusted:"
 
-#: src/libslic3r/Print.cpp:1233
+#: src/libslic3r/Print.cpp:1246
 msgid "Zoneheater power above 75% detected:"
 msgstr "Zoneheater power above 75% detected:"
 
-#: src/libslic3r/Print.cpp:1277
+#: src/libslic3r/Print.cpp:1290
 #, boost-format
 msgid ""
 "Object \"%1%\" overlaps the exclusion zone \"%2%\". Move the object or disable/remove the zone to "
@@ -699,7 +699,7 @@ msgstr ""
 "Object \"%1%\" overlaps the exclusion zone \"%2%\". Move the object or disable/remove the zone to "
 "continue."
 
-#: src/libslic3r/Print.cpp:1294
+#: src/libslic3r/Print.cpp:1307
 msgid ""
 "Only a single object may be printed at a time in Spiral Vase mode. Either remove all but the last "
 "object, or enable sequential mode by \"complete_objects\"."
@@ -707,11 +707,11 @@ msgstr ""
 "Only a single object may be printed at a time in Spiral Vase mode. Either remove all but the last "
 "object, or enable sequential mode by \"complete_objects\"."
 
-#: src/libslic3r/Print.cpp:1298
+#: src/libslic3r/Print.cpp:1311
 msgid "The Spiral Vase option can only be used when printing single material objects."
 msgstr "The Spiral Vase option can only be used when printing single material objects."
 
-#: src/libslic3r/Print.cpp:1302
+#: src/libslic3r/Print.cpp:1315
 msgid ""
 "Machine limits cannot be emitted to G-Code when Klipper firmware flavor is used. Change the value "
 "of machine_limits_usage."
@@ -719,7 +719,7 @@ msgstr ""
 "Machine limits cannot be emitted to G-Code when Klipper firmware flavor is used. Change the value "
 "of machine_limits_usage."
 
-#: src/libslic3r/Print.cpp:1330
+#: src/libslic3r/Print.cpp:1343
 #, boost-format
 msgid ""
 "While the object %1% itself fits the build volume, it exceeds the maximum build volume height "
@@ -728,12 +728,12 @@ msgstr ""
 "While the object %1% itself fits the build volume, it exceeds the maximum build volume height "
 "because of material shrinkage compensation."
 
-#: src/libslic3r/Print.cpp:1333
+#: src/libslic3r/Print.cpp:1346
 #, boost-format
 msgid "The object %1% exceeds the maximum build volume height."
 msgstr "The object %1% exceeds the maximum build volume height."
 
-#: src/libslic3r/Print.cpp:1336
+#: src/libslic3r/Print.cpp:1349
 #, boost-format
 msgid ""
 "While the object %1% itself fits the build volume, its last layer exceeds the maximum build "
@@ -742,11 +742,11 @@ msgstr ""
 "While the object %1% itself fits the build volume, its last layer exceeds the maximum build "
 "volume height."
 
-#: src/libslic3r/Print.cpp:1337
+#: src/libslic3r/Print.cpp:1350
 msgid "You might want to reduce the size of your model or change current print settings and retry."
 msgstr "You might want to reduce the size of your model or change current print settings and retry."
 
-#: src/libslic3r/Print.cpp:1382
+#: src/libslic3r/Print.cpp:1395
 #, boost-format
 msgid ""
 "Variable layer height regions thicker than %1% mm are not supported with the current support "
@@ -755,11 +755,11 @@ msgstr ""
 "Variable layer height regions thicker than %1% mm are not supported with the current support "
 "settings."
 
-#: src/libslic3r/Print.cpp:1400
+#: src/libslic3r/Print.cpp:1413
 msgid "The wipe tower is only supported if all extruders use filaments of the same diameter."
 msgstr "The wipe tower is only supported if all extruders use filaments of the same diameter."
 
-#: src/libslic3r/Print.cpp:1407
+#: src/libslic3r/Print.cpp:1420
 msgid ""
 "The Wipe Tower is currently only supported for the Marlin, Klipper, RepRap/Sprinter, "
 "RepRapFirmware and Repetier G-code flavors."
@@ -767,7 +767,7 @@ msgstr ""
 "The Wipe Tower is currently only supported for the Marlin, Klipper, RepRap/Sprinter, "
 "RepRapFirmware and Repetier G-code flavors."
 
-#: src/libslic3r/Print.cpp:1409
+#: src/libslic3r/Print.cpp:1422
 msgid ""
 "The Wipe Tower is currently only supported with the relative extruder addressing "
 "(use_relative_e_distances=1)."
@@ -775,7 +775,7 @@ msgstr ""
 "The Wipe Tower is currently only supported with the relative extruder addressing "
 "(use_relative_e_distances=1)."
 
-#: src/libslic3r/Print.cpp:1411
+#: src/libslic3r/Print.cpp:1424
 msgid ""
 "Ooze prevention is only supported with the wipe tower when 'single_extruder_multi_material' is "
 "off."
@@ -783,23 +783,23 @@ msgstr ""
 "Ooze prevention is only supported with the wipe tower when 'single_extruder_multi_material' is "
 "off."
 
-#: src/libslic3r/Print.cpp:1413
+#: src/libslic3r/Print.cpp:1426
 msgid "The Wipe Tower currently does not support volumetric E (use_volumetric_e=0)."
 msgstr "The Wipe Tower currently does not support volumetric E (use_volumetric_e=0)."
 
-#: src/libslic3r/Print.cpp:1415
+#: src/libslic3r/Print.cpp:1428
 msgid "The Wipe Tower is currently not supported for multimaterial sequential prints."
 msgstr "The Wipe Tower is currently not supported for multimaterial sequential prints."
 
-#: src/libslic3r/Print.cpp:1422
+#: src/libslic3r/Print.cpp:1435
 msgid "The Wipe Tower is not supported when supports are combined with variable layer height."
 msgstr "The Wipe Tower is not supported when supports are combined with variable layer height."
 
-#: src/libslic3r/Print.cpp:1432
+#: src/libslic3r/Print.cpp:1445
 msgid "The Wipe Tower is only supported for multiple objects if they have equal layer heights"
 msgstr "The Wipe Tower is only supported for multiple objects if they have equal layer heights"
 
-#: src/libslic3r/Print.cpp:1434
+#: src/libslic3r/Print.cpp:1447
 msgid ""
 "The Wipe Tower is only supported for multiple objects if they are printed over an equal number of "
 "raft layers"
@@ -807,7 +807,7 @@ msgstr ""
 "The Wipe Tower is only supported for multiple objects if they are printed over an equal number of "
 "raft layers"
 
-#: src/libslic3r/Print.cpp:1437
+#: src/libslic3r/Print.cpp:1450
 msgid ""
 "The Wipe Tower is only supported for multiple objects if they are printed with the same effective "
 "support contact distance."
@@ -815,79 +815,79 @@ msgstr ""
 "The Wipe Tower is only supported for multiple objects if they are printed with the same effective "
 "support contact distance."
 
-#: src/libslic3r/Print.cpp:1439
+#: src/libslic3r/Print.cpp:1452
 msgid "The Wipe Tower is only supported for multiple objects if they are sliced equally."
 msgstr "The Wipe Tower is only supported for multiple objects if they are sliced equally."
 
-#: src/libslic3r/Print.cpp:1464
+#: src/libslic3r/Print.cpp:1477
 msgid "The Wipe tower is only supported if all objects have the same variable layer height"
 msgstr "The Wipe tower is only supported if all objects have the same variable layer height"
 
-#: src/libslic3r/Print.cpp:1500
+#: src/libslic3r/Print.cpp:1513
 msgid "One or more object were assigned an extruder that the printer does not have."
 msgstr "One or more object were assigned an extruder that the printer does not have."
 
-#: src/libslic3r/Print.cpp:1541
+#: src/libslic3r/Print.cpp:1554
 #, boost-format
 msgid "Invalid relative value for %1%"
 msgstr "Invalid relative value for %1%"
 
-#: src/libslic3r/Print.cpp:1552
+#: src/libslic3r/Print.cpp:1565
 #, boost-format
 msgid "%1%=%2% mm is too low to be printable at a layer height %3% mm"
 msgstr "%1%=%2% mm is too low to be printable at a layer height %3% mm"
 
-#: src/libslic3r/Print.cpp:1555
+#: src/libslic3r/Print.cpp:1568
 #, boost-format
 msgid "Excessive %1%=%2% mm to be printable with a nozzle diameter %3% mm"
 msgstr "Excessive %1%=%2% mm to be printable with a nozzle diameter %3% mm"
 
-#: src/libslic3r/Print.cpp:1564
+#: src/libslic3r/Print.cpp:1577
 msgid "Raft interface layers must be between 1 and the number of raft layers."
 msgstr "Raft interface layers must be between 1 and the number of raft layers."
 
-#: src/libslic3r/Print.cpp:1585
-msgid ""
-"For the Wipe Tower to work with the soluble supports, the support layers need to be synchronized "
-"with the object layers."
-msgstr ""
-"For the Wipe Tower to work with the soluble supports, the support layers need to be synchronized "
-"with the object layers."
-
-#: src/libslic3r/Print.cpp:1589 src/slic3r/GUI/ConfigManipulation.cpp:271
-msgid ""
-"The Wipe Tower currently supports the non-soluble supports only if they are printed with the "
-"current extruder without triggering a tool change. (both support_material_extruder and "
-"support_material_interface_extruder need to be set to 0)."
-msgstr ""
-"The Wipe Tower currently supports the non-soluble supports only if they are printed with the "
-"current extruder without triggering a tool change. (both support_material_extruder and "
-"support_material_interface_extruder need to be set to 0)."
-
 #: src/libslic3r/Print.cpp:1598
+msgid ""
+"For the Wipe Tower to work with the soluble supports, the support layers need to be synchronized "
+"with the object layers."
+msgstr ""
+"For the Wipe Tower to work with the soluble supports, the support layers need to be synchronized "
+"with the object layers."
+
+#: src/libslic3r/Print.cpp:1602 src/slic3r/GUI/ConfigManipulation.cpp:271
+msgid ""
+"The Wipe Tower currently supports the non-soluble supports only if they are printed with the "
+"current extruder without triggering a tool change. (both support_material_extruder and "
+"support_material_interface_extruder need to be set to 0)."
+msgstr ""
+"The Wipe Tower currently supports the non-soluble supports only if they are printed with the "
+"current extruder without triggering a tool change. (both support_material_extruder and "
+"support_material_interface_extruder need to be set to 0)."
+
+#: src/libslic3r/Print.cpp:1611
 msgid "Organic support tree tip diameter must not be smaller than support material extrusion width."
 msgstr ""
 "Organic support tree tip diameter must not be smaller than support material extrusion width."
 
-#: src/libslic3r/Print.cpp:1600
+#: src/libslic3r/Print.cpp:1613
 msgid ""
 "Organic support branch diameter must not be smaller than 2x support material extrusion width."
 msgstr ""
 "Organic support branch diameter must not be smaller than 2x support material extrusion width."
 
-#: src/libslic3r/Print.cpp:1602
+#: src/libslic3r/Print.cpp:1615
 msgid "Organic support branch diameter must not be smaller than support tree tip diameter."
 msgstr "Organic support branch diameter must not be smaller than support tree tip diameter."
 
-#: src/libslic3r/Print.cpp:1639
+#: src/libslic3r/Print.cpp:1652
 msgid "First layer height can't be greater than nozzle diameter"
 msgstr "First layer height can't be greater than nozzle diameter"
 
-#: src/libslic3r/Print.cpp:1644
+#: src/libslic3r/Print.cpp:1657
 msgid "Layer height can't be greater than nozzle diameter"
 msgstr "Layer height can't be greater than nozzle diameter"
 
-#: src/libslic3r/Print.cpp:1671
+#: src/libslic3r/Print.cpp:1684
 msgid ""
 "Relative extruder addressing requires resetting the extruder position at each layer to prevent "
 "loss of floating point accuracy. Add \"G92 E0\" to layer_gcode."
@@ -895,7 +895,7 @@ msgstr ""
 "Relative extruder addressing requires resetting the extruder position at each layer to prevent "
 "loss of floating point accuracy. Add \"G92 E0\" to layer_gcode."
 
-#: src/libslic3r/Print.cpp:1673
+#: src/libslic3r/Print.cpp:1686
 msgid ""
 "\"G92 E0\" was found in before_layer_gcode, which is incompatible with absolute extruder "
 "addressing."
@@ -903,80 +903,80 @@ msgstr ""
 "\"G92 E0\" was found in before_layer_gcode, which is incompatible with absolute extruder "
 "addressing."
 
-#: src/libslic3r/Print.cpp:1675
+#: src/libslic3r/Print.cpp:1688
 msgid ""
 "\"G92 E0\" was found in layer_gcode, which is incompatible with absolute extruder addressing."
 msgstr ""
 "\"G92 E0\" was found in layer_gcode, which is incompatible with absolute extruder addressing."
 
-#: src/libslic3r/Print.cpp:2011
+#: src/libslic3r/Print.cpp:2024
 msgid "Generating skirt and brim"
 msgstr "Generating skirt and brim"
 
-#: src/libslic3r/Print.cpp:2087
+#: src/libslic3r/Print.cpp:2100
 msgid "Exporting G-code"
 msgstr "Exporting G-code"
 
-#: src/libslic3r/Print.cpp:2091
+#: src/libslic3r/Print.cpp:2104
 msgid "Generating G-code"
 msgstr "Generating G-code"
 
-#: src/libslic3r/Print.cpp:2107
+#: src/libslic3r/Print.cpp:2120
 msgid "External post-processing may change the checked toolpath."
 msgstr "External post-processing may change the checked toolpath."
 
-#: src/libslic3r/Print.cpp:2335
+#: src/libslic3r/Print.cpp:2348
 msgid "Alert if supports needed"
 msgstr "Alert if supports needed"
 
 #. TRN Alert when support is needed. Describes that the model has long bridging extrusions which may print badly
-#: src/libslic3r/Print.cpp:2341
+#: src/libslic3r/Print.cpp:2354
 msgid "Long bridging extrusions"
 msgstr "Long bridging extrusions"
 
 #. TRN Alert when support is needed. Describes bridge anchors/turns in the air, which will definitely print badly
-#: src/libslic3r/Print.cpp:2343
+#: src/libslic3r/Print.cpp:2356
 msgid "Floating bridge anchors"
 msgstr "Floating bridge anchors"
 
 #. TRN Alert when support is needed. Describes that the print has large overhang area which will print badly or not print at all.
-#: src/libslic3r/Print.cpp:2347
+#: src/libslic3r/Print.cpp:2360
 msgid "Collapsing overhang"
 msgstr "Collapsing overhang"
 
 #. TRN Alert when support is needed. Describes extrusions that are not supported enough and come out curled or loose.
-#: src/libslic3r/Print.cpp:2350
+#: src/libslic3r/Print.cpp:2363
 msgid "Loose extrusions"
 msgstr "Loose extrusions"
 
 #. TRN Alert when support is needed. Describes that the print has low bed adhesion and may became loose.
-#: src/libslic3r/Print.cpp:2354
+#: src/libslic3r/Print.cpp:2367
 msgid "Low bed adhesion"
 msgstr "Low bed adhesion"
 
 #. TRN Alert when support is needed. Describes that the object has part that is not connected to the bed and will not print at all without supports.
-#: src/libslic3r/Print.cpp:2356
+#: src/libslic3r/Print.cpp:2369
 msgid "Floating object part"
 msgstr "Floating object part"
 
 #. TRN Alert when support is needed. Describes that the object has thin part that may brake during printing
-#: src/libslic3r/Print.cpp:2358
+#: src/libslic3r/Print.cpp:2371
 msgid "Thin fragile part"
 msgstr "Thin fragile part"
 
 #. TRN this translation rule is used to translate lists of uknown size on single line. The first argument is element of the list,
 #. the second argument may be element or rest of the list. For most languages, this does not need translation, but some use different
 #. separator than comma and some use blank space in front of the separator.
-#: src/libslic3r/Print.cpp:2367
+#: src/libslic3r/Print.cpp:2380
 #, boost-format
 msgid "%1%, %2%"
 msgstr "%1%, %2%"
 
-#: src/libslic3r/Print.cpp:2466
+#: src/libslic3r/Print.cpp:2479
 msgid "Consider enabling supports."
 msgstr "Consider enabling supports."
 
-#: src/libslic3r/Print.cpp:2468
+#: src/libslic3r/Print.cpp:2481
 msgid "Also consider enabling brim."
 msgstr "Also consider enabling brim."
 
@@ -1044,8 +1044,8 @@ msgstr "Elephant foot compensation"
 #: src/libslic3r/PrintConfig.cpp:7166 src/libslic3r/PrintConfig.cpp:7603
 #: src/libslic3r/PrintConfig.cpp:7612 src/slic3r/GUI/GUI_Factories.cpp:197
 #: src/slic3r/GUI/Gizmos/GLGizmoEmboss.cpp:2073 src/slic3r/GUI/Tab.cpp:2716
-#: src/slic3r/GUI/Tab.cpp:2729 src/slic3r/GUI/Tab.cpp:5133 src/slic3r/GUI/Tab.cpp:5996
-#: src/slic3r/GUI/Tab.cpp:9995
+#: src/slic3r/GUI/Tab.cpp:2729 src/slic3r/GUI/Tab.cpp:5133 src/slic3r/GUI/Tab.cpp:5997
+#: src/slic3r/GUI/Tab.cpp:10002
 msgid "Advanced"
 msgstr "Advanced"
 
@@ -2668,8 +2668,8 @@ msgid "Length of the cooling tube to limit space for cooling moves inside it."
 msgstr "Length of the cooling tube to limit space for cooling moves inside it."
 
 #: src/libslic3r/PrintConfig.cpp:2105 src/libslic3r/PrintConfig.cpp:2545
-#: src/libslic3r/PrintConfig.cpp:6225 src/libslic3r/PrintConfig.cpp:7823 src/slic3r/GUI/Tab.cpp:9823
-#: src/slic3r/GUI/Tab.cpp:9965 src/slic3r/Utils/Repetier.cpp:149 src/slic3r/Utils/Repetier.cpp:230
+#: src/libslic3r/PrintConfig.cpp:6225 src/libslic3r/PrintConfig.cpp:7823 src/slic3r/GUI/Tab.cpp:9830
+#: src/slic3r/GUI/Tab.cpp:9972 src/slic3r/Utils/Repetier.cpp:149 src/slic3r/Utils/Repetier.cpp:230
 msgid "Default"
 msgstr "Default"
 
@@ -2948,7 +2948,7 @@ msgstr ""
 #: src/libslic3r/PrintConfig.cpp:3970 src/libslic3r/PrintConfig.cpp:3992
 #: src/libslic3r/PrintConfig.cpp:4622 src/libslic3r/PrintConfig.cpp:4803
 #: src/libslic3r/PrintConfig.cpp:5459 src/libslic3r/PrintConfig.cpp:6093
-#: src/libslic3r/PrintConfig.cpp:6509 src/slic3r/GUI/Tab.cpp:6663
+#: src/libslic3r/PrintConfig.cpp:6509 src/slic3r/GUI/Tab.cpp:6670
 msgid "Nozzle diameter"
 msgstr "Nozzle diameter"
 
@@ -3430,7 +3430,7 @@ msgstr "Collision machine model"
 msgid "Path to the machine JSON. Its collision STL files are loaded relative to that file."
 msgstr "Path to the machine JSON. Its collision STL files are loaded relative to that file."
 
-#: src/libslic3r/PrintConfig.cpp:2671 src/slic3r/GUI/Tab.cpp:6008
+#: src/libslic3r/PrintConfig.cpp:2671 src/slic3r/GUI/Tab.cpp:6009
 msgid "3D collision simulation"
 msgstr "3D collision simulation"
 
@@ -4226,7 +4226,7 @@ msgstr "Model and Brim, Skirt, Raft"
 #: src/libslic3r/PrintConfig.cpp:3234 src/slic3r/GUI/AdvancedProfileCompareDialog.cpp:277
 #: src/slic3r/GUI/ConfigWizard.cpp:627 src/slic3r/GUI/ConfigWizard.cpp:1096
 #: src/slic3r/GUI/FileArchiveDialog.cpp:269 src/slic3r/GUI/FileArchiveDialog.cpp:291
-#: src/slic3r/GUI/Preferences.cpp:925 src/slic3r/GUI/Tab.cpp:8534
+#: src/slic3r/GUI/Preferences.cpp:925 src/slic3r/GUI/Tab.cpp:8541
 #: src/slic3r/GUI/UnsavedChangesDialog.cpp:1189
 msgid "All"
 msgstr "All"
@@ -5411,10 +5411,10 @@ msgstr "Purpose of Machine Limits"
 #: src/libslic3r/PrintConfig.cpp:4286 src/libslic3r/PrintConfig.cpp:4303
 #: src/libslic3r/PrintConfig.cpp:4319 src/libslic3r/PrintConfig.cpp:4330
 #: src/libslic3r/PrintConfig.cpp:4340 src/libslic3r/PrintConfig.cpp:4350
-#: src/libslic3r/PrintConfig.cpp:4361 src/libslic3r/PrintConfig.cpp:4372 src/slic3r/GUI/Tab.cpp:6405
-#: src/slic3r/GUI/Tab.cpp:6416 src/slic3r/GUI/Tab.cpp:6426 src/slic3r/GUI/Tab.cpp:6506
-#: src/slic3r/GUI/Tab.cpp:6601 src/slic3r/GUI/Tab.cpp:7001 src/slic3r/GUI/Tab.cpp:7447
-#: src/slic3r/GUI/Tab.cpp:7473
+#: src/libslic3r/PrintConfig.cpp:4361 src/libslic3r/PrintConfig.cpp:4372 src/slic3r/GUI/Tab.cpp:6406
+#: src/slic3r/GUI/Tab.cpp:6417 src/slic3r/GUI/Tab.cpp:6427 src/slic3r/GUI/Tab.cpp:6507
+#: src/slic3r/GUI/Tab.cpp:6602 src/slic3r/GUI/Tab.cpp:7008 src/slic3r/GUI/Tab.cpp:7454
+#: src/slic3r/GUI/Tab.cpp:7480
 msgid "Machine limits"
 msgstr "Machine limits"
 
@@ -9132,7 +9132,7 @@ msgstr "Pinhead front diameter"
 #: src/libslic3r/PrintConfig.cpp:7456 src/libslic3r/PrintConfig.cpp:7813
 #: src/libslic3r/PrintConfig.cpp:7835 src/libslic3r/PrintConfig.cpp:7842
 #: src/slic3r/GUI/FrequentlyChangedParameters.cpp:115 src/slic3r/GUI/GUI_Factories.cpp:199
-#: src/slic3r/GUI/Tab.cpp:9958 src/slic3r/GUI/Tab.cpp:9960
+#: src/slic3r/GUI/Tab.cpp:9965 src/slic3r/GUI/Tab.cpp:9967
 msgid "Supports"
 msgstr "Supports"
 
@@ -9294,7 +9294,7 @@ msgstr ""
 "The max distance of two pillars to get linked with each other. A zero value will prohibit pillar "
 "cascading."
 
-#: src/libslic3r/PrintConfig.cpp:7455 src/slic3r/GUI/Tab.cpp:10037
+#: src/libslic3r/PrintConfig.cpp:7455 src/slic3r/GUI/Tab.cpp:10044
 msgid "Object elevation"
 msgstr "Object elevation"
 
@@ -9381,7 +9381,7 @@ msgid "Portrait"
 msgstr "Portrait"
 
 #: src/libslic3r/PrintConfig.cpp:7524 src/libslic3r/PrintConfig.cpp:8024
-#: src/slic3r/GUI/Jobs/SLAImportDialog.hpp:123 src/slic3r/GUI/Tab.cpp:9594
+#: src/slic3r/GUI/Jobs/SLAImportDialog.hpp:123 src/slic3r/GUI/Tab.cpp:9601
 msgid "Fast"
 msgstr "Fast"
 
@@ -9393,7 +9393,7 @@ msgstr "Fast tilt"
 msgid "Time of the fast tilt"
 msgstr "Time of the fast tilt"
 
-#: src/libslic3r/PrintConfig.cpp:7533 src/libslic3r/PrintConfig.cpp:8023 src/slic3r/GUI/Tab.cpp:9595
+#: src/libslic3r/PrintConfig.cpp:7533 src/libslic3r/PrintConfig.cpp:8023 src/slic3r/GUI/Tab.cpp:9602
 msgid "Slow"
 msgstr "Slow"
 
@@ -9405,7 +9405,7 @@ msgstr "Slow tilt"
 msgid "Time of the slow tilt"
 msgstr "Time of the slow tilt"
 
-#: src/libslic3r/PrintConfig.cpp:7542 src/libslic3r/PrintConfig.cpp:8025 src/slic3r/GUI/Tab.cpp:9596
+#: src/libslic3r/PrintConfig.cpp:7542 src/libslic3r/PrintConfig.cpp:8025 src/slic3r/GUI/Tab.cpp:9603
 msgid "High viscosity"
 msgstr "High viscosity"
 
@@ -9654,7 +9654,7 @@ msgstr "Use pad"
 #: src/libslic3r/PrintConfig.cpp:7939 src/libslic3r/PrintConfig.cpp:7950
 #: src/libslic3r/PrintConfig.cpp:7959 src/libslic3r/PrintConfig.cpp:7968
 #: src/slic3r/GUI/FrequentlyChangedParameters.cpp:276 src/slic3r/GUI/GUI_Factories.cpp:200
-#: src/slic3r/GUI/Tab.cpp:9970 src/slic3r/GUI/Tab.cpp:9971 src/slic3r/GUI/Tab.cpp:10037
+#: src/slic3r/GUI/Tab.cpp:9977 src/slic3r/GUI/Tab.cpp:9978 src/slic3r/GUI/Tab.cpp:10044
 msgid "Pad"
 msgstr "Pad"
 
@@ -9714,7 +9714,7 @@ msgstr "Pad wall slope"
 msgid "The slope of the pad wall relative to the bed plane. 90 degrees means straight walls."
 msgstr "The slope of the pad wall relative to the bed plane. 90 degrees means straight walls."
 
-#: src/libslic3r/PrintConfig.cpp:7924 src/slic3r/GUI/Tab.cpp:10037
+#: src/libslic3r/PrintConfig.cpp:7924 src/slic3r/GUI/Tab.cpp:10044
 msgid "Pad around object"
 msgstr "Pad around object"
 
@@ -9770,7 +9770,7 @@ msgstr "Enable hollowing"
 #: src/libslic3r/PrintConfig.cpp:7995 src/libslic3r/PrintConfig.cpp:8004
 #: src/libslic3r/SLA/Hollowing.cpp:93 src/libslic3r/SLA/Hollowing.cpp:98
 #: src/libslic3r/SLA/Hollowing.cpp:113 src/libslic3r/SLA/Hollowing.cpp:122
-#: src/slic3r/GUI/GUI_Factories.cpp:201 src/slic3r/GUI/Tab.cpp:9988 src/slic3r/GUI/Tab.cpp:9989
+#: src/slic3r/GUI/GUI_Factories.cpp:201 src/slic3r/GUI/Tab.cpp:9995 src/slic3r/GUI/Tab.cpp:9996
 msgid "Hollowing"
 msgstr "Hollowing"
 
@@ -9985,11 +9985,11 @@ msgstr "Tilt up delay"
 msgid "The delay between tilt-up cycles."
 msgstr "The delay between tilt-up cycles."
 
-#: src/libslic3r/PrintConfig.cpp:9494
+#: src/libslic3r/PrintConfig.cpp:9496
 msgid "Load config file"
 msgstr "Load config file"
 
-#: src/libslic3r/PrintConfig.cpp:9495
+#: src/libslic3r/PrintConfig.cpp:9497
 msgid ""
 "Load configuration from the specified file. It can be used more than once to load options from "
 "multiple files."
@@ -9997,83 +9997,83 @@ msgstr ""
 "Load configuration from the specified file. It can be used more than once to load options from "
 "multiple files."
 
-#: src/libslic3r/PrintConfig.cpp:9521
+#: src/libslic3r/PrintConfig.cpp:9523
 msgid "Help"
 msgstr "Help"
 
-#: src/libslic3r/PrintConfig.cpp:9522
+#: src/libslic3r/PrintConfig.cpp:9524
 msgid "Show this help."
 msgstr "Show this help."
 
-#: src/libslic3r/PrintConfig.cpp:9527
+#: src/libslic3r/PrintConfig.cpp:9529
 msgid "Help (FFF options)"
 msgstr "Help (FFF options)"
 
-#: src/libslic3r/PrintConfig.cpp:9528
+#: src/libslic3r/PrintConfig.cpp:9530
 msgid "Show the full list of print/G-code configuration options."
 msgstr "Show the full list of print/G-code configuration options."
 
-#: src/libslic3r/PrintConfig.cpp:9532
+#: src/libslic3r/PrintConfig.cpp:9534
 msgid "Help (SLA options)"
 msgstr "Help (SLA options)"
 
-#: src/libslic3r/PrintConfig.cpp:9533
+#: src/libslic3r/PrintConfig.cpp:9535
 msgid "Show the full list of SLA print configuration options."
 msgstr "Show the full list of SLA print configuration options."
 
-#: src/libslic3r/PrintConfig.cpp:9556
+#: src/libslic3r/PrintConfig.cpp:9558
 msgid "G-code viewer"
 msgstr "G-code viewer"
 
-#: src/libslic3r/PrintConfig.cpp:9557
+#: src/libslic3r/PrintConfig.cpp:9559
 msgid "Visualize an already sliced and saved G-code"
 msgstr "Visualize an already sliced and saved G-code"
 
-#: src/libslic3r/PrintConfig.cpp:9564
+#: src/libslic3r/PrintConfig.cpp:9566
 msgid "Save config file"
 msgstr "Save config file"
 
-#: src/libslic3r/PrintConfig.cpp:9565
+#: src/libslic3r/PrintConfig.cpp:9567
 msgid "Save configuration to the specified file."
 msgstr "Save configuration to the specified file."
 
-#: src/libslic3r/PrintConfig.cpp:9571
+#: src/libslic3r/PrintConfig.cpp:9573
 msgid "Output Model Info"
 msgstr "Output Model Info"
 
-#: src/libslic3r/PrintConfig.cpp:9572
+#: src/libslic3r/PrintConfig.cpp:9574
 msgid "Write information about the model to the console."
 msgstr "Write information about the model to the console."
 
-#: src/libslic3r/PrintConfig.cpp:9576
+#: src/libslic3r/PrintConfig.cpp:9578
 msgid "Export OBJ"
 msgstr "Export OBJ"
 
-#: src/libslic3r/PrintConfig.cpp:9577
+#: src/libslic3r/PrintConfig.cpp:9579
 msgid "Export the model(s) as OBJ."
 msgstr "Export the model(s) as OBJ."
 
-#: src/libslic3r/PrintConfig.cpp:9581
+#: src/libslic3r/PrintConfig.cpp:9583
 msgid "Export STL"
 msgstr "Export STL"
 
-#: src/libslic3r/PrintConfig.cpp:9582
+#: src/libslic3r/PrintConfig.cpp:9584
 msgid "Export the model(s) as STL."
 msgstr "Export the model(s) as STL."
 
-#: src/libslic3r/PrintConfig.cpp:9588
+#: src/libslic3r/PrintConfig.cpp:9590
 msgid "Export ApiumSlicer Project"
 msgstr "Export ApiumSlicer Project"
 
-#: src/libslic3r/PrintConfig.cpp:9589
+#: src/libslic3r/PrintConfig.cpp:9591
 msgid "Export the model(s) as an ApiumSlicer Project (.a3d)."
 msgstr "Export the model(s) as an ApiumSlicer Project (.a3d)."
 
-#: src/libslic3r/PrintConfig.cpp:9596
+#: src/libslic3r/PrintConfig.cpp:9598
 msgid "Slice"
 msgstr "Slice"
 
-#: src/libslic3r/PrintConfig.cpp:9598
+#: src/libslic3r/PrintConfig.cpp:9600
 msgid ""
 "Slice the model as FFF or SLA based on the printer_technology configuration value and export the "
 "result."
@@ -10081,59 +10081,59 @@ msgstr ""
 "Slice the model as FFF or SLA based on the printer_technology configuration value and export the "
 "result."
 
-#: src/libslic3r/PrintConfig.cpp:9604
+#: src/libslic3r/PrintConfig.cpp:9606
 msgid "Export SLA"
 msgstr "Export SLA"
 
-#: src/libslic3r/PrintConfig.cpp:9605
+#: src/libslic3r/PrintConfig.cpp:9607
 msgid "Slice the model and export SLA printing layers as PNG."
 msgstr "Slice the model and export SLA printing layers as PNG."
 
-#: src/libslic3r/PrintConfig.cpp:9610 src/slic3r/GUI/KBShortcutsDialog.cpp:101
+#: src/libslic3r/PrintConfig.cpp:9612 src/slic3r/GUI/KBShortcutsDialog.cpp:101
 msgid "Export G-code"
 msgstr "Export G-code"
 
-#: src/libslic3r/PrintConfig.cpp:9611
+#: src/libslic3r/PrintConfig.cpp:9613
 msgid "Slice the model and export toolpaths as G-code."
 msgstr "Slice the model and export toolpaths as G-code."
 
-#: src/libslic3r/PrintConfig.cpp:9622
+#: src/libslic3r/PrintConfig.cpp:9624
 msgid "Align XY"
 msgstr "Align XY"
 
-#: src/libslic3r/PrintConfig.cpp:9623
+#: src/libslic3r/PrintConfig.cpp:9625
 msgid "Align the model to the given point."
 msgstr "Align the model to the given point."
 
-#: src/libslic3r/PrintConfig.cpp:9627 src/slic3r/GUI/Gizmos/GLGizmoCut.cpp:1252
+#: src/libslic3r/PrintConfig.cpp:9629 src/slic3r/GUI/Gizmos/GLGizmoCut.cpp:1252
 msgid "Cut"
 msgstr "Cut"
 
-#: src/libslic3r/PrintConfig.cpp:9628
+#: src/libslic3r/PrintConfig.cpp:9630
 msgid "Cut model at the given Z."
 msgstr "Cut model at the given Z."
 
-#: src/libslic3r/PrintConfig.cpp:9632
+#: src/libslic3r/PrintConfig.cpp:9634
 msgid "Center"
 msgstr "Center"
 
-#: src/libslic3r/PrintConfig.cpp:9633
+#: src/libslic3r/PrintConfig.cpp:9635
 msgid "Center the print around the given center."
 msgstr "Center the print around the given center."
 
-#: src/libslic3r/PrintConfig.cpp:9637
+#: src/libslic3r/PrintConfig.cpp:9639
 msgid "Don't arrange"
 msgstr "Don't arrange"
 
-#: src/libslic3r/PrintConfig.cpp:9638
+#: src/libslic3r/PrintConfig.cpp:9640
 msgid "Do not rearrange the given models before merging and keep their original XY coordinates."
 msgstr "Do not rearrange the given models before merging and keep their original XY coordinates."
 
-#: src/libslic3r/PrintConfig.cpp:9641
+#: src/libslic3r/PrintConfig.cpp:9643
 msgid "Ensure on bed"
 msgstr "Ensure on bed"
 
-#: src/libslic3r/PrintConfig.cpp:9642
+#: src/libslic3r/PrintConfig.cpp:9644
 msgid ""
 "Lift the object above the bed when it is partially below. Enabled by default, use --no-ensure-on-"
 "bed to disable."
@@ -10141,30 +10141,30 @@ msgstr ""
 "Lift the object above the bed when it is partially below. Enabled by default, use --no-ensure-on-"
 "bed to disable."
 
-#: src/libslic3r/PrintConfig.cpp:9646 src/slic3r/GUI/ExtraRenderers.cpp:63
+#: src/libslic3r/PrintConfig.cpp:9648 src/slic3r/GUI/ExtraRenderers.cpp:63
 #: src/slic3r/GUI/GCodeViewer.cpp:3965 src/slic3r/GUI/GCodeViewer.cpp:3973
-#: src/slic3r/GUI/Tab.cpp:458 src/slic3r/GUI/Tab.cpp:483 src/slic3r/GUI/Tab.cpp:6448
+#: src/slic3r/GUI/Tab.cpp:458 src/slic3r/GUI/Tab.cpp:483 src/slic3r/GUI/Tab.cpp:6449
 msgid "Duplicate"
 msgstr "Duplicate"
 
-#: src/libslic3r/PrintConfig.cpp:9647
+#: src/libslic3r/PrintConfig.cpp:9649
 msgid "Multiply copies by this factor."
 msgstr "Multiply copies by this factor."
 
-#: src/libslic3r/PrintConfig.cpp:9651
+#: src/libslic3r/PrintConfig.cpp:9653
 msgid "Duplicate by grid"
 msgstr "Duplicate by grid"
 
-#: src/libslic3r/PrintConfig.cpp:9652
+#: src/libslic3r/PrintConfig.cpp:9654
 msgid "Multiply copies by creating a grid."
 msgstr "Multiply copies by creating a grid."
 
-#: src/libslic3r/PrintConfig.cpp:9655 src/slic3r/GUI/GUI_Factories.cpp:1351
+#: src/libslic3r/PrintConfig.cpp:9657 src/slic3r/GUI/GUI_Factories.cpp:1351
 #: src/slic3r/GUI/GUI_ObjectList.cpp:2638
 msgid "Merge"
 msgstr "Merge"
 
-#: src/libslic3r/PrintConfig.cpp:9656
+#: src/libslic3r/PrintConfig.cpp:9658
 msgid ""
 "Arrange the supplied models in a plate and merge them in a single model in order to perform "
 "actions once."
@@ -10172,70 +10172,70 @@ msgstr ""
 "Arrange the supplied models in a plate and merge them in a single model in order to perform "
 "actions once."
 
-#: src/libslic3r/PrintConfig.cpp:9660 src/slic3r/GUI/GUI_ObjectManipulation.cpp:729
+#: src/libslic3r/PrintConfig.cpp:9662 src/slic3r/GUI/GUI_ObjectManipulation.cpp:729
 #: src/slic3r/GUI/GUI_ObjectManipulation.cpp:769 src/slic3r/GUI/Gizmos/GLGizmoRotate.cpp:556
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:1175 src/slic3r/GUI/MachineCollisionDialog.cpp:1189
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:1214 src/slic3r/GUI/MachineCollisionDialog.cpp:1431
 msgid "Rotate"
 msgstr "Rotate"
 
-#: src/libslic3r/PrintConfig.cpp:9661
+#: src/libslic3r/PrintConfig.cpp:9663
 msgid "Rotation angle around the Z axis in degrees."
 msgstr "Rotation angle around the Z axis in degrees."
 
-#: src/libslic3r/PrintConfig.cpp:9665
+#: src/libslic3r/PrintConfig.cpp:9667
 msgid "Rotate around X"
 msgstr "Rotate around X"
 
-#: src/libslic3r/PrintConfig.cpp:9666
+#: src/libslic3r/PrintConfig.cpp:9668
 msgid "Rotation angle around the X axis in degrees."
 msgstr "Rotation angle around the X axis in degrees."
 
-#: src/libslic3r/PrintConfig.cpp:9670
+#: src/libslic3r/PrintConfig.cpp:9672
 msgid "Rotate around Y"
 msgstr "Rotate around Y"
 
-#: src/libslic3r/PrintConfig.cpp:9671
+#: src/libslic3r/PrintConfig.cpp:9673
 msgid "Rotation angle around the Y axis in degrees."
 msgstr "Rotation angle around the Y axis in degrees."
 
-#: src/libslic3r/PrintConfig.cpp:9675 src/slic3r/GUI/GUI_ObjectManipulation.cpp:267
+#: src/libslic3r/PrintConfig.cpp:9677 src/slic3r/GUI/GUI_ObjectManipulation.cpp:267
 #: src/slic3r/GUI/GUI_ObjectManipulation.cpp:730 src/slic3r/GUI/GUI_ObjectManipulation.cpp:743
 #: src/slic3r/GUI/GUI_ObjectManipulation.cpp:760 src/slic3r/GUI/GUI_ObjectManipulation.cpp:770
 #: src/slic3r/GUI/Gizmos/GLGizmoMeasure.cpp:1494 src/slic3r/GUI/Gizmos/GLGizmoScale.cpp:122
 msgid "Scale"
 msgstr "Scale"
 
-#: src/libslic3r/PrintConfig.cpp:9676
+#: src/libslic3r/PrintConfig.cpp:9678
 msgid "Scaling factor or percentage."
 msgstr "Scaling factor or percentage."
 
-#: src/libslic3r/PrintConfig.cpp:9680 src/slic3r/GUI/GUI_Factories.cpp:1545
+#: src/libslic3r/PrintConfig.cpp:9682 src/slic3r/GUI/GUI_Factories.cpp:1545
 #: src/slic3r/GUI/GUI_Factories.cpp:1577
 msgid "Split"
 msgstr "Split"
 
-#: src/libslic3r/PrintConfig.cpp:9681
+#: src/libslic3r/PrintConfig.cpp:9683
 msgid "Detect unconnected parts in the given model(s) and split them into separate objects."
 msgstr "Detect unconnected parts in the given model(s) and split them into separate objects."
 
-#: src/libslic3r/PrintConfig.cpp:9684
+#: src/libslic3r/PrintConfig.cpp:9686
 msgid "Scale to Fit"
 msgstr "Scale to Fit"
 
-#: src/libslic3r/PrintConfig.cpp:9685
+#: src/libslic3r/PrintConfig.cpp:9687
 msgid "Scale to fit the given volume."
 msgstr "Scale to fit the given volume."
 
-#: src/libslic3r/PrintConfig.cpp:9694
+#: src/libslic3r/PrintConfig.cpp:9696
 msgid "Ignore non-existent config files"
 msgstr "Ignore non-existent config files"
 
-#: src/libslic3r/PrintConfig.cpp:9695
+#: src/libslic3r/PrintConfig.cpp:9697
 msgid "Do not fail if a file supplied to --load does not exist."
 msgstr "Do not fail if a file supplied to --load does not exist."
 
-#: src/libslic3r/PrintConfig.cpp:9698
+#: src/libslic3r/PrintConfig.cpp:9700
 msgid ""
 "Forward-compatibility rule when loading configurations from config files and project files (3MF, "
 "AMF)."
@@ -10243,7 +10243,7 @@ msgstr ""
 "Forward-compatibility rule when loading configurations from config files and project files (3MF, "
 "AMF)."
 
-#: src/libslic3r/PrintConfig.cpp:9699
+#: src/libslic3r/PrintConfig.cpp:9701
 msgid ""
 "This version of ApiumSlicer may not understand configurations produced by the newest ApiumSlicer "
 "versions. For example, newer ApiumSlicer may extend the list of supported firmware flavors. One "
@@ -10253,41 +10253,41 @@ msgstr ""
 "versions. For example, newer ApiumSlicer may extend the list of supported firmware flavors. One "
 "may decide to bail out or to substitute an unknown value with a default silently or verbosely."
 
-#: src/libslic3r/PrintConfig.cpp:9703
+#: src/libslic3r/PrintConfig.cpp:9705
 msgid "Bail out on unknown configuration values"
 msgstr "Bail out on unknown configuration values"
 
-#: src/libslic3r/PrintConfig.cpp:9704
+#: src/libslic3r/PrintConfig.cpp:9706
 msgid "Enable reading unknown configuration values by verbosely substituting them with defaults."
 msgstr "Enable reading unknown configuration values by verbosely substituting them with defaults."
 
-#: src/libslic3r/PrintConfig.cpp:9705
+#: src/libslic3r/PrintConfig.cpp:9707
 msgid "Enable reading unknown configuration values by silently substituting them with defaults."
 msgstr "Enable reading unknown configuration values by silently substituting them with defaults."
 
-#: src/libslic3r/PrintConfig.cpp:9710
+#: src/libslic3r/PrintConfig.cpp:9712
 msgid "Output File"
 msgstr "Output File"
 
-#: src/libslic3r/PrintConfig.cpp:9711
+#: src/libslic3r/PrintConfig.cpp:9713
 msgid ""
 "The file where the output will be written (if not specified, it will be based on the input file)."
 msgstr ""
 "The file where the output will be written (if not specified, it will be based on the input file)."
 
-#: src/libslic3r/PrintConfig.cpp:9715
+#: src/libslic3r/PrintConfig.cpp:9717
 msgid "Slicing benchmark report"
 msgstr "Slicing benchmark report"
 
-#: src/libslic3r/PrintConfig.cpp:9716
+#: src/libslic3r/PrintConfig.cpp:9718
 msgid "Write FFF slicing metrics to a new JSON file when exporting G-code for one model."
 msgstr "Write FFF slicing metrics to a new JSON file when exporting G-code for one model."
 
-#: src/libslic3r/PrintConfig.cpp:9719
+#: src/libslic3r/PrintConfig.cpp:9721
 msgid "Data directory"
 msgstr "Data directory"
 
-#: src/libslic3r/PrintConfig.cpp:9720
+#: src/libslic3r/PrintConfig.cpp:9722
 msgid ""
 "Load and store settings at the given directory. This is useful for maintaining different profiles "
 "or including configurations from a network storage."
@@ -10295,11 +10295,11 @@ msgstr ""
 "Load and store settings at the given directory. This is useful for maintaining different profiles "
 "or including configurations from a network storage."
 
-#: src/libslic3r/PrintConfig.cpp:9723
+#: src/libslic3r/PrintConfig.cpp:9725
 msgid "Maximum number of threads"
 msgstr "Maximum number of threads"
 
-#: src/libslic3r/PrintConfig.cpp:9724
+#: src/libslic3r/PrintConfig.cpp:9726
 msgid ""
 "Sets the maximum number of threads the slicing process will use. If not defined, it will be "
 "decided automatically."
@@ -10307,11 +10307,11 @@ msgstr ""
 "Sets the maximum number of threads the slicing process will use. If not defined, it will be "
 "decided automatically."
 
-#: src/libslic3r/PrintConfig.cpp:9728
+#: src/libslic3r/PrintConfig.cpp:9730
 msgid "Logging level"
 msgstr "Logging level"
 
-#: src/libslic3r/PrintConfig.cpp:9729
+#: src/libslic3r/PrintConfig.cpp:9731
 msgid ""
 "Sets logging sensitivity. 0:fatal, 1:error, 2:warning, 3:info, 4:debug, 5:trace\n"
 "For example. loglevel=2 logs fatal, error and warning level messages."
@@ -10319,43 +10319,43 @@ msgstr ""
 "Sets logging sensitivity. 0:fatal, 1:error, 2:warning, 3:info, 4:debug, 5:trace\n"
 "For example. loglevel=2 logs fatal, error and warning level messages."
 
-#: src/libslic3r/PrintConfig.cpp:9735
+#: src/libslic3r/PrintConfig.cpp:9737
 msgid "Automatic OpenGL antialiasing samples number selection"
 msgstr "Automatic OpenGL antialiasing samples number selection"
 
-#: src/libslic3r/PrintConfig.cpp:9736
+#: src/libslic3r/PrintConfig.cpp:9738
 msgid "Automatically select the highest number of samples for OpenGL antialiasing."
 msgstr "Automatically select the highest number of samples for OpenGL antialiasing."
 
-#: src/libslic3r/PrintConfig.cpp:9742
+#: src/libslic3r/PrintConfig.cpp:9744
 msgid "OpenGL version"
 msgstr "OpenGL version"
 
-#: src/libslic3r/PrintConfig.cpp:9743
+#: src/libslic3r/PrintConfig.cpp:9745
 msgid "Select a specific version of OpenGL"
 msgstr "Select a specific version of OpenGL"
 
-#: src/libslic3r/PrintConfig.cpp:9748
+#: src/libslic3r/PrintConfig.cpp:9750
 msgid "OpenGL compatibility profile"
 msgstr "OpenGL compatibility profile"
 
-#: src/libslic3r/PrintConfig.cpp:9749
+#: src/libslic3r/PrintConfig.cpp:9751
 msgid "Enable OpenGL compatibility profile"
 msgstr "Enable OpenGL compatibility profile"
 
-#: src/libslic3r/PrintConfig.cpp:9754
+#: src/libslic3r/PrintConfig.cpp:9756
 msgid "OpenGL debug output"
 msgstr "OpenGL debug output"
 
-#: src/libslic3r/PrintConfig.cpp:9755
+#: src/libslic3r/PrintConfig.cpp:9757
 msgid "Activate OpenGL debug output on graphic cards which support it (OpenGL 4.3 or higher)"
 msgstr "Activate OpenGL debug output on graphic cards which support it (OpenGL 4.3 or higher)"
 
-#: src/libslic3r/PrintConfig.cpp:9761
+#: src/libslic3r/PrintConfig.cpp:9763
 msgid "Single instance mode"
 msgstr "Single instance mode"
 
-#: src/libslic3r/PrintConfig.cpp:9762
+#: src/libslic3r/PrintConfig.cpp:9764
 msgid ""
 "If enabled, the command line arguments are sent to an existing instance of GUI ApiumSlicer, or an "
 "existing ApiumSlicer window is activated. Overrides the \"single_instance\" configuration value "
@@ -10365,19 +10365,19 @@ msgstr ""
 "existing ApiumSlicer window is activated. Overrides the \"single_instance\" configuration value "
 "from application preferences."
 
-#: src/libslic3r/PrintConfig.cpp:9767
+#: src/libslic3r/PrintConfig.cpp:9769
 msgid "Delete files after loading"
 msgstr "Delete files after loading"
 
-#: src/libslic3r/PrintConfig.cpp:9768
+#: src/libslic3r/PrintConfig.cpp:9770
 msgid "Delete files after loading."
 msgstr "Delete files after loading."
 
-#: src/libslic3r/PrintConfig.cpp:9772
+#: src/libslic3r/PrintConfig.cpp:9774
 msgid "Render with a software renderer"
 msgstr "Render with a software renderer"
 
-#: src/libslic3r/PrintConfig.cpp:9773
+#: src/libslic3r/PrintConfig.cpp:9775
 msgid ""
 "Render with a software renderer. The bundled MESA software renderer is loaded instead of the "
 "default OpenGL driver."
@@ -10385,21 +10385,21 @@ msgstr ""
 "Render with a software renderer. The bundled MESA software renderer is loaded instead of the "
 "default OpenGL driver."
 
-#: src/libslic3r/PrintConfig.cpp:9801
+#: src/libslic3r/PrintConfig.cpp:9803
 msgid "Current z-hop"
 msgstr "Current z-hop"
 
-#: src/libslic3r/PrintConfig.cpp:9802
+#: src/libslic3r/PrintConfig.cpp:9804
 msgid "Contains z-hop present at the beginning of the custom G-code block."
 msgstr "Contains z-hop present at the beginning of the custom G-code block."
 
-#: src/libslic3r/PrintConfig.cpp:9810 src/slic3r/GUI/GCodeViewer.cpp:1221
+#: src/libslic3r/PrintConfig.cpp:9812 src/slic3r/GUI/GCodeViewer.cpp:1221
 #: src/slic3r/GUI/GUI_ObjectManipulation.cpp:248 src/slic3r/GUI/GUI_ObjectManipulation.cpp:696
 #: src/slic3r/GUI/ObjectClippingController.cpp:505
 msgid "Position"
 msgstr "Position"
 
-#: src/libslic3r/PrintConfig.cpp:9811
+#: src/libslic3r/PrintConfig.cpp:9813
 msgid ""
 "Position of the extruder at the beginning of the custom G-code block. If the custom G-code "
 "travels somewhere else, it should write to this variable so ApiumSlicer knows where it travels "
@@ -10409,11 +10409,11 @@ msgstr ""
 "travels somewhere else, it should write to this variable so ApiumSlicer knows where it travels "
 "from when it gets control back."
 
-#: src/libslic3r/PrintConfig.cpp:9815 src/slic3r/GUI/Tab.cpp:6943
+#: src/libslic3r/PrintConfig.cpp:9817 src/slic3r/GUI/Tab.cpp:6950
 msgid "Retraction"
 msgstr "Retraction"
 
-#: src/libslic3r/PrintConfig.cpp:9816
+#: src/libslic3r/PrintConfig.cpp:9818
 msgid ""
 "Retraction state at the beginning of the custom G-code block. If the custom G-code moves the "
 "extruder axis, it should write to this variable so ApiumSlicer deretracts correctly when it gets "
@@ -10423,114 +10423,114 @@ msgstr ""
 "extruder axis, it should write to this variable so ApiumSlicer deretracts correctly when it gets "
 "control back."
 
-#: src/libslic3r/PrintConfig.cpp:9820
+#: src/libslic3r/PrintConfig.cpp:9822
 msgid "Extra deretraction"
 msgstr "Extra deretraction"
 
-#: src/libslic3r/PrintConfig.cpp:9821
+#: src/libslic3r/PrintConfig.cpp:9823
 msgid "Currently planned extra extruder priming after deretraction."
 msgstr "Currently planned extra extruder priming after deretraction."
 
-#: src/libslic3r/PrintConfig.cpp:9824
+#: src/libslic3r/PrintConfig.cpp:9826
 msgid "Absolute E position"
 msgstr "Absolute E position"
 
-#: src/libslic3r/PrintConfig.cpp:9825
+#: src/libslic3r/PrintConfig.cpp:9827
 msgid "Current position of the extruder axis. Only used with absolute extruder addressing."
 msgstr "Current position of the extruder axis. Only used with absolute extruder addressing."
 
-#: src/libslic3r/PrintConfig.cpp:9833 src/slic3r/GUI/Tab.cpp:2666 src/slic3r/GUI/Tab.cpp:2942
+#: src/libslic3r/PrintConfig.cpp:9835 src/slic3r/GUI/Tab.cpp:2666 src/slic3r/GUI/Tab.cpp:2942
 msgid "Current extruder"
 msgstr "Current extruder"
 
-#: src/libslic3r/PrintConfig.cpp:9834
+#: src/libslic3r/PrintConfig.cpp:9836
 msgid "Zero-based index of currently used extruder."
 msgstr "Zero-based index of currently used extruder."
 
-#: src/libslic3r/PrintConfig.cpp:9837
+#: src/libslic3r/PrintConfig.cpp:9839
 msgid "Current object index"
 msgstr "Current object index"
 
-#: src/libslic3r/PrintConfig.cpp:9838
+#: src/libslic3r/PrintConfig.cpp:9840
 msgid "Specific for sequential printing. Zero-based index of currently printed object."
 msgstr "Specific for sequential printing. Zero-based index of currently printed object."
 
-#: src/libslic3r/PrintConfig.cpp:9841
+#: src/libslic3r/PrintConfig.cpp:9843
 msgid "Has single extruder MM priming"
 msgstr "Has single extruder MM priming"
 
-#: src/libslic3r/PrintConfig.cpp:9842
+#: src/libslic3r/PrintConfig.cpp:9844
 msgid "Are the extra multi-material priming regions used in this print?"
 msgstr "Are the extra multi-material priming regions used in this print?"
 
-#: src/libslic3r/PrintConfig.cpp:9845
+#: src/libslic3r/PrintConfig.cpp:9847
 msgid "Has wipe tower"
 msgstr "Has wipe tower"
 
-#: src/libslic3r/PrintConfig.cpp:9846
+#: src/libslic3r/PrintConfig.cpp:9848
 msgid "Whether or not wipe tower is being generated in the print."
 msgstr "Whether or not wipe tower is being generated in the print."
 
-#: src/libslic3r/PrintConfig.cpp:9849
+#: src/libslic3r/PrintConfig.cpp:9851
 msgid "Initial extruder"
 msgstr "Initial extruder"
 
-#: src/libslic3r/PrintConfig.cpp:9850
+#: src/libslic3r/PrintConfig.cpp:9852
 msgid "Zero-based index of the first extruder used in the print. Same as initial_tool."
 msgstr "Zero-based index of the first extruder used in the print. Same as initial_tool."
 
 #. TRN: Meaning 'filament type of the initial filament'
-#: src/libslic3r/PrintConfig.cpp:9854
+#: src/libslic3r/PrintConfig.cpp:9856
 msgid "Initial filament type"
 msgstr "Initial filament type"
 
-#: src/libslic3r/PrintConfig.cpp:9855
+#: src/libslic3r/PrintConfig.cpp:9857
 msgid "String containing filament type of the first used extruder."
 msgstr "String containing filament type of the first used extruder."
 
-#: src/libslic3r/PrintConfig.cpp:9858
+#: src/libslic3r/PrintConfig.cpp:9860
 msgid "Initial tool"
 msgstr "Initial tool"
 
-#: src/libslic3r/PrintConfig.cpp:9859
+#: src/libslic3r/PrintConfig.cpp:9861
 msgid "Zero-based index of the first extruder used in the print. Same as initial_extruder."
 msgstr "Zero-based index of the first extruder used in the print. Same as initial_extruder."
 
-#: src/libslic3r/PrintConfig.cpp:9862
+#: src/libslic3r/PrintConfig.cpp:9864
 msgid "Is extruder used?"
 msgstr "Is extruder used?"
 
-#: src/libslic3r/PrintConfig.cpp:9863
+#: src/libslic3r/PrintConfig.cpp:9865
 msgid "Vector of booleans stating whether a given extruder is used in the print."
 msgstr "Vector of booleans stating whether a given extruder is used in the print."
 
-#: src/libslic3r/PrintConfig.cpp:9871
+#: src/libslic3r/PrintConfig.cpp:9873
 msgid "Volume per extruder"
 msgstr "Volume per extruder"
 
-#: src/libslic3r/PrintConfig.cpp:9872
+#: src/libslic3r/PrintConfig.cpp:9874
 msgid "Total filament volume extruded per extruder during the entire print."
 msgstr "Total filament volume extruded per extruder during the entire print."
 
-#: src/libslic3r/PrintConfig.cpp:9875 src/libslic3r/PrintConfig.cpp:9883
+#: src/libslic3r/PrintConfig.cpp:9877 src/libslic3r/PrintConfig.cpp:9885
 msgid "Print time (normal mode)"
 msgstr "Print time (normal mode)"
 
-#: src/libslic3r/PrintConfig.cpp:9876
+#: src/libslic3r/PrintConfig.cpp:9878
 msgid ""
 "Estimated print time when printed in normal mode (i.e. not in silent mode). Same as print_time."
 msgstr ""
 "Estimated print time when printed in normal mode (i.e. not in silent mode). Same as print_time."
 
-#: src/libslic3r/PrintConfig.cpp:9879
+#: src/libslic3r/PrintConfig.cpp:9881
 msgid "Number of printing extruders"
 msgstr "Number of printing extruders"
 
-#: src/libslic3r/PrintConfig.cpp:9880
+#: src/libslic3r/PrintConfig.cpp:9882
 msgid "Number of extruders used during the print."
 msgstr "Number of extruders used during the print."
 
-#: src/libslic3r/PrintConfig.cpp:9884
+#: src/libslic3r/PrintConfig.cpp:9886
 msgid ""
 "Estimated print time when printed in normal mode (i.e. not in silent mode). Same as "
 "normal_print_time."
@@ -10538,88 +10538,88 @@ msgstr ""
 "Estimated print time when printed in normal mode (i.e. not in silent mode). Same as "
 "normal_print_time."
 
-#: src/libslic3r/PrintConfig.cpp:9887
+#: src/libslic3r/PrintConfig.cpp:9889
 msgid "Used filament types"
 msgstr "Used filament types"
 
-#: src/libslic3r/PrintConfig.cpp:9888
+#: src/libslic3r/PrintConfig.cpp:9890
 msgid "Comma-separated list of all filament types used during the print."
 msgstr "Comma-separated list of all filament types used during the print."
 
-#: src/libslic3r/PrintConfig.cpp:9891
+#: src/libslic3r/PrintConfig.cpp:9893
 msgid "Print time (silent mode)"
 msgstr "Print time (silent mode)"
 
-#: src/libslic3r/PrintConfig.cpp:9892
+#: src/libslic3r/PrintConfig.cpp:9894
 msgid "Estimated print time when printed in silent mode."
 msgstr "Estimated print time when printed in silent mode."
 
-#: src/libslic3r/PrintConfig.cpp:9895
+#: src/libslic3r/PrintConfig.cpp:9897
 msgid "Total cost"
 msgstr "Total cost"
 
-#: src/libslic3r/PrintConfig.cpp:9896
+#: src/libslic3r/PrintConfig.cpp:9898
 msgid "Total cost of all material used in the print. Calculated from cost in Filament Settings."
 msgstr "Total cost of all material used in the print. Calculated from cost in Filament Settings."
 
-#: src/libslic3r/PrintConfig.cpp:9899 src/libslic3r/PrintConfig.cpp:9927
+#: src/libslic3r/PrintConfig.cpp:9901 src/libslic3r/PrintConfig.cpp:9929
 msgid "Total weight"
 msgstr "Total weight"
 
-#: src/libslic3r/PrintConfig.cpp:9900 src/libslic3r/PrintConfig.cpp:9928
+#: src/libslic3r/PrintConfig.cpp:9902 src/libslic3r/PrintConfig.cpp:9930
 msgid "Total weight of the print. Calculated from density in Filament Settings."
 msgstr "Total weight of the print. Calculated from density in Filament Settings."
 
-#: src/libslic3r/PrintConfig.cpp:9903
+#: src/libslic3r/PrintConfig.cpp:9905
 msgid "Total wipe tower cost"
 msgstr "Total wipe tower cost"
 
-#: src/libslic3r/PrintConfig.cpp:9904
+#: src/libslic3r/PrintConfig.cpp:9906
 msgid ""
 "Total cost of the material wasted on the wipe tower. Calculated from cost in Filament Settings."
 msgstr ""
 "Total cost of the material wasted on the wipe tower. Calculated from cost in Filament Settings."
 
-#: src/libslic3r/PrintConfig.cpp:9907
+#: src/libslic3r/PrintConfig.cpp:9909
 msgid "Wipe tower volume"
 msgstr "Wipe tower volume"
 
-#: src/libslic3r/PrintConfig.cpp:9908
+#: src/libslic3r/PrintConfig.cpp:9910
 msgid "Total filament volume extruded on the wipe tower."
 msgstr "Total filament volume extruded on the wipe tower."
 
-#: src/libslic3r/PrintConfig.cpp:9911 src/slic3r/GUI/GCodeViewer.cpp:4362
+#: src/libslic3r/PrintConfig.cpp:9913 src/slic3r/GUI/GCodeViewer.cpp:4362
 #: src/slic3r/GUI/GCodeViewer.cpp:4402 src/slic3r/GUI/GCodeViewer.cpp:4506
 #: src/slic3r/GUI/GCodeViewer.cpp:4508 src/slic3r/GUI/GCodeViewer.cpp:4846
 #: src/slic3r/GUI/GCodeViewer.cpp:4852
 msgid "Used filament"
 msgstr "Used filament"
 
-#: src/libslic3r/PrintConfig.cpp:9912
+#: src/libslic3r/PrintConfig.cpp:9914
 msgid "Total length of filament used in the print."
 msgstr "Total length of filament used in the print."
 
-#: src/libslic3r/PrintConfig.cpp:9915
+#: src/libslic3r/PrintConfig.cpp:9917
 msgid "Total number of toolchanges"
 msgstr "Total number of toolchanges"
 
-#: src/libslic3r/PrintConfig.cpp:9916
+#: src/libslic3r/PrintConfig.cpp:9918
 msgid "Number of toolchanges during the print."
 msgstr "Number of toolchanges during the print."
 
-#: src/libslic3r/PrintConfig.cpp:9919
+#: src/libslic3r/PrintConfig.cpp:9921
 msgid "Total volume"
 msgstr "Total volume"
 
-#: src/libslic3r/PrintConfig.cpp:9920
+#: src/libslic3r/PrintConfig.cpp:9922
 msgid "Total volume of filament used during the entire print."
 msgstr "Total volume of filament used during the entire print."
 
-#: src/libslic3r/PrintConfig.cpp:9923
+#: src/libslic3r/PrintConfig.cpp:9925
 msgid "Weight per extruder"
 msgstr "Weight per extruder"
 
-#: src/libslic3r/PrintConfig.cpp:9924
+#: src/libslic3r/PrintConfig.cpp:9926
 msgid ""
 "Weight per extruder extruded during the entire print. Calculated from density in Filament "
 "Settings."
@@ -10627,35 +10627,35 @@ msgstr ""
 "Weight per extruder extruded during the entire print. Calculated from density in Filament "
 "Settings."
 
-#: src/libslic3r/PrintConfig.cpp:9931
+#: src/libslic3r/PrintConfig.cpp:9933
 msgid "Total layer count"
 msgstr "Total layer count"
 
-#: src/libslic3r/PrintConfig.cpp:9932
+#: src/libslic3r/PrintConfig.cpp:9934
 msgid "Number of layers in the entire print."
 msgstr "Number of layers in the entire print."
 
-#: src/libslic3r/PrintConfig.cpp:9940
+#: src/libslic3r/PrintConfig.cpp:9942
 msgid "Number of objects"
 msgstr "Number of objects"
 
-#: src/libslic3r/PrintConfig.cpp:9941
+#: src/libslic3r/PrintConfig.cpp:9943
 msgid "Total number of objects in the print."
 msgstr "Total number of objects in the print."
 
-#: src/libslic3r/PrintConfig.cpp:9944
+#: src/libslic3r/PrintConfig.cpp:9946
 msgid "Number of instances"
 msgstr "Number of instances"
 
-#: src/libslic3r/PrintConfig.cpp:9945
+#: src/libslic3r/PrintConfig.cpp:9947
 msgid "Total number of object instances in the print, summed over all objects."
 msgstr "Total number of object instances in the print, summed over all objects."
 
-#: src/libslic3r/PrintConfig.cpp:9948
+#: src/libslic3r/PrintConfig.cpp:9950
 msgid "Scale per object"
 msgstr "Scale per object"
 
-#: src/libslic3r/PrintConfig.cpp:9949
+#: src/libslic3r/PrintConfig.cpp:9951
 msgid ""
 "Contains a string with the information about what scaling was applied to the individual objects. "
 "Indexing of the objects is zero-based (first object has index 0).\n"
@@ -10665,27 +10665,27 @@ msgstr ""
 "Indexing of the objects is zero-based (first object has index 0).\n"
 "Example: 'x:100% y:50% z:100%'."
 
-#: src/libslic3r/PrintConfig.cpp:9954
+#: src/libslic3r/PrintConfig.cpp:9956
 msgid "Input filename without extension"
 msgstr "Input filename without extension"
 
-#: src/libslic3r/PrintConfig.cpp:9955
+#: src/libslic3r/PrintConfig.cpp:9957
 msgid "Source filename of the first object, without extension."
 msgstr "Source filename of the first object, without extension."
 
-#: src/libslic3r/PrintConfig.cpp:9962
+#: src/libslic3r/PrintConfig.cpp:9964
 msgid "The vector has two elements: x and y coordinate of the point. Values in mm."
 msgstr "The vector has two elements: x and y coordinate of the point. Values in mm."
 
-#: src/libslic3r/PrintConfig.cpp:9963
+#: src/libslic3r/PrintConfig.cpp:9965
 msgid "The vector has two elements: x and y dimension of the bounding box. Values in mm."
 msgstr "The vector has two elements: x and y dimension of the bounding box. Values in mm."
 
-#: src/libslic3r/PrintConfig.cpp:9966
+#: src/libslic3r/PrintConfig.cpp:9968
 msgid "First layer convex hull"
 msgstr "First layer convex hull"
 
-#: src/libslic3r/PrintConfig.cpp:9967
+#: src/libslic3r/PrintConfig.cpp:9969
 msgid ""
 "Vector of points of the first layer convex hull. Each element has the following format: '[x, y]' "
 "(x and y are floating-point numbers in mm)."
@@ -10693,83 +10693,83 @@ msgstr ""
 "Vector of points of the first layer convex hull. Each element has the following format: '[x, y]' "
 "(x and y are floating-point numbers in mm)."
 
-#: src/libslic3r/PrintConfig.cpp:9971
+#: src/libslic3r/PrintConfig.cpp:9973
 msgid "Bottom-left corner of first layer bounding box"
 msgstr "Bottom-left corner of first layer bounding box"
 
-#: src/libslic3r/PrintConfig.cpp:9975
+#: src/libslic3r/PrintConfig.cpp:9977
 msgid "Top-right corner of first layer bounding box"
 msgstr "Top-right corner of first layer bounding box"
 
-#: src/libslic3r/PrintConfig.cpp:9979
+#: src/libslic3r/PrintConfig.cpp:9981
 msgid "Size of the first layer bounding box"
 msgstr "Size of the first layer bounding box"
 
-#: src/libslic3r/PrintConfig.cpp:9983
+#: src/libslic3r/PrintConfig.cpp:9985
 msgid "Bottom-left corner of print bed bounding box"
 msgstr "Bottom-left corner of print bed bounding box"
 
-#: src/libslic3r/PrintConfig.cpp:9987
+#: src/libslic3r/PrintConfig.cpp:9989
 msgid "Top-right corner of print bed bounding box"
 msgstr "Top-right corner of print bed bounding box"
 
-#: src/libslic3r/PrintConfig.cpp:9991
+#: src/libslic3r/PrintConfig.cpp:9993
 msgid "Size of the print bed bounding box"
 msgstr "Size of the print bed bounding box"
 
-#: src/libslic3r/PrintConfig.cpp:10000
+#: src/libslic3r/PrintConfig.cpp:10002
 msgid "Timestamp"
 msgstr "Timestamp"
 
-#: src/libslic3r/PrintConfig.cpp:10001
+#: src/libslic3r/PrintConfig.cpp:10003
 msgid "String containing current time in yyyyMMdd-hhmmss format."
 msgstr "String containing current time in yyyyMMdd-hhmmss format."
 
-#: src/libslic3r/PrintConfig.cpp:10004
+#: src/libslic3r/PrintConfig.cpp:10006
 msgid "Year"
 msgstr "Year"
 
-#: src/libslic3r/PrintConfig.cpp:10007
+#: src/libslic3r/PrintConfig.cpp:10009
 msgid "Month"
 msgstr "Month"
 
-#: src/libslic3r/PrintConfig.cpp:10010
+#: src/libslic3r/PrintConfig.cpp:10012
 msgid "Day"
 msgstr "Day"
 
-#: src/libslic3r/PrintConfig.cpp:10013
+#: src/libslic3r/PrintConfig.cpp:10015
 msgid "Hour"
 msgstr "Hour"
 
-#: src/libslic3r/PrintConfig.cpp:10016
+#: src/libslic3r/PrintConfig.cpp:10018
 msgid "Minute"
 msgstr "Minute"
 
-#: src/libslic3r/PrintConfig.cpp:10019
+#: src/libslic3r/PrintConfig.cpp:10021
 msgid "Second"
 msgstr "Second"
 
-#: src/libslic3r/PrintConfig.cpp:10027
+#: src/libslic3r/PrintConfig.cpp:10029
 msgid "Number of extruders"
 msgstr "Number of extruders"
 
-#: src/libslic3r/PrintConfig.cpp:10028
+#: src/libslic3r/PrintConfig.cpp:10030
 msgid "Total number of extruders, regardless of whether they are used in the current print."
 msgstr "Total number of extruders, regardless of whether they are used in the current print."
 
-#: src/libslic3r/PrintConfig.cpp:10031
+#: src/libslic3r/PrintConfig.cpp:10033
 msgid "Print preset name"
 msgstr "Print preset name"
 
-#: src/libslic3r/PrintConfig.cpp:10032
+#: src/libslic3r/PrintConfig.cpp:10034
 msgid "Name of the print preset used for slicing."
 msgstr "Name of the print preset used for slicing."
 
-#: src/libslic3r/PrintConfig.cpp:10035
+#: src/libslic3r/PrintConfig.cpp:10037
 msgid "Filament preset name"
 msgstr "Filament preset name"
 
-#: src/libslic3r/PrintConfig.cpp:10036
+#: src/libslic3r/PrintConfig.cpp:10038
 msgid ""
 "Names of the filament presets used for slicing. The variable is a vector containing one name for "
 "each extruder."
@@ -10777,91 +10777,91 @@ msgstr ""
 "Names of the filament presets used for slicing. The variable is a vector containing one name for "
 "each extruder."
 
-#: src/libslic3r/PrintConfig.cpp:10040
+#: src/libslic3r/PrintConfig.cpp:10042
 msgid "Printer preset name"
 msgstr "Printer preset name"
 
-#: src/libslic3r/PrintConfig.cpp:10041
+#: src/libslic3r/PrintConfig.cpp:10043
 msgid "Name of the printer preset used for slicing."
 msgstr "Name of the printer preset used for slicing."
 
-#: src/libslic3r/PrintConfig.cpp:10044
+#: src/libslic3r/PrintConfig.cpp:10046
 msgid "Physical printer name"
 msgstr "Physical printer name"
 
-#: src/libslic3r/PrintConfig.cpp:10045
+#: src/libslic3r/PrintConfig.cpp:10047
 msgid "Name of the physical printer used for slicing."
 msgstr "Name of the physical printer used for slicing."
 
-#: src/libslic3r/PrintConfig.cpp:10048
+#: src/libslic3r/PrintConfig.cpp:10050
 msgid "Project version tag"
 msgstr "Project version tag"
 
-#: src/libslic3r/PrintConfig.cpp:10049
+#: src/libslic3r/PrintConfig.cpp:10051
 msgid "Active project version tag for versioned projects (for example: \"_v02\")."
 msgstr "Active project version tag for versioned projects (for example: \"_v02\")."
 
-#: src/libslic3r/PrintConfig.cpp:10052
+#: src/libslic3r/PrintConfig.cpp:10054
 msgid "Versioning user name"
 msgstr "Versioning user name"
 
-#: src/libslic3r/PrintConfig.cpp:10053
+#: src/libslic3r/PrintConfig.cpp:10055
 msgid "Author name used by project versioning."
 msgstr "Author name used by project versioning."
 
-#: src/libslic3r/PrintConfig.cpp:10056
+#: src/libslic3r/PrintConfig.cpp:10058
 msgid "Versioning user email"
 msgstr "Versioning user email"
 
-#: src/libslic3r/PrintConfig.cpp:10057
+#: src/libslic3r/PrintConfig.cpp:10059
 msgid "Author email used by project versioning."
 msgstr "Author email used by project versioning."
 
-#: src/libslic3r/PrintConfig.cpp:10060
+#: src/libslic3r/PrintConfig.cpp:10062
 msgid "Versioning user initials"
 msgstr "Versioning user initials"
 
-#: src/libslic3r/PrintConfig.cpp:10061
+#: src/libslic3r/PrintConfig.cpp:10063
 msgid "Initials derived from the versioning user name."
 msgstr "Initials derived from the versioning user name."
 
-#: src/libslic3r/PrintConfig.cpp:10086
+#: src/libslic3r/PrintConfig.cpp:10088
 msgid "Layer number"
 msgstr "Layer number"
 
-#: src/libslic3r/PrintConfig.cpp:10087
+#: src/libslic3r/PrintConfig.cpp:10089
 msgid "Zero-based index of the current layer (i.e. first layer is number 0)."
 msgstr "Zero-based index of the current layer (i.e. first layer is number 0)."
 
-#: src/libslic3r/PrintConfig.cpp:10090
+#: src/libslic3r/PrintConfig.cpp:10092
 msgid "Layer Z"
 msgstr "Layer Z"
 
-#: src/libslic3r/PrintConfig.cpp:10091
+#: src/libslic3r/PrintConfig.cpp:10093
 msgid "Height of the current layer above the print bed, measured to the top of the layer."
 msgstr "Height of the current layer above the print bed, measured to the top of the layer."
 
-#: src/libslic3r/PrintConfig.cpp:10094
+#: src/libslic3r/PrintConfig.cpp:10096
 msgid "Maximal layer Z"
 msgstr "Maximal layer Z"
 
-#: src/libslic3r/PrintConfig.cpp:10095
+#: src/libslic3r/PrintConfig.cpp:10097
 msgid "Height of the last layer above the print bed."
 msgstr "Height of the last layer above the print bed."
 
-#: src/libslic3r/PrintConfig.cpp:10098
+#: src/libslic3r/PrintConfig.cpp:10100
 msgid "Current extruder index"
 msgstr "Current extruder index"
 
-#: src/libslic3r/PrintConfig.cpp:10099
+#: src/libslic3r/PrintConfig.cpp:10101
 msgid "Zero-based index of currently used extruder (i.e. first extruder has index 0)."
 msgstr "Zero-based index of currently used extruder (i.e. first extruder has index 0)."
 
-#: src/libslic3r/PrintConfig.cpp:10102
+#: src/libslic3r/PrintConfig.cpp:10104
 msgid "Previous extruder"
 msgstr "Previous extruder"
 
-#: src/libslic3r/PrintConfig.cpp:10103
+#: src/libslic3r/PrintConfig.cpp:10105
 msgid ""
 "Index of the extruder that is being unloaded. The index is zero based (first extruder has index "
 "0)."
@@ -10869,21 +10869,21 @@ msgstr ""
 "Index of the extruder that is being unloaded. The index is zero based (first extruder has index "
 "0)."
 
-#: src/libslic3r/PrintConfig.cpp:10106
+#: src/libslic3r/PrintConfig.cpp:10108
 msgid "Next extruder"
 msgstr "Next extruder"
 
-#: src/libslic3r/PrintConfig.cpp:10107
+#: src/libslic3r/PrintConfig.cpp:10109
 msgid ""
 "Index of the extruder that is being loaded. The index is zero based (first extruder has index 0)."
 msgstr ""
 "Index of the extruder that is being loaded. The index is zero based (first extruder has index 0)."
 
-#: src/libslic3r/PrintConfig.cpp:10110
+#: src/libslic3r/PrintConfig.cpp:10112
 msgid "Toolchange Z"
 msgstr "Toolchange Z"
 
-#: src/libslic3r/PrintConfig.cpp:10111
+#: src/libslic3r/PrintConfig.cpp:10113
 msgid ""
 "Height above the print bed when the toolchange takes place. Usually the same as layer_z, but can "
 "be different."
@@ -10892,11 +10892,11 @@ msgstr ""
 "be different."
 
 #. TRN: This is a label in custom g-code editor dialog, belonging to color_change_extruder. Denoted index of the extruder for which color change is performed.
-#: src/libslic3r/PrintConfig.cpp:10115
+#: src/libslic3r/PrintConfig.cpp:10117
 msgid "Color change extruder"
 msgstr "Color change extruder"
 
-#: src/libslic3r/PrintConfig.cpp:10116
+#: src/libslic3r/PrintConfig.cpp:10118
 msgid ""
 "Index of the extruder for which color change will be performed. The index is zero based (first "
 "extruder has index 0)."
@@ -11087,7 +11087,7 @@ msgstr "INFO:"
 
 #: src/libslic3r/SlicingNotification.cpp:22 src/slic3r/GUI/NotificationManager.cpp:2292
 #: src/slic3r/GUI/NotificationManager.cpp:2300 src/slic3r/GUI/NotificationManager.cpp:2311
-#: src/slic3r/GUI/Plater.cpp:2899
+#: src/slic3r/GUI/Plater.cpp:2905
 msgid "WARNING:"
 msgstr "WARNING:"
 
@@ -11774,7 +11774,7 @@ msgstr "Internal name"
 #: src/slic3r/GUI/AdvancedProfileCompareDialog.cpp:1869
 #: src/slic3r/GUI/AdvancedProfileCompareDialog.cpp:1875
 #: src/slic3r/GUI/AdvancedProfileCompareDialog.cpp:1885 src/slic3r/GUI/GLCanvas3D.cpp:9177
-#: src/slic3r/GUI/Plater.cpp:3235 src/slic3r/GUI/Plater.cpp:4427
+#: src/slic3r/GUI/Plater.cpp:3241 src/slic3r/GUI/Plater.cpp:4433
 msgid "Invalid data"
 msgstr "Invalid data"
 
@@ -11821,7 +11821,7 @@ msgstr "Overwrite Merge"
 #: src/slic3r/GUI/Gizmos/GLGizmoSVG.cpp:1718 src/slic3r/GUI/MachineCollisionDialog.cpp:471
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:1029 src/slic3r/GUI/MachineCollisionDialog.cpp:2063
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:2221 src/slic3r/GUI/MainFrame.cpp:238
-#: src/slic3r/GUI/MainFrame.cpp:3994 src/slic3r/GUI/Plater.cpp:6593
+#: src/slic3r/GUI/MainFrame.cpp:3994 src/slic3r/GUI/Plater.cpp:6599
 #: src/slic3r/GUI/PrinterUploadDialog.cpp:398 src/slic3r/GUI/ProgressStatusBar.cpp:34
 #: src/slic3r/GUI/SendSystemInfoDialog.cpp:111 src/slic3r/GUI/UnsavedChangesDialog.cpp:934
 #: src/slic3r/GUI/UnsavedChangesDialog.cpp:1659 src/slic3r/GUI/VersionedSaveDialog.cpp:92
@@ -12082,7 +12082,7 @@ msgstr "Load..."
 #: src/slic3r/GUI/BedShapeDialog.cpp:319 src/slic3r/GUI/BedShapeDialog.cpp:391
 #: src/slic3r/GUI/BedShapeDialog.cpp:810 src/slic3r/GUI/MachineCollisionDialog.cpp:1029
 #: src/slic3r/GUI/MachineCollisionDialog.cpp:2063 src/slic3r/GUI/SshTabPanel.cpp:409
-#: src/slic3r/GUI/Tab.cpp:8445 src/slic3r/GUI/UpdatesUIManager.cpp:255
+#: src/slic3r/GUI/Tab.cpp:8452 src/slic3r/GUI/UpdatesUIManager.cpp:255
 #: src/slic3r/GUI/WebInterfaceTabPanel.cpp:393
 msgid "Remove"
 msgstr "Remove"
@@ -12638,7 +12638,7 @@ msgstr ""
 #: src/slic3r/GUI/ConfigWizard.cpp:1658 src/slic3r/GUI/ConfigWizard.cpp:2355
 #: src/slic3r/GUI/ConfigWizard.cpp:3537 src/slic3r/GUI/ConfigWizard.cpp:3718
 #: src/slic3r/GUI/ConfigWizard.cpp:4424 src/slic3r/GUI/GUI.cpp:245 src/slic3r/GUI/GUI_App.cpp:4354
-#: src/slic3r/GUI/GUI_Preview.cpp:1025 src/slic3r/GUI/Plater.cpp:6031 src/slic3r/GUI/Plater.cpp:6109
+#: src/slic3r/GUI/GUI_Preview.cpp:1025 src/slic3r/GUI/Plater.cpp:6037 src/slic3r/GUI/Plater.cpp:6115
 #: src/slic3r/GUI/UpdateDialogs.cpp:226 src/slic3r/GUI/UpdateDialogs.cpp:234
 #: src/slic3r/GUI/UpdateDialogs.cpp:239 src/slic3r/GUI/UpdateDialogs.cpp:244
 #: src/slic3r/GUI/UpdateDialogs.cpp:251 src/slic3r/GUI/UpdateDialogs.cpp:256
@@ -12759,7 +12759,7 @@ msgid "Chosen directory for downloads does not exist."
 msgstr "Chosen directory for downloads does not exist."
 
 #: src/slic3r/GUI/ConfigWizard.cpp:2026 src/slic3r/GUI/GUI_Factories.cpp:1018
-#: src/slic3r/GUI/Plater.cpp:3678
+#: src/slic3r/GUI/Plater.cpp:3684
 msgid "Reload from disk"
 msgstr "Reload from disk"
 
@@ -12929,7 +12929,7 @@ msgstr[1] ""
 msgid "Firmware Type"
 msgstr "Firmware Type"
 
-#: src/slic3r/GUI/ConfigWizard.cpp:2379 src/slic3r/GUI/Tab.cpp:5914
+#: src/slic3r/GUI/ConfigWizard.cpp:2379 src/slic3r/GUI/Tab.cpp:5915
 msgid "Firmware"
 msgstr "Firmware"
 
@@ -13735,7 +13735,7 @@ msgid "H:"
 msgstr "H:"
 
 #: src/slic3r/GUI/ExclusionZonesDialog.cpp:349 src/slic3r/GUI/GalleryDialog.cpp:121
-#: src/slic3r/GUI/SshTabPanel.cpp:407 src/slic3r/GUI/Tab.cpp:4123 src/slic3r/GUI/Tab.cpp:8910
+#: src/slic3r/GUI/SshTabPanel.cpp:407 src/slic3r/GUI/Tab.cpp:4123 src/slic3r/GUI/Tab.cpp:8917
 #: src/slic3r/GUI/WebInterfaceTabPanel.cpp:391
 msgid "Add"
 msgstr "Add"
@@ -13819,7 +13819,7 @@ msgstr "Edit Restricted Zones"
 #: src/slic3r/GUI/ExtraRenderers.cpp:65 src/slic3r/GUI/GCodeViewer.cpp:3967
 #: src/slic3r/GUI/GCodeViewer.cpp:3975 src/slic3r/GUI/GUI_Factories.cpp:1381
 #: src/slic3r/GUI/Gizmos/GLGizmoSVG.cpp:2813 src/slic3r/GUI/Tab.cpp:460 src/slic3r/GUI/Tab.cpp:485
-#: src/slic3r/GUI/Tab.cpp:6450
+#: src/slic3r/GUI/Tab.cpp:6451
 msgid "Mirror"
 msgstr "Mirror"
 
@@ -14276,7 +14276,7 @@ msgstr "Delete %1% items permanently?"
 #: src/slic3r/GUI/FileTransferTabPanel.cpp:3029 src/slic3r/GUI/FileTransferTabPanel.cpp:3646
 #: src/slic3r/GUI/GLCanvas3D.cpp:7428 src/slic3r/GUI/GUI_Factories.cpp:570
 #: src/slic3r/GUI/GalleryDialog.cpp:122 src/slic3r/GUI/GalleryDialog.cpp:546
-#: src/slic3r/GUI/Tab.cpp:8445
+#: src/slic3r/GUI/Tab.cpp:8452
 msgid "Delete"
 msgstr "Delete"
 
@@ -14914,7 +14914,7 @@ msgstr "Save As"
 msgid "Update view"
 msgstr "Update view"
 
-#: src/slic3r/GUI/GCodeEditor.cpp:361 src/slic3r/GUI/Tab.cpp:8674
+#: src/slic3r/GUI/GCodeEditor.cpp:361 src/slic3r/GUI/Tab.cpp:8681
 msgid "Find"
 msgstr "Find"
 
@@ -14935,7 +14935,7 @@ msgstr "Open an ASCII G-code file to edit it."
 msgid "Search"
 msgstr "Search"
 
-#: src/slic3r/GUI/GCodeEditor.cpp:391 src/slic3r/GUI/Tab.cpp:8675
+#: src/slic3r/GUI/GCodeEditor.cpp:391 src/slic3r/GUI/Tab.cpp:8682
 msgid "Replace with"
 msgstr "Replace with"
 
@@ -15218,8 +15218,8 @@ msgstr "Tool position"
 #: src/slic3r/GUI/MainFrame.cpp:2701 src/slic3r/GUI/MainFrame.cpp:2714
 #: src/slic3r/GUI/MainFrame.cpp:2740 src/slic3r/GUI/MainFrame.cpp:2768
 #: src/slic3r/GUI/MainFrame.cpp:2798 src/slic3r/GUI/MainFrame.cpp:2834
-#: src/slic3r/GUI/MainFrame.cpp:4588 src/slic3r/GUI/Plater.cpp:6001 src/slic3r/GUI/Plater.cpp:6039
-#: src/slic3r/GUI/Plater.cpp:6079 src/slic3r/GUI/Plater.cpp:6117
+#: src/slic3r/GUI/MainFrame.cpp:4588 src/slic3r/GUI/Plater.cpp:6007 src/slic3r/GUI/Plater.cpp:6045
+#: src/slic3r/GUI/Plater.cpp:6085 src/slic3r/GUI/Plater.cpp:6123
 #: src/slic3r/GUI/PrintHostDialogs.cpp:429 src/slic3r/GUI/Tab.cpp:2085
 #: src/slic3r/GUI/VersionedSaveDialog.cpp:172 src/slic3r/GUI/VersionedSaveDialog.cpp:182
 msgid "Error"
@@ -15728,13 +15728,13 @@ msgid "Add..."
 msgstr "Add..."
 
 #: src/slic3r/GUI/GLCanvas3D.cpp:7437 src/slic3r/GUI/KBShortcutsDialog.cpp:110
-#: src/slic3r/GUI/Plater.cpp:6997 src/slic3r/GUI/Tab.cpp:8916
+#: src/slic3r/GUI/Plater.cpp:7003 src/slic3r/GUI/Tab.cpp:8923
 msgid "Delete all"
 msgstr "Delete all"
 
 #: src/slic3r/GUI/GLCanvas3D.cpp:7469 src/slic3r/GUI/Gizmos/GLGizmoCreatePattern.cpp:37
 #: src/slic3r/GUI/Gizmos/GLGizmoCreatePattern.cpp:492 src/slic3r/GUI/KBShortcutsDialog.cpp:148
-#: src/slic3r/GUI/Plater.cpp:7115
+#: src/slic3r/GUI/Plater.cpp:7121
 msgid "Create Pattern"
 msgstr "Create Pattern"
 
@@ -15796,9 +15796,9 @@ msgstr "Next Redo action: %1%"
 msgid "Unsliced bed"
 msgstr "Unsliced bed"
 
-#: src/slic3r/GUI/GLCanvas3D.cpp:9174 src/slic3r/GUI/Plater.cpp:3278 src/slic3r/GUI/Plater.cpp:8335
-#: src/slic3r/GUI/Plater.cpp:8337 src/slic3r/GUI/Plater.cpp:8365 src/slic3r/GUI/Plater.cpp:8379
-#: src/slic3r/GUI/Tab.cpp:2838 src/slic3r/GUI/Tab.cpp:9996
+#: src/slic3r/GUI/GLCanvas3D.cpp:9174 src/slic3r/GUI/Plater.cpp:3284 src/slic3r/GUI/Plater.cpp:8341
+#: src/slic3r/GUI/Plater.cpp:8343 src/slic3r/GUI/Plater.cpp:8371 src/slic3r/GUI/Plater.cpp:8385
+#: src/slic3r/GUI/Tab.cpp:2838 src/slic3r/GUI/Tab.cpp:10003
 msgid "Slicing"
 msgstr "Slicing"
 
@@ -15954,9 +15954,9 @@ msgstr "Snap connections do not replace normal Linux device and udev permissions
 #: src/slic3r/GUI/Gizmos/GLGizmoEmboss.cpp:2988 src/slic3r/GUI/Gizmos/GLGizmoFdmSupports.cpp:556
 #: src/slic3r/GUI/Gizmos/GLGizmoFdmSupports.cpp:564 src/slic3r/GUI/Gizmos/GLGizmoFdmSupports.cpp:584
 #: src/slic3r/GUI/PhysicalPrinterDialog.cpp:937 src/slic3r/GUI/PhysicalPrinterDialog.cpp:956
-#: src/slic3r/GUI/PhysicalPrinterDialog.cpp:986 src/slic3r/GUI/Plater.cpp:6015
-#: src/slic3r/GUI/Plater.cpp:6023 src/slic3r/GUI/Plater.cpp:6093 src/slic3r/GUI/Plater.cpp:6101
-#: src/slic3r/GUI/Plater.cpp:8943 src/slic3r/GUI/WifiConfigDialog.cpp:256
+#: src/slic3r/GUI/PhysicalPrinterDialog.cpp:986 src/slic3r/GUI/Plater.cpp:6021
+#: src/slic3r/GUI/Plater.cpp:6029 src/slic3r/GUI/Plater.cpp:6099 src/slic3r/GUI/Plater.cpp:6107
+#: src/slic3r/GUI/Plater.cpp:8949 src/slic3r/GUI/WifiConfigDialog.cpp:256
 #: src/slic3r/GUI/WipeTowerDialog.cpp:70 src/slic3r/Utils/PresetUpdaterWrapper.cpp:60
 msgid "Warning"
 msgstr "Warning"
@@ -16180,7 +16180,7 @@ msgstr ""
 "G-code export, send, and upload are disabled.\n"
 "Upgrade to the full version to export G-code."
 
-#: src/slic3r/GUI/GUI_App.cpp:912 src/slic3r/GUI/Plater.cpp:7626
+#: src/slic3r/GUI/GUI_App.cpp:912 src/slic3r/GUI/Plater.cpp:7632
 msgid "Preview mode"
 msgstr "Preview mode"
 
@@ -17002,7 +17002,7 @@ msgstr "Export as STL/OBJ"
 msgid "Reload the selected volumes from disk"
 msgstr "Reload the selected volumes from disk"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1025 src/slic3r/GUI/Plater.cpp:3548
+#: src/slic3r/GUI/GUI_Factories.cpp:1025 src/slic3r/GUI/Plater.cpp:3554
 msgid "Replace model"
 msgstr "Replace model"
 
@@ -17058,19 +17058,19 @@ msgstr "Move center"
 msgid "Move selected objects to bed center"
 msgstr "Move selected objects to bed center"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1327 src/slic3r/GUI/Plater.cpp:7393
+#: src/slic3r/GUI/GUI_Factories.cpp:1327 src/slic3r/GUI/Plater.cpp:7399
 msgid "Convert from imperial units"
 msgstr "Convert from imperial units"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1328 src/slic3r/GUI/Plater.cpp:7394
+#: src/slic3r/GUI/GUI_Factories.cpp:1328 src/slic3r/GUI/Plater.cpp:7400
 msgid "Revert conversion from imperial units"
 msgstr "Revert conversion from imperial units"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1329 src/slic3r/GUI/Plater.cpp:7395
+#: src/slic3r/GUI/GUI_Factories.cpp:1329 src/slic3r/GUI/Plater.cpp:7401
 msgid "Convert from meters"
 msgstr "Convert from meters"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1330 src/slic3r/GUI/Plater.cpp:7395
+#: src/slic3r/GUI/GUI_Factories.cpp:1330 src/slic3r/GUI/Plater.cpp:7401
 msgid "Revert conversion from meters"
 msgstr "Revert conversion from meters"
 
@@ -17128,11 +17128,11 @@ msgid "Add Shape"
 msgstr "Add Shape"
 
 #: src/slic3r/GUI/GUI_Factories.cpp:1501 src/slic3r/GUI/KBShortcutsDialog.cpp:166
-#: src/slic3r/GUI/ObjectClippingController.cpp:485 src/slic3r/GUI/Plater.cpp:4724
+#: src/slic3r/GUI/ObjectClippingController.cpp:485 src/slic3r/GUI/Plater.cpp:4730
 msgid "Clipping view"
 msgstr "Clipping view"
 
-#: src/slic3r/GUI/GUI_Factories.cpp:1502 src/slic3r/GUI/Plater.cpp:4725
+#: src/slic3r/GUI/GUI_Factories.cpp:1502 src/slic3r/GUI/Plater.cpp:4731
 msgid "Clip the visible scene using this object as the range"
 msgstr "Clip the visible scene using this object as the range"
 
@@ -17255,7 +17255,7 @@ msgid "Select target object"
 msgstr "Select target object"
 
 #: src/slic3r/GUI/GUI_ObjectList.cpp:546 src/slic3r/GUI/GUI_ObjectList.cpp:586
-#: src/slic3r/GUI/Plater.cpp:9751
+#: src/slic3r/GUI/Plater.cpp:9757
 msgid "Toolhead"
 msgstr "Toolhead"
 
@@ -20583,7 +20583,7 @@ msgid "Open Documentation in web browser."
 msgstr "Open Documentation in web browser."
 
 #: src/slic3r/GUI/ImGuiWrapper.cpp:581 src/slic3r/GUI/SshTabPanel.cpp:408
-#: src/slic3r/GUI/Tab.cpp:6011 src/slic3r/GUI/WebInterfaceTabPanel.cpp:392
+#: src/slic3r/GUI/Tab.cpp:6012 src/slic3r/GUI/WebInterfaceTabPanel.cpp:392
 #: src/slic3r/GUI/WebInterfaceTabPanel.cpp:1110
 msgid "Edit"
 msgstr "Edit"
@@ -20810,7 +20810,7 @@ msgstr "Open ApiumSlicer Project/3MF/AMF with config, clear plater"
 #: src/slic3r/GUI/KBShortcutsDialog.cpp:93 src/slic3r/GUI/MainFrame.cpp:2090
 #: src/slic3r/GUI/MainFrame.cpp:2257 src/slic3r/GUI/MainFrame.cpp:2353
 #: src/slic3r/GUI/MainFrame.cpp:2681 src/slic3r/GUI/MainFrame.cpp:2754
-#: src/slic3r/GUI/Plater.cpp:8142
+#: src/slic3r/GUI/Plater.cpp:8148
 msgid "Save project"
 msgstr "Save project"
 
@@ -20830,7 +20830,7 @@ msgstr "Import Config File (.ini)"
 msgid "Load Config from ini/amf/a3d/3mf/gcode and merge"
 msgstr "Load Config from ini/amf/a3d/3mf/gcode and merge"
 
-#: src/slic3r/GUI/KBShortcutsDialog.cpp:102 src/slic3r/GUI/Plater.cpp:9550
+#: src/slic3r/GUI/KBShortcutsDialog.cpp:102 src/slic3r/GUI/Plater.cpp:9556
 msgid "Send G-code"
 msgstr "Send G-code"
 
@@ -20918,7 +20918,7 @@ msgstr "Show keyboard shortcuts list"
 msgid "Commands"
 msgstr "Commands"
 
-#: src/slic3r/GUI/KBShortcutsDialog.cpp:146 src/slic3r/GUI/Plater.cpp:9464
+#: src/slic3r/GUI/KBShortcutsDialog.cpp:146 src/slic3r/GUI/Plater.cpp:9470
 msgid "Arrange"
 msgstr "Arrange"
 
@@ -21213,8 +21213,8 @@ msgstr "Show/Hide legend"
 msgid "Show/Hide G-code window"
 msgstr "Show/Hide G-code window"
 
-#: src/slic3r/GUI/KBShortcutsDialog.cpp:248 src/slic3r/GUI/Plater.cpp:4929
-#: src/slic3r/GUI/Tab.cpp:6817
+#: src/slic3r/GUI/KBShortcutsDialog.cpp:248 src/slic3r/GUI/Plater.cpp:4935
+#: src/slic3r/GUI/Tab.cpp:6824
 msgid "Preview"
 msgstr "Preview"
 
@@ -23046,7 +23046,7 @@ msgid "Select G-code file to load settings from:"
 msgstr "Select G-code file to load settings from:"
 
 #: src/slic3r/GUI/MainFrame.cpp:3923 src/slic3r/GUI/MainFrame.cpp:4078
-#: src/slic3r/GUI/Plater.cpp:6541
+#: src/slic3r/GUI/Plater.cpp:6547
 msgid "Import G-code settings"
 msgstr "Import G-code settings"
 
@@ -23091,7 +23091,7 @@ msgstr ""
 "Do you want to include the passwords in the plain text form in the exported file?"
 
 #: src/slic3r/GUI/MainFrame.cpp:4182 src/slic3r/GUI/PhysicalPrinterDialog.cpp:221
-#: src/slic3r/GUI/Plater.cpp:8463 src/slic3r/GUI/UserAccountCommunication.cpp:129
+#: src/slic3r/GUI/Plater.cpp:8469 src/slic3r/GUI/UserAccountCommunication.cpp:129
 msgid "Failed to load credentials from the system password store."
 msgstr "Failed to load credentials from the system password store."
 
@@ -23268,27 +23268,27 @@ msgstr "Bulk export finished."
 msgid "Download"
 msgstr "Download"
 
-#: src/slic3r/GUI/NotificationManager.hpp:926
+#: src/slic3r/GUI/NotificationManager.hpp:927
 msgid "Some objects are not visible during editing."
 msgstr "Some objects are not visible during editing."
 
-#: src/slic3r/GUI/NotificationManager.hpp:927
+#: src/slic3r/GUI/NotificationManager.hpp:928
 msgid "3D Mouse disconnected."
 msgstr "3D Mouse disconnected."
 
-#: src/slic3r/GUI/NotificationManager.hpp:928
+#: src/slic3r/GUI/NotificationManager.hpp:929
 msgid "Configuration update is available."
 msgstr "Configuration update is available."
 
-#: src/slic3r/GUI/NotificationManager.hpp:928 src/slic3r/GUI/NotificationManager.hpp:935
+#: src/slic3r/GUI/NotificationManager.hpp:929 src/slic3r/GUI/NotificationManager.hpp:936
 msgid "See more."
 msgstr "See more."
 
-#: src/slic3r/GUI/NotificationManager.hpp:935
+#: src/slic3r/GUI/NotificationManager.hpp:936
 msgid "Configuration update is available. Update contains new printer releases."
 msgstr "Configuration update is available. Update contains new printer releases."
 
-#: src/slic3r/GUI/NotificationManager.hpp:943
+#: src/slic3r/GUI/NotificationManager.hpp:944
 msgid ""
 "You have just added a G-code for color change, but its value is empty.\n"
 "To export the G-code correctly, check the \"Color Change G-code\" in \"Printer Settings > Custom "
@@ -23298,32 +23298,32 @@ msgstr ""
 "To export the G-code correctly, check the \"Color Change G-code\" in \"Printer Settings > Custom "
 "G-code\""
 
-#: src/slic3r/GUI/NotificationManager.hpp:946
+#: src/slic3r/GUI/NotificationManager.hpp:947
 msgid "No color change event was added to the print. The print does not look like a sign."
 msgstr "No color change event was added to the print. The print does not look like a sign."
 
-#: src/slic3r/GUI/NotificationManager.hpp:948
+#: src/slic3r/GUI/NotificationManager.hpp:949
 msgid "Desktop integration was successful."
 msgstr "Desktop integration was successful."
 
-#: src/slic3r/GUI/NotificationManager.hpp:950
+#: src/slic3r/GUI/NotificationManager.hpp:951
 msgid "Desktop integration failed."
 msgstr "Desktop integration failed."
 
-#: src/slic3r/GUI/NotificationManager.hpp:952
+#: src/slic3r/GUI/NotificationManager.hpp:953
 msgid "Undo desktop integration was successful."
 msgstr "Undo desktop integration was successful."
 
-#: src/slic3r/GUI/NotificationManager.hpp:954
+#: src/slic3r/GUI/NotificationManager.hpp:955
 msgid "Undo desktop integration failed."
 msgstr "Undo desktop integration failed."
 
-#: src/slic3r/GUI/NotificationManager.hpp:955
+#: src/slic3r/GUI/NotificationManager.hpp:956
 msgid "Exporting."
 msgstr "Exporting."
 
 #. TRN: The text is followed by a hyperlink saying "here." It is necessary to split it in two phrases, sorry.
-#: src/slic3r/GUI/NotificationManager.hpp:960
+#: src/slic3r/GUI/NotificationManager.hpp:961
 msgid ""
 "ApiumSlicer received a download request from Printables.com, but it's not allowed. You can allow "
 "it"
@@ -23331,7 +23331,7 @@ msgstr ""
 "ApiumSlicer received a download request from Printables.com, but it's not allowed. You can allow "
 "it"
 
-#: src/slic3r/GUI/NotificationManager.hpp:961
+#: src/slic3r/GUI/NotificationManager.hpp:962
 msgid "here."
 msgstr "here."
 
@@ -23347,8 +23347,8 @@ msgstr "Paint-on seam"
 msgid "Sinking"
 msgstr "Sinking"
 
-#: src/slic3r/GUI/ObjectDataViewModel.cpp:138 src/slic3r/GUI/Tab.cpp:9444
-#: src/slic3r/GUI/Tab.cpp:9954
+#: src/slic3r/GUI/ObjectDataViewModel.cpp:138 src/slic3r/GUI/Tab.cpp:9451
+#: src/slic3r/GUI/Tab.cpp:9961
 msgid "Layers"
 msgstr "Layers"
 
@@ -23425,7 +23425,7 @@ msgid "This printer will be shown in the presets list as"
 msgstr "This printer will be shown in the presets list as"
 
 #: src/slic3r/GUI/PhysicalPrinterDialog.cpp:186 src/slic3r/GUI/PhysicalPrinterDialog.cpp:212
-#: src/slic3r/GUI/Plater.cpp:8454 src/slic3r/GUI/UserAccountCommunication.cpp:94
+#: src/slic3r/GUI/Plater.cpp:8460 src/slic3r/GUI/UserAccountCommunication.cpp:94
 #: src/slic3r/GUI/UserAccountCommunication.cpp:120
 msgid "This system doesn't support storing passwords securely"
 msgstr "This system doesn't support storing passwords securely"
@@ -23576,14 +23576,14 @@ msgstr ""
 "- Closing ApiumSlicer,\n"
 "- Loading or creating a new project"
 
-#: src/slic3r/GUI/Plater.cpp:535 src/slic3r/GUI/Plater.cpp:536 src/slic3r/GUI/Plater.cpp:3272
-#: src/slic3r/GUI/Plater.cpp:3278 src/slic3r/GUI/Plater.cpp:4454 src/slic3r/GUI/Plater.cpp:4457
-#: src/slic3r/GUI/Plater.cpp:8345 src/slic3r/GUI/Plater.cpp:8382 src/slic3r/GUI/Plater.cpp:9175
-#: src/slic3r/GUI/Plater.cpp:9176 src/slic3r/GUI/Sidebar.cpp:1275
+#: src/slic3r/GUI/Plater.cpp:535 src/slic3r/GUI/Plater.cpp:536 src/slic3r/GUI/Plater.cpp:3278
+#: src/slic3r/GUI/Plater.cpp:3284 src/slic3r/GUI/Plater.cpp:4460 src/slic3r/GUI/Plater.cpp:4463
+#: src/slic3r/GUI/Plater.cpp:8351 src/slic3r/GUI/Plater.cpp:8388 src/slic3r/GUI/Plater.cpp:9181
+#: src/slic3r/GUI/Plater.cpp:9182 src/slic3r/GUI/Sidebar.cpp:1275
 msgid "Slice now"
 msgstr "Slice now"
 
-#: src/slic3r/GUI/Plater.cpp:543 src/slic3r/GUI/Plater.cpp:3266 src/slic3r/GUI/Plater.cpp:9182
+#: src/slic3r/GUI/Plater.cpp:543 src/slic3r/GUI/Plater.cpp:3272 src/slic3r/GUI/Plater.cpp:9188
 msgid "Preview is out of date. Please re-slice to regenerate G-code."
 msgstr "Preview is out of date. Please re-slice to regenerate G-code."
 
@@ -23597,7 +23597,7 @@ msgstr "Successfully unmounted. The device %s(%s) can now be safely removed from
 msgid "Ejecting of device %s(%s) has failed."
 msgstr "Ejecting of device %s(%s) has failed."
 
-#: src/slic3r/GUI/Plater.cpp:1142 src/slic3r/GUI/Plater.cpp:5729
+#: src/slic3r/GUI/Plater.cpp:1142 src/slic3r/GUI/Plater.cpp:5735
 msgid "New Project"
 msgstr "New Project"
 
@@ -23915,18 +23915,18 @@ msgstr "The model changed while thickening. Try again."
 msgid "Painted features were removed because the model was thickened."
 msgstr "Painted features were removed because the model was thickened."
 
-#: src/slic3r/GUI/Plater.cpp:2823
+#: src/slic3r/GUI/Plater.cpp:2824
 msgid "An object has custom support enforcers which will not be used because supports are disabled."
 msgstr ""
 "An object has custom support enforcers which will not be used because supports are disabled."
 
-#: src/slic3r/GUI/Plater.cpp:2825
+#: src/slic3r/GUI/Plater.cpp:2826
 msgid "Enable supports for enforcers only."
 msgstr "Enable supports for enforcers only."
 
 #. TRN: Text of a notification, followed by (single) hyperlink to two of the config options. The sentence had to be split because of the hyperlink, sorry.
 #. The hyperlink part of the sentence reads "'Bed temperature by extruder' and 'Wipe tower extruder'", and it is also to be translated.
-#: src/slic3r/GUI/Plater.cpp:2839
+#: src/slic3r/GUI/Plater.cpp:2840
 msgid ""
 "Bed temperatures for the used filaments differ significantly.\n"
 "For multi-material prints it is recommended to set the "
@@ -23936,11 +23936,17 @@ msgstr ""
 
 #. TRN: The other part of the sentence starting "Bed temperatures for the used" (also in the dictionary). Sorry for splitting it, technical reasons -
 #. this part of the sentence is a hyperlink.
-#: src/slic3r/GUI/Plater.cpp:2843
+#: src/slic3r/GUI/Plater.cpp:2844
 msgid "'Bed temperature by extruder' and 'Wipe tower extruder'"
 msgstr "'Bed temperature by extruder' and 'Wipe tower extruder'"
 
-#: src/slic3r/GUI/Plater.cpp:2851
+#: src/slic3r/GUI/Plater.cpp:2852
+msgid ""
+"The extruders used for this print have different filament diameters. Check the filament settings."
+msgstr ""
+"The extruders used for this print have different filament diameters. Check the filament settings."
+
+#: src/slic3r/GUI/Plater.cpp:2857
 msgid ""
 "Filament shrinkage will not be used because filament shrinkage for the used filaments differs "
 "significantly."
@@ -23948,7 +23954,7 @@ msgstr ""
 "Filament shrinkage will not be used because filament shrinkage for the used filaments differs "
 "significantly."
 
-#: src/slic3r/GUI/Plater.cpp:2855
+#: src/slic3r/GUI/Plater.cpp:2861
 msgid ""
 "Using the wipe tower for extruders with different nozzle diameters is experimental, so proceed "
 "with caution."
@@ -23958,7 +23964,7 @@ msgstr ""
 
 #. TRN: This is a first part of the notification text:
 #. "Printing supports with different nozzle diameters is experimental. For best results, switch to Organic supports and assign a specific extruder for supports."
-#: src/slic3r/GUI/Plater.cpp:2861
+#: src/slic3r/GUI/Plater.cpp:2867
 msgid ""
 "Printing supports with different nozzle diameters is experimental. For best results, switch to "
 "Organic supports and"
@@ -23968,11 +23974,11 @@ msgstr ""
 
 #. TRN: This is a second part (hyperlink) of the notification text:
 #. "Printing supports with different nozzle diameters is experimental. For best results, switch to Organic supports and assign a specific extruder for supports."
-#: src/slic3r/GUI/Plater.cpp:2865
+#: src/slic3r/GUI/Plater.cpp:2871
 msgid "assign a specific extruder for supports."
 msgstr "assign a specific extruder for supports."
 
-#: src/slic3r/GUI/Plater.cpp:2873
+#: src/slic3r/GUI/Plater.cpp:2879
 msgid ""
 "At least one object has painted adhesion pads in Brim mode, but its Brim type is not set to "
 "'Painted brim pads'.\n"
@@ -23982,115 +23988,115 @@ msgstr ""
 "'Painted brim pads'.\n"
 "Those painted pads will be ignored during slicing."
 
-#: src/slic3r/GUI/Plater.cpp:3347
+#: src/slic3r/GUI/Plater.cpp:3353
 msgid "Another export job is currently running."
 msgstr "Another export job is currently running."
 
-#: src/slic3r/GUI/Plater.cpp:3436
+#: src/slic3r/GUI/Plater.cpp:3442
 msgid "Replace from:"
 msgstr "Replace from:"
 
-#: src/slic3r/GUI/Plater.cpp:3454
+#: src/slic3r/GUI/Plater.cpp:3460
 msgid "Unable to replace with more than one volume"
 msgstr "Unable to replace with more than one volume"
 
-#: src/slic3r/GUI/Plater.cpp:3454 src/slic3r/GUI/Plater.cpp:3543
+#: src/slic3r/GUI/Plater.cpp:3460 src/slic3r/GUI/Plater.cpp:3549
 msgid "Error during replace"
 msgstr "Error during replace"
 
-#: src/slic3r/GUI/Plater.cpp:3535
+#: src/slic3r/GUI/Plater.cpp:3541
 msgid "Select the new file"
 msgstr "Select the new file"
 
-#: src/slic3r/GUI/Plater.cpp:3543
+#: src/slic3r/GUI/Plater.cpp:3549
 msgid "File for the replace wasn't selected"
 msgstr "File for the replace wasn't selected"
 
-#: src/slic3r/GUI/Plater.cpp:3630
+#: src/slic3r/GUI/Plater.cpp:3636
 msgid "Please select the file to reload"
 msgstr "Please select the file to reload"
 
-#: src/slic3r/GUI/Plater.cpp:3661 src/slic3r/GUI/Plater.cpp:5915 src/slic3r/GUI/Plater.cpp:5925
+#: src/slic3r/GUI/Plater.cpp:3667 src/slic3r/GUI/Plater.cpp:5921 src/slic3r/GUI/Plater.cpp:5931
 msgid "The selected file"
 msgstr "The selected file"
 
-#: src/slic3r/GUI/Plater.cpp:3662
+#: src/slic3r/GUI/Plater.cpp:3668
 msgid "differs from the original file"
 msgstr "differs from the original file"
 
-#: src/slic3r/GUI/Plater.cpp:3662
+#: src/slic3r/GUI/Plater.cpp:3668
 msgid "Do you want to replace it"
 msgstr "Do you want to replace it"
 
-#: src/slic3r/GUI/Plater.cpp:3682 src/slic3r/GUI/Plater.cpp:3688
+#: src/slic3r/GUI/Plater.cpp:3688 src/slic3r/GUI/Plater.cpp:3694
 msgid "Reload from:"
 msgstr "Reload from:"
 
-#: src/slic3r/GUI/Plater.cpp:3805
+#: src/slic3r/GUI/Plater.cpp:3811
 msgid "Unable to reload:"
 msgstr "Unable to reload:"
 
-#: src/slic3r/GUI/Plater.cpp:3810
+#: src/slic3r/GUI/Plater.cpp:3816
 msgid "Error during reload"
 msgstr "Error during reload"
 
-#: src/slic3r/GUI/Plater.cpp:3828
+#: src/slic3r/GUI/Plater.cpp:3834
 msgid "Reload all from disk"
 msgstr "Reload all from disk"
 
-#: src/slic3r/GUI/Plater.cpp:4012
+#: src/slic3r/GUI/Plater.cpp:4018
 msgid "You are using template filament preset."
 msgid_plural "You are using template filament presets."
 msgstr[0] "You are using template filament preset."
 msgstr[1] "You are using template filament presets."
 
-#: src/slic3r/GUI/Plater.cpp:4290 src/slic3r/GUI/Search.cpp:92 src/slic3r/GUI/Search.cpp:456
-#: src/slic3r/GUI/Tab.cpp:6543
+#: src/slic3r/GUI/Plater.cpp:4296 src/slic3r/GUI/Search.cpp:92 src/slic3r/GUI/Search.cpp:456
+#: src/slic3r/GUI/Tab.cpp:6544
 msgid "Stealth"
 msgstr "Stealth"
 
-#: src/slic3r/GUI/Plater.cpp:4290 src/slic3r/GUI/Search.cpp:92 src/slic3r/GUI/Search.cpp:456
-#: src/slic3r/GUI/Tab.cpp:6542 src/slic3r/GUI/TopBarMenus.cpp:34
+#: src/slic3r/GUI/Plater.cpp:4296 src/slic3r/GUI/Search.cpp:92 src/slic3r/GUI/Search.cpp:456
+#: src/slic3r/GUI/Tab.cpp:6543 src/slic3r/GUI/TopBarMenus.cpp:34
 msgid "Normal"
 msgstr "Normal"
 
-#: src/slic3r/GUI/Plater.cpp:4439
+#: src/slic3r/GUI/Plater.cpp:4445
 msgid "Slicing Cancelled."
 msgstr "Slicing Cancelled."
 
-#: src/slic3r/GUI/Plater.cpp:4662
+#: src/slic3r/GUI/Plater.cpp:4668
 msgid "Start Performance Review"
 msgstr "Start Performance Review"
 
-#: src/slic3r/GUI/Plater.cpp:4663
+#: src/slic3r/GUI/Plater.cpp:4669
 msgid "Run a reproducible rendering benchmark for the active plate"
 msgstr "Run a reproducible rendering benchmark for the active plate"
 
-#: src/slic3r/GUI/Plater.cpp:4669
+#: src/slic3r/GUI/Plater.cpp:4675
 msgid "Record 15 Seconds of Preview Interaction"
 msgstr "Record 15 Seconds of Preview Interaction"
 
-#: src/slic3r/GUI/Plater.cpp:4921
+#: src/slic3r/GUI/Plater.cpp:4927
 msgid "3D editor view"
 msgstr "3D editor view"
 
-#: src/slic3r/GUI/Plater.cpp:4947
+#: src/slic3r/GUI/Plater.cpp:4953
 msgid "Switch to Mesh view"
 msgstr "Switch to Mesh view"
 
-#: src/slic3r/GUI/Plater.cpp:4956
+#: src/slic3r/GUI/Plater.cpp:4962
 msgid "Switch to X-Ray view"
 msgstr "Switch to X-Ray view"
 
-#: src/slic3r/GUI/Plater.cpp:4964
+#: src/slic3r/GUI/Plater.cpp:4970
 msgid "Switch to Solid view"
 msgstr "Switch to Solid view"
 
-#: src/slic3r/GUI/Plater.cpp:5533
+#: src/slic3r/GUI/Plater.cpp:5539
 msgid "Undo / Redo is processing"
 msgstr "Undo / Redo is processing"
 
-#: src/slic3r/GUI/Plater.cpp:5535
+#: src/slic3r/GUI/Plater.cpp:5541
 #, boost-format
 msgid ""
 "Switching the printer technology from %1% to %2%.\n"
@@ -24099,19 +24105,19 @@ msgstr ""
 "Switching the printer technology from %1% to %2%.\n"
 "Some %1% presets were modified, which will be lost after switching the printer technology."
 
-#: src/slic3r/GUI/Plater.cpp:5714
+#: src/slic3r/GUI/Plater.cpp:5720
 msgid "Creating a new project while the current project is modified."
 msgstr "Creating a new project while the current project is modified."
 
-#: src/slic3r/GUI/Plater.cpp:5717
+#: src/slic3r/GUI/Plater.cpp:5723
 msgid "Creating a new project while some presets are modified."
 msgstr "Creating a new project while some presets are modified."
 
-#: src/slic3r/GUI/Plater.cpp:5718
+#: src/slic3r/GUI/Plater.cpp:5724
 msgid "You can keep presets modifications to the new project or discard them"
 msgstr "You can keep presets modifications to the new project or discard them"
 
-#: src/slic3r/GUI/Plater.cpp:5719
+#: src/slic3r/GUI/Plater.cpp:5725
 msgid ""
 "You can keep presets modifications to the new project, discard them or save changes as new "
 "presets.\n"
@@ -24121,175 +24127,175 @@ msgstr ""
 "presets.\n"
 "Note, if changes will be saved then new project wouldn't keep them"
 
-#: src/slic3r/GUI/Plater.cpp:5724
+#: src/slic3r/GUI/Plater.cpp:5730
 msgid "Creating a new project"
 msgstr "Creating a new project"
 
-#: src/slic3r/GUI/Plater.cpp:5758
+#: src/slic3r/GUI/Plater.cpp:5764
 msgid "Load Project"
 msgstr "Load Project"
 
-#: src/slic3r/GUI/Plater.cpp:5794
+#: src/slic3r/GUI/Plater.cpp:5800
 msgid "Import Object"
 msgstr "Import Object"
 
-#: src/slic3r/GUI/Plater.cpp:5798
+#: src/slic3r/GUI/Plater.cpp:5804
 msgid "Import Objects"
 msgstr "Import Objects"
 
-#: src/slic3r/GUI/Plater.cpp:5828
+#: src/slic3r/GUI/Plater.cpp:5834
 msgid "Import SLA archive"
 msgstr "Import SLA archive"
 
-#: src/slic3r/GUI/Plater.cpp:5915 src/slic3r/GUI/Plater.cpp:5925
+#: src/slic3r/GUI/Plater.cpp:5921 src/slic3r/GUI/Plater.cpp:5931
 msgid "does not contain valid gcode."
 msgstr "does not contain valid gcode."
 
-#: src/slic3r/GUI/Plater.cpp:5916 src/slic3r/GUI/Plater.cpp:5926
+#: src/slic3r/GUI/Plater.cpp:5922 src/slic3r/GUI/Plater.cpp:5932
 msgid "Error while loading .gcode file"
 msgstr "Error while loading .gcode file"
 
-#: src/slic3r/GUI/Plater.cpp:6001 src/slic3r/GUI/Plater.cpp:6079
+#: src/slic3r/GUI/Plater.cpp:6007 src/slic3r/GUI/Plater.cpp:6085
 msgid "Unable to open the selected file."
 msgstr "Unable to open the selected file."
 
-#: src/slic3r/GUI/Plater.cpp:6015
+#: src/slic3r/GUI/Plater.cpp:6021
 msgid "The selected file is already in ASCII format."
 msgstr "The selected file is already in ASCII format."
 
-#: src/slic3r/GUI/Plater.cpp:6031 src/slic3r/GUI/Plater.cpp:6109
+#: src/slic3r/GUI/Plater.cpp:6037 src/slic3r/GUI/Plater.cpp:6115
 #: src/slic3r/GUI/UpdateDialogs.cpp:251
 #, boost-format
 msgid "File %1% already exists. Do you wish to overwrite it?"
 msgstr "File %1% already exists. Do you wish to overwrite it?"
 
-#: src/slic3r/GUI/Plater.cpp:6039 src/slic3r/GUI/Plater.cpp:6117
+#: src/slic3r/GUI/Plater.cpp:6045 src/slic3r/GUI/Plater.cpp:6123
 msgid "Unable to open output file."
 msgstr "Unable to open output file."
 
-#: src/slic3r/GUI/Plater.cpp:6055 src/slic3r/GUI/Plater.cpp:6134
+#: src/slic3r/GUI/Plater.cpp:6061 src/slic3r/GUI/Plater.cpp:6140
 msgid "Error converting G-code file"
 msgstr "Error converting G-code file"
 
-#: src/slic3r/GUI/Plater.cpp:6063
+#: src/slic3r/GUI/Plater.cpp:6069
 msgid "Successfully created G-code ASCII file"
 msgstr "Successfully created G-code ASCII file"
 
-#: src/slic3r/GUI/Plater.cpp:6064
+#: src/slic3r/GUI/Plater.cpp:6070
 msgid "Convert G-code file to ASCII format"
 msgstr "Convert G-code file to ASCII format"
 
-#: src/slic3r/GUI/Plater.cpp:6093
+#: src/slic3r/GUI/Plater.cpp:6099
 msgid "The selected file is already in binary format."
 msgstr "The selected file is already in binary format."
 
-#: src/slic3r/GUI/Plater.cpp:6142
+#: src/slic3r/GUI/Plater.cpp:6148
 msgid "Successfully created G-code binary file"
 msgstr "Successfully created G-code binary file"
 
-#: src/slic3r/GUI/Plater.cpp:6143
+#: src/slic3r/GUI/Plater.cpp:6149
 msgid "Convert G-code file to binary format"
 msgstr "Convert G-code file to binary format"
 
-#: src/slic3r/GUI/Plater.cpp:6205
+#: src/slic3r/GUI/Plater.cpp:6211
 #, boost-format
 msgid "%1% - Multiple projects file"
 msgstr "%1% - Multiple projects file"
 
-#: src/slic3r/GUI/Plater.cpp:6215
+#: src/slic3r/GUI/Plater.cpp:6221
 msgid "There are several files being loaded, including Project files."
 msgstr "There are several files being loaded, including Project files."
 
-#: src/slic3r/GUI/Plater.cpp:6215 src/slic3r/GUI/Plater.cpp:6218
+#: src/slic3r/GUI/Plater.cpp:6221 src/slic3r/GUI/Plater.cpp:6224
 msgid "Select an action to apply to all files."
 msgstr "Select an action to apply to all files."
 
-#: src/slic3r/GUI/Plater.cpp:6218
+#: src/slic3r/GUI/Plater.cpp:6224
 msgid "There are several files being loaded."
 msgstr "There are several files being loaded."
 
-#: src/slic3r/GUI/Plater.cpp:6220 src/slic3r/GUI/Plater.cpp:6535 src/slic3r/GUI/Plater.cpp:6665
+#: src/slic3r/GUI/Plater.cpp:6226 src/slic3r/GUI/Plater.cpp:6541 src/slic3r/GUI/Plater.cpp:6671
 msgid "Action"
 msgstr "Action"
 
-#: src/slic3r/GUI/Plater.cpp:6241
+#: src/slic3r/GUI/Plater.cpp:6247
 msgid "Import 3D models"
 msgstr "Import 3D models"
 
-#: src/slic3r/GUI/Plater.cpp:6254
+#: src/slic3r/GUI/Plater.cpp:6260
 msgid "Start a new instance of ApiumSlicer"
 msgstr "Start a new instance of ApiumSlicer"
 
-#: src/slic3r/GUI/Plater.cpp:6268
+#: src/slic3r/GUI/Plater.cpp:6274
 msgid "Select one to load as project"
 msgstr "Select one to load as project"
 
-#: src/slic3r/GUI/Plater.cpp:6279
+#: src/slic3r/GUI/Plater.cpp:6285
 msgid "Select only one file to load the configuration."
 msgstr "Select only one file to load the configuration."
 
 #. TRN %1% is archive path
-#: src/slic3r/GUI/Plater.cpp:6326
+#: src/slic3r/GUI/Plater.cpp:6332
 #, boost-format
 msgid "Loading of a ZIP archive on path %1% has failed."
 msgstr "Loading of a ZIP archive on path %1% has failed."
 
 #. TRN: First argument = path to file, second argument = error description
-#: src/slic3r/GUI/Plater.cpp:6386
+#: src/slic3r/GUI/Plater.cpp:6392
 #, boost-format
 msgid "Failed to unzip file to %1%: %2%"
 msgstr "Failed to unzip file to %1%: %2%"
 
-#: src/slic3r/GUI/Plater.cpp:6396
+#: src/slic3r/GUI/Plater.cpp:6402
 #, boost-format
 msgid "Failed to find unzipped file at %1%. Unzipping of file has failed."
 msgstr "Failed to find unzipped file at %1%. Unzipping of file has failed."
 
-#: src/slic3r/GUI/Plater.cpp:6525 src/slic3r/GUI/Plater.cpp:6723
+#: src/slic3r/GUI/Plater.cpp:6531 src/slic3r/GUI/Plater.cpp:6729
 msgid "Drag and drop G-code file"
 msgstr "Drag and drop G-code file"
 
-#: src/slic3r/GUI/Plater.cpp:6532
+#: src/slic3r/GUI/Plater.cpp:6538
 msgid "Select an action to apply to the G-code file"
 msgstr "Select an action to apply to the G-code file"
 
-#: src/slic3r/GUI/Plater.cpp:6540
+#: src/slic3r/GUI/Plater.cpp:6546
 msgid "Open in G-code Viewer"
 msgstr "Open in G-code Viewer"
 
-#: src/slic3r/GUI/Plater.cpp:6644
+#: src/slic3r/GUI/Plater.cpp:6650
 msgid "Load project file"
 msgstr "Load project file"
 
-#: src/slic3r/GUI/Plater.cpp:6653
+#: src/slic3r/GUI/Plater.cpp:6659
 msgid "Open as project"
 msgstr "Open as project"
 
-#: src/slic3r/GUI/Plater.cpp:6654
+#: src/slic3r/GUI/Plater.cpp:6660
 msgid "Import 3D models only"
 msgstr "Import 3D models only"
 
-#: src/slic3r/GUI/Plater.cpp:6655
+#: src/slic3r/GUI/Plater.cpp:6661
 msgid "Import config only"
 msgstr "Import config only"
 
-#: src/slic3r/GUI/Plater.cpp:6657
+#: src/slic3r/GUI/Plater.cpp:6663
 msgid "Start new ApiumSlicer instance"
 msgstr "Start new ApiumSlicer instance"
 
-#: src/slic3r/GUI/Plater.cpp:6660
+#: src/slic3r/GUI/Plater.cpp:6666
 msgid "Select an action to apply to the file"
 msgstr "Select an action to apply to the file"
 
-#: src/slic3r/GUI/Plater.cpp:6681
+#: src/slic3r/GUI/Plater.cpp:6687
 msgid "Don't show again"
 msgstr "Don't show again"
 
-#: src/slic3r/GUI/Plater.cpp:6722
+#: src/slic3r/GUI/Plater.cpp:6728
 msgid "You can open only one .gcode file at a time."
 msgstr "You can open only one .gcode file at a time."
 
-#: src/slic3r/GUI/Plater.cpp:6830
+#: src/slic3r/GUI/Plater.cpp:6836
 #, boost-format
 msgid ""
 "You have several files for loading and \"%1%\" is one of them.\n"
@@ -24304,11 +24310,11 @@ msgstr ""
 "\n"
 "Would you like to continue anyway?"
 
-#: src/slic3r/GUI/Plater.cpp:6834 src/slic3r/GUI/Plater.cpp:6850
+#: src/slic3r/GUI/Plater.cpp:6840 src/slic3r/GUI/Plater.cpp:6856
 msgid "Drag and drop several files"
 msgstr "Drag and drop several files"
 
-#: src/slic3r/GUI/Plater.cpp:6847
+#: src/slic3r/GUI/Plater.cpp:6853
 msgid ""
 "You have several files for loading.\n"
 "Please note that only geometry will be uploaded from all 3MF-based files.\n"
@@ -24320,71 +24326,71 @@ msgstr ""
 "\n"
 "Would you like to continue anyway?"
 
-#: src/slic3r/GUI/Plater.cpp:6859
+#: src/slic3r/GUI/Plater.cpp:6865
 msgid "Load File"
 msgstr "Load File"
 
-#: src/slic3r/GUI/Plater.cpp:6864
+#: src/slic3r/GUI/Plater.cpp:6870
 msgid "Load Files"
 msgstr "Load Files"
 
-#: src/slic3r/GUI/Plater.cpp:6997
+#: src/slic3r/GUI/Plater.cpp:7003
 msgid "All objects will be removed, continue?"
 msgstr "All objects will be removed, continue?"
 
-#: src/slic3r/GUI/Plater.cpp:7010
+#: src/slic3r/GUI/Plater.cpp:7016
 msgid "Delete Selected Objects"
 msgstr "Delete Selected Objects"
 
-#: src/slic3r/GUI/Plater.cpp:7154
+#: src/slic3r/GUI/Plater.cpp:7160
 msgid "Could not create the pattern."
 msgstr "Could not create the pattern."
 
-#: src/slic3r/GUI/Plater.cpp:7165
+#: src/slic3r/GUI/Plater.cpp:7171
 msgid "Increase Instances"
 msgstr "Increase Instances"
 
-#: src/slic3r/GUI/Plater.cpp:7242
+#: src/slic3r/GUI/Plater.cpp:7248
 msgid "Decrease Instances"
 msgstr "Decrease Instances"
 
-#: src/slic3r/GUI/Plater.cpp:7300
+#: src/slic3r/GUI/Plater.cpp:7306
 msgid "Enter the number of copies:"
 msgstr "Enter the number of copies:"
 
-#: src/slic3r/GUI/Plater.cpp:7301
+#: src/slic3r/GUI/Plater.cpp:7307
 msgid "Copies of the selected object"
 msgstr "Copies of the selected object"
 
-#: src/slic3r/GUI/Plater.cpp:7304
+#: src/slic3r/GUI/Plater.cpp:7310
 #, c-format, boost-format
 msgid "Set numbers of copies to %d"
 msgstr "Set numbers of copies to %d"
 
-#: src/slic3r/GUI/Plater.cpp:7328
+#: src/slic3r/GUI/Plater.cpp:7334
 msgid "Fill bed"
 msgstr "Fill bed"
 
-#: src/slic3r/GUI/Plater.cpp:7479
+#: src/slic3r/GUI/Plater.cpp:7485
 msgid "Painted adhesion pads were removed after cutting the object."
 msgstr "Painted adhesion pads were removed after cutting the object."
-
-#. TRN The placeholder %1% is the file extension the user has selected.
-#: src/slic3r/GUI/Plater.cpp:7498
-#, boost-format
-msgid ""
-"Cannot save binary G-code with %1% extension.\n"
-"\n"
-"Use a different extension or disable <a href=%2%>binary G-code export</a> in Printer Settings."
-msgstr ""
-"Cannot save binary G-code with %1% extension.\n"
-"\n"
-"Use a different extension or disable <a href=%2%>binary G-code export</a> in Printer Settings."
 
 #. TRN The placeholder %1% is the file extension the user has selected.
 #: src/slic3r/GUI/Plater.cpp:7504
 #, boost-format
 msgid ""
+"Cannot save binary G-code with %1% extension.\n"
+"\n"
+"Use a different extension or disable <a href=%2%>binary G-code export</a> in Printer Settings."
+msgstr ""
+"Cannot save binary G-code with %1% extension.\n"
+"\n"
+"Use a different extension or disable <a href=%2%>binary G-code export</a> in Printer Settings."
+
+#. TRN The placeholder %1% is the file extension the user has selected.
+#: src/slic3r/GUI/Plater.cpp:7510
+#, boost-format
+msgid ""
 "Cannot save ASCII G-code with %1% extension.\n"
 "\n"
 "Use a different extension or enable <a href=%2%>binary G-code export</a> in Printer Settings."
@@ -24393,27 +24399,27 @@ msgstr ""
 "\n"
 "Use a different extension or enable <a href=%2%>binary G-code export</a> in Printer Settings."
 
-#: src/slic3r/GUI/Plater.cpp:7565
+#: src/slic3r/GUI/Plater.cpp:7571
 msgid "The provided file name is not valid."
 msgstr "The provided file name is not valid."
 
-#: src/slic3r/GUI/Plater.cpp:7566
+#: src/slic3r/GUI/Plater.cpp:7572
 msgid "The following characters are not allowed by a FAT file system:"
 msgstr "The following characters are not allowed by a FAT file system:"
 
-#: src/slic3r/GUI/Plater.cpp:7584
+#: src/slic3r/GUI/Plater.cpp:7590
 msgid "Save G-code file as:"
 msgstr "Save G-code file as:"
 
-#: src/slic3r/GUI/Plater.cpp:7584
+#: src/slic3r/GUI/Plater.cpp:7590
 msgid "Save SL1 / SL1S file as:"
 msgstr "Save SL1 / SL1S file as:"
 
-#: src/slic3r/GUI/Plater.cpp:7608
+#: src/slic3r/GUI/Plater.cpp:7614
 msgid "Choose export directory:"
 msgstr "Choose export directory:"
 
-#: src/slic3r/GUI/Plater.cpp:7625
+#: src/slic3r/GUI/Plater.cpp:7631
 msgid ""
 "This build runs in Preview mode.\n"
 "\n"
@@ -24423,11 +24429,11 @@ msgstr ""
 "\n"
 "Upgrade to the full version to export, send, or upload G-code."
 
-#: src/slic3r/GUI/Plater.cpp:7785
+#: src/slic3r/GUI/Plater.cpp:7791
 msgid "Export beds"
 msgstr "Export beds"
 
-#: src/slic3r/GUI/Plater.cpp:7851
+#: src/slic3r/GUI/Plater.cpp:7857
 msgid ""
 "Export the model with or without embossing?\n"
 "\n"
@@ -24439,23 +24445,23 @@ msgstr ""
 "With embossing, raised details are united with the model and engraved details are subtracted. "
 "This may take some time."
 
-#: src/slic3r/GUI/Plater.cpp:7854
+#: src/slic3r/GUI/Plater.cpp:7860
 msgid "Export embossing"
 msgstr "Export embossing"
 
-#: src/slic3r/GUI/Plater.cpp:7855
+#: src/slic3r/GUI/Plater.cpp:7861
 msgid "With embossing"
 msgstr "With embossing"
 
-#: src/slic3r/GUI/Plater.cpp:7855
+#: src/slic3r/GUI/Plater.cpp:7861
 msgid "Without embossing"
 msgstr "Without embossing"
 
-#: src/slic3r/GUI/Plater.cpp:7886
+#: src/slic3r/GUI/Plater.cpp:7892
 msgid "Unable to perform boolean operation on model meshes. Only positive parts will be exported."
 msgstr "Unable to perform boolean operation on model meshes. Only positive parts will be exported."
 
-#: src/slic3r/GUI/Plater.cpp:8025
+#: src/slic3r/GUI/Plater.cpp:8031
 #, boost-format
 msgid ""
 "The model could not be exported. No file was written.\n"
@@ -24466,7 +24472,7 @@ msgstr ""
 "\n"
 "Details: %1%"
 
-#: src/slic3r/GUI/Plater.cpp:8111
+#: src/slic3r/GUI/Plater.cpp:8117
 msgid ""
 "Are you sure you want to store original SVGs with their local paths into the 3MF file?\n"
 "If you hit 'NO', all SVGs in the project will not be editable any more."
@@ -24474,11 +24480,11 @@ msgstr ""
 "Are you sure you want to store original SVGs with their local paths into the 3MF file?\n"
 "If you hit 'NO', all SVGs in the project will not be editable any more."
 
-#: src/slic3r/GUI/Plater.cpp:8113
+#: src/slic3r/GUI/Plater.cpp:8119
 msgid "Private protection"
 msgstr "Private protection"
 
-#: src/slic3r/GUI/Plater.cpp:8142
+#: src/slic3r/GUI/Plater.cpp:8148
 msgid ""
 "The plater is empty.\n"
 "Do you want to save the project?"
@@ -24486,39 +24492,39 @@ msgstr ""
 "The plater is empty.\n"
 "Do you want to save the project?"
 
-#: src/slic3r/GUI/Plater.cpp:8231 src/slic3r/GUI/Plater.cpp:8235
+#: src/slic3r/GUI/Plater.cpp:8237 src/slic3r/GUI/Plater.cpp:8241
 msgid "Unable to save file"
 msgstr "Unable to save file"
 
-#: src/slic3r/GUI/Plater.cpp:8232
+#: src/slic3r/GUI/Plater.cpp:8238
 msgid "Error saving ApiumSlicer project file"
 msgstr "Error saving ApiumSlicer project file"
 
-#: src/slic3r/GUI/Plater.cpp:8500
+#: src/slic3r/GUI/Plater.cpp:8506
 msgid "Failed to select a printer."
 msgstr "Failed to select a printer."
 
-#: src/slic3r/GUI/Plater.cpp:8522
+#: src/slic3r/GUI/Plater.cpp:8528
 msgid "Failed to read response from Prusa Connect server. Upload is cancelled."
 msgstr "Failed to read response from Prusa Connect server. Upload is cancelled."
 
-#: src/slic3r/GUI/Plater.cpp:8620 src/slic3r/GUI/Sidebar.cpp:1312
+#: src/slic3r/GUI/Plater.cpp:8626 src/slic3r/GUI/Sidebar.cpp:1312
 msgid "Send all to Connect"
 msgstr "Send all to Connect"
 
-#: src/slic3r/GUI/Plater.cpp:8688
+#: src/slic3r/GUI/Plater.cpp:8694
 msgid "The sliced plate changed. Please open the upload dialog again."
 msgstr "The sliced plate changed. Please open the upload dialog again."
 
-#: src/slic3r/GUI/Plater.cpp:8833
+#: src/slic3r/GUI/Plater.cpp:8839
 msgid "Is the printer ready? Is the print sheet in place, empty and clean?"
 msgstr "Is the printer ready? Is the print sheet in place, empty and clean?"
 
-#: src/slic3r/GUI/Plater.cpp:8833 src/slic3r/GUI/PrintHostDialogs.cpp:136
+#: src/slic3r/GUI/Plater.cpp:8839 src/slic3r/GUI/PrintHostDialogs.cpp:136
 msgid "Upload and Print"
 msgstr "Upload and Print"
 
-#: src/slic3r/GUI/Plater.cpp:8942
+#: src/slic3r/GUI/Plater.cpp:8948
 msgid ""
 "Changing the extrusion mode or printer will remove all multi-material painting assignments. "
 "Continue?"
@@ -24526,15 +24532,15 @@ msgstr ""
 "Changing the extrusion mode or printer will remove all multi-material painting assignments. "
 "Continue?"
 
-#: src/slic3r/GUI/Plater.cpp:9149
+#: src/slic3r/GUI/Plater.cpp:9155
 msgid "Zoneheater mode changed from variable. Existing variable zoneheater power data was kept."
 msgstr "Zoneheater mode changed from variable. Existing variable zoneheater power data was kept."
 
-#: src/slic3r/GUI/Plater.cpp:9150
+#: src/slic3r/GUI/Plater.cpp:9156
 msgid "Zoneheater mode is not active or zoneheater is disabled. Existing zoneheater data was kept."
 msgstr "Zoneheater mode is not active or zoneheater is disabled. Existing zoneheater data was kept."
 
-#: src/slic3r/GUI/Plater.cpp:9446
+#: src/slic3r/GUI/Plater.cpp:9452
 msgid ""
 "Sequential arrange for a single bed is only allowed when all instances of the affected objects "
 "are on the same bed."
@@ -24542,7 +24548,7 @@ msgstr ""
 "Sequential arrange for a single bed is only allowed when all instances of the affected objects "
 "are on the same bed."
 
-#: src/slic3r/GUI/Plater.cpp:9487
+#: src/slic3r/GUI/Plater.cpp:9493
 #, c-format, boost-format
 msgid ""
 "Arrangement ignored the following objects which can't fit into a single bed:\n"
@@ -24551,66 +24557,66 @@ msgstr ""
 "Arrangement ignored the following objects which can't fit into a single bed:\n"
 "%s"
 
-#: src/slic3r/GUI/Plater.cpp:9549 src/slic3r/GUI/Sidebar.cpp:1274 src/slic3r/GUI/Sidebar.cpp:1596
+#: src/slic3r/GUI/Plater.cpp:9555 src/slic3r/GUI/Sidebar.cpp:1274 src/slic3r/GUI/Sidebar.cpp:1596
 msgid "Export G-Code"
 msgstr "Export G-Code"
 
-#: src/slic3r/GUI/Plater.cpp:9549
+#: src/slic3r/GUI/Plater.cpp:9555
 msgid "Export"
 msgstr "Export"
 
-#: src/slic3r/GUI/Plater.cpp:9550 src/slic3r/GUI/Sidebar.cpp:1256
+#: src/slic3r/GUI/Plater.cpp:9556 src/slic3r/GUI/Sidebar.cpp:1256
 msgid "Send to printer"
 msgstr "Send to printer"
 
-#: src/slic3r/GUI/Plater.cpp:9624
+#: src/slic3r/GUI/Plater.cpp:9630
 msgid "Painted adhesion pads were removed because the object's mesh was modified."
 msgstr "Painted adhesion pads were removed because the object's mesh was modified."
 
-#: src/slic3r/GUI/Plater.cpp:9747
+#: src/slic3r/GUI/Plater.cpp:9753
 msgid "Map unavailable toolheads"
 msgstr "Map unavailable toolheads"
 
-#: src/slic3r/GUI/Plater.cpp:9754
+#: src/slic3r/GUI/Plater.cpp:9760
 msgid "Source toolhead"
 msgstr "Source toolhead"
 
-#: src/slic3r/GUI/Plater.cpp:9783
+#: src/slic3r/GUI/Plater.cpp:9789
 msgid "Select the target part for the copied modifiers."
 msgstr "Select the target part for the copied modifiers."
 
-#: src/slic3r/GUI/Plater.cpp:9783
+#: src/slic3r/GUI/Plater.cpp:9789
 msgid "Modifier target"
 msgstr "Modifier target"
 
-#: src/slic3r/GUI/Plater.cpp:9833
+#: src/slic3r/GUI/Plater.cpp:9839
 msgid "Could not copy the selection."
 msgstr "Could not copy the selection."
 
-#: src/slic3r/GUI/Plater.cpp:9846 src/slic3r/GUI/Plater.cpp:9931
+#: src/slic3r/GUI/Plater.cpp:9852 src/slic3r/GUI/Plater.cpp:9937
 msgid "Paste From Clipboard"
 msgstr "Paste From Clipboard"
 
-#: src/slic3r/GUI/Plater.cpp:9851
+#: src/slic3r/GUI/Plater.cpp:9857
 msgid "The copied models use an incompatible clipboard format or printer technology."
 msgstr "The copied models use an incompatible clipboard format or printer technology."
 
-#: src/slic3r/GUI/Plater.cpp:9879
+#: src/slic3r/GUI/Plater.cpp:9885
 msgid "Pasting models..."
 msgstr "Pasting models..."
 
-#: src/slic3r/GUI/Plater.cpp:9881
+#: src/slic3r/GUI/Plater.cpp:9887
 #, boost-format
 msgid "Pasting models... %1% MiB received"
 msgstr "Pasting models... %1% MiB received"
 
-#: src/slic3r/GUI/Plater.cpp:9940 src/slic3r/GUI/Plater.cpp:9944
+#: src/slic3r/GUI/Plater.cpp:9946 src/slic3r/GUI/Plater.cpp:9950
 msgid "Could not paste the copied models."
 msgstr "Could not paste the copied models."
 
-#: src/slic3r/GUI/Preferences.cpp:444 src/slic3r/GUI/Tab.cpp:5720 src/slic3r/GUI/Tab.cpp:6189
-#: src/slic3r/GUI/Tab.cpp:6416 src/slic3r/GUI/Tab.cpp:6425 src/slic3r/GUI/Tab.cpp:6508
-#: src/slic3r/GUI/Tab.cpp:7446 src/slic3r/GUI/UnsavedChangesDialog.cpp:1336
+#: src/slic3r/GUI/Preferences.cpp:444 src/slic3r/GUI/Tab.cpp:5720 src/slic3r/GUI/Tab.cpp:6190
+#: src/slic3r/GUI/Tab.cpp:6417 src/slic3r/GUI/Tab.cpp:6426 src/slic3r/GUI/Tab.cpp:6509
+#: src/slic3r/GUI/Tab.cpp:7453 src/slic3r/GUI/UnsavedChangesDialog.cpp:1336
 #: src/slic3r/GUI/UnsavedChangesDialog.cpp:1914
 msgid "General"
 msgstr "General"
@@ -25374,7 +25380,7 @@ msgstr "Change extruder color"
 msgid "Show/Hide template presets"
 msgstr "Show/Hide template presets"
 
-#: src/slic3r/GUI/PresetComboBoxes.cpp:900 src/slic3r/GUI/Tab.cpp:7649
+#: src/slic3r/GUI/PresetComboBoxes.cpp:900 src/slic3r/GUI/Tab.cpp:7656
 msgid "Edit Webinterface"
 msgstr "Edit Webinterface"
 
@@ -25813,12 +25819,17 @@ msgstr "Print files"
 msgid "This folder is empty."
 msgstr "This folder is empty."
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:676
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:678
 #, boost-format
 msgid "Name taken. Suggested name: %1%"
 msgstr "Name taken. Suggested name: %1%"
 
-#: src/slic3r/GUI/PrinterUploadDialog.cpp:689
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:679
+#, boost-format
+msgid "File name on printer: %1%"
+msgstr "File name on printer: %1%"
+
+#: src/slic3r/GUI/PrinterUploadDialog.cpp:694
 msgid "Checking file name..."
 msgstr "Checking file name..."
 
@@ -25984,12 +25995,12 @@ msgid "Just switch to \"%1%\" preset"
 msgstr "Just switch to \"%1%\" preset"
 
 #. TRN: This is a label of a column of parameters in settings to be used when the area is above certain threshold.
-#: src/slic3r/GUI/Search.cpp:94 src/slic3r/GUI/Tab.cpp:9547
+#: src/slic3r/GUI/Search.cpp:94 src/slic3r/GUI/Tab.cpp:9554
 msgid "Above"
 msgstr "Above"
 
 #. TRN: This is a label of a column of parameters in settings to be used when the area is below certain threshold.
-#: src/slic3r/GUI/Search.cpp:94 src/slic3r/GUI/Tab.cpp:9544
+#: src/slic3r/GUI/Search.cpp:94 src/slic3r/GUI/Tab.cpp:9551
 msgid "Below"
 msgstr "Below"
 
@@ -26164,7 +26175,7 @@ msgid "Cost (money)"
 msgstr "Cost (money)"
 
 #: src/slic3r/GUI/Sidebar.cpp:233 src/slic3r/GUI/Sidebar.cpp:1832 src/slic3r/GUI/Sidebar.cpp:1834
-#: src/slic3r/GUI/Sidebar.cpp:1919 src/slic3r/GUI/Sidebar.cpp:1924
+#: src/slic3r/GUI/Sidebar.cpp:1919 src/slic3r/GUI/Sidebar.cpp:1923
 msgid "Estimated printing time"
 msgstr "Estimated printing time"
 
@@ -26279,11 +26290,7 @@ msgstr "Used Filament (in³)"
 msgid "(including spool)"
 msgstr "(including spool)"
 
-#: src/slic3r/GUI/Sidebar.cpp:1921
-msgid "normal mode"
-msgstr "normal mode"
-
-#: src/slic3r/GUI/Sidebar.cpp:1928
+#: src/slic3r/GUI/Sidebar.cpp:1926
 msgid "stealth mode"
 msgstr "stealth mode"
 
@@ -26945,7 +26952,7 @@ msgstr "symbolic profile name"
 msgid "Unable to parse custom parameters."
 msgstr "Unable to parse custom parameters."
 
-#: src/slic3r/GUI/Tab.cpp:2127 src/slic3r/GUI/Tab.cpp:9952
+#: src/slic3r/GUI/Tab.cpp:2127 src/slic3r/GUI/Tab.cpp:9959
 msgid "Layers and perimeters"
 msgstr "Layers and perimeters"
 
@@ -27085,7 +27092,7 @@ msgstr "Extrusion width"
 msgid "Fuzzy skin (experimental)"
 msgstr "Fuzzy skin (experimental)"
 
-#: src/slic3r/GUI/Tab.cpp:2821 src/slic3r/GUI/Tab.cpp:10000
+#: src/slic3r/GUI/Tab.cpp:2821 src/slic3r/GUI/Tab.cpp:10007
 msgid "Output options"
 msgstr "Output options"
 
@@ -27099,31 +27106,31 @@ msgstr ""
 "geometry to prevent collisions. Extruder geometry is built-in for most Prusa printers, the others "
 "use generic model defined by values in Printer Settings."
 
-#: src/slic3r/GUI/Tab.cpp:2847 src/slic3r/GUI/Tab.cpp:10001
+#: src/slic3r/GUI/Tab.cpp:2847 src/slic3r/GUI/Tab.cpp:10008
 msgid "Output file"
 msgstr "Output file"
 
-#: src/slic3r/GUI/Tab.cpp:2867 src/slic3r/GUI/Tab.cpp:5222 src/slic3r/GUI/Tab.cpp:6158
+#: src/slic3r/GUI/Tab.cpp:2867 src/slic3r/GUI/Tab.cpp:5222 src/slic3r/GUI/Tab.cpp:6159
 msgid "Custom parameters"
 msgstr "Custom parameters"
 
 #: src/slic3r/GUI/Tab.cpp:2887 src/slic3r/GUI/Tab.cpp:2888 src/slic3r/GUI/Tab.cpp:5230
-#: src/slic3r/GUI/Tab.cpp:5231 src/slic3r/GUI/Tab.cpp:5491 src/slic3r/GUI/Tab.cpp:6167
-#: src/slic3r/GUI/Tab.cpp:6168 src/slic3r/GUI/Tab.cpp:6251 src/slic3r/GUI/Tab.cpp:6252
-#: src/slic3r/GUI/Tab.cpp:6416 src/slic3r/GUI/Tab.cpp:7448 src/slic3r/GUI/Tab.cpp:8676
-#: src/slic3r/GUI/Tab.cpp:9097 src/slic3r/GUI/Tab.cpp:9472 src/slic3r/GUI/Tab.cpp:9473
+#: src/slic3r/GUI/Tab.cpp:5231 src/slic3r/GUI/Tab.cpp:5491 src/slic3r/GUI/Tab.cpp:6168
+#: src/slic3r/GUI/Tab.cpp:6169 src/slic3r/GUI/Tab.cpp:6252 src/slic3r/GUI/Tab.cpp:6253
+#: src/slic3r/GUI/Tab.cpp:6417 src/slic3r/GUI/Tab.cpp:7455 src/slic3r/GUI/Tab.cpp:8683
+#: src/slic3r/GUI/Tab.cpp:9104 src/slic3r/GUI/Tab.cpp:9479 src/slic3r/GUI/Tab.cpp:9480
 msgid "Notes"
 msgstr "Notes"
 
 #: src/slic3r/GUI/Tab.cpp:2894 src/slic3r/GUI/Tab.cpp:5238 src/slic3r/GUI/Tab.cpp:5492
-#: src/slic3r/GUI/Tab.cpp:6174 src/slic3r/GUI/Tab.cpp:6258 src/slic3r/GUI/Tab.cpp:6416
-#: src/slic3r/GUI/Tab.cpp:7449 src/slic3r/GUI/Tab.cpp:9098 src/slic3r/GUI/Tab.cpp:9480
-#: src/slic3r/GUI/Tab.cpp:10006
+#: src/slic3r/GUI/Tab.cpp:6175 src/slic3r/GUI/Tab.cpp:6259 src/slic3r/GUI/Tab.cpp:6417
+#: src/slic3r/GUI/Tab.cpp:7456 src/slic3r/GUI/Tab.cpp:9105 src/slic3r/GUI/Tab.cpp:9487
+#: src/slic3r/GUI/Tab.cpp:10013
 msgid "Dependencies"
 msgstr "Dependencies"
 
-#: src/slic3r/GUI/Tab.cpp:2895 src/slic3r/GUI/Tab.cpp:5239 src/slic3r/GUI/Tab.cpp:6175
-#: src/slic3r/GUI/Tab.cpp:6259 src/slic3r/GUI/Tab.cpp:9481 src/slic3r/GUI/Tab.cpp:10007
+#: src/slic3r/GUI/Tab.cpp:2895 src/slic3r/GUI/Tab.cpp:5239 src/slic3r/GUI/Tab.cpp:6176
+#: src/slic3r/GUI/Tab.cpp:6260 src/slic3r/GUI/Tab.cpp:9488 src/slic3r/GUI/Tab.cpp:10014
 msgid "Profile dependencies"
 msgstr "Profile dependencies"
 
@@ -27196,13 +27203,13 @@ msgstr "Add print setting override"
 msgid "Search print settings"
 msgstr "Search print settings"
 
-#: src/slic3r/GUI/Tab.cpp:3769 src/slic3r/GUI/Tab.cpp:3796 src/slic3r/GUI/Tab.cpp:9843
-#: src/slic3r/GUI/Tab.cpp:9925
+#: src/slic3r/GUI/Tab.cpp:3769 src/slic3r/GUI/Tab.cpp:3796 src/slic3r/GUI/Tab.cpp:9850
+#: src/slic3r/GUI/Tab.cpp:9932
 msgid "This setting is locked because its override checkbox is disabled."
 msgstr "This setting is locked because its override checkbox is disabled."
 
 #. TRN: Page title in Material Settings in SLA mode.
-#: src/slic3r/GUI/Tab.cpp:3842 src/slic3r/GUI/Tab.cpp:9880
+#: src/slic3r/GUI/Tab.cpp:3842 src/slic3r/GUI/Tab.cpp:9887
 msgid "Material Overrides"
 msgstr "Material Overrides"
 
@@ -27266,8 +27273,8 @@ msgstr "Enter an absolute fan speed, a signed fan-speed offset, or a signed perc
 msgid "Invalid advanced fan speed"
 msgstr "Invalid advanced fan speed"
 
-#: src/slic3r/GUI/Tab.cpp:4831 src/slic3r/GUI/Tab.cpp:4832 src/slic3r/GUI/Tab.cpp:9403
-#: src/slic3r/GUI/Tab.cpp:9405 src/slic3r/GUI/Tab.hpp:564
+#: src/slic3r/GUI/Tab.cpp:4831 src/slic3r/GUI/Tab.cpp:4832 src/slic3r/GUI/Tab.cpp:9410
+#: src/slic3r/GUI/Tab.cpp:9412 src/slic3r/GUI/Tab.hpp:564
 msgid "Material"
 msgstr "Material"
 
@@ -27383,7 +27390,7 @@ msgstr ""
 "Emitting machine limits to G-code is not supported with Klipper G-code flavor.\n"
 "The option was switched to \"Use for time estimate\"."
 
-#: src/slic3r/GUI/Tab.cpp:5721 src/slic3r/GUI/Tab.cpp:6190
+#: src/slic3r/GUI/Tab.cpp:5721 src/slic3r/GUI/Tab.cpp:6191
 msgid "Size and coordinates"
 msgstr "Size and coordinates"
 
@@ -27396,16 +27403,16 @@ msgstr "Capabilities"
 msgid "Slicer Warnings"
 msgstr "Slicer Warnings"
 
-#: src/slic3r/GUI/Tab.cpp:5825
+#: src/slic3r/GUI/Tab.cpp:5826
 #, boost-format
 msgid "Reducing the extruder count permanently removes the settings for: %1%. Continue?"
 msgstr "Reducing the extruder count permanently removes the settings for: %1%. Continue?"
 
-#: src/slic3r/GUI/Tab.cpp:5826
+#: src/slic3r/GUI/Tab.cpp:5827
 msgid "Reduce extruder count"
 msgstr "Reduce extruder count"
 
-#: src/slic3r/GUI/Tab.cpp:5863
+#: src/slic3r/GUI/Tab.cpp:5864
 msgid ""
 "This is a single extruder multimaterial printer, \n"
 "all extruders must have the same nozzle diameter, 'High flow' state, and maximum nozzle "
@@ -27417,11 +27424,11 @@ msgstr ""
 "temperature.\n"
 "Do you want to change these values for all extruders to first extruder values?"
 
-#: src/slic3r/GUI/Tab.cpp:5866 src/slic3r/GUI/Tab.cpp:6692 src/slic3r/GUI/Tab.cpp:6720
+#: src/slic3r/GUI/Tab.cpp:5867 src/slic3r/GUI/Tab.cpp:6699 src/slic3r/GUI/Tab.cpp:6727
 msgid "Extruder settings do not match"
 msgstr "Extruder settings do not match"
 
-#: src/slic3r/GUI/Tab.cpp:5959
+#: src/slic3r/GUI/Tab.cpp:5960
 msgid ""
 "The selected G-code flavor does not support the machine limitation for Stealth mode.\n"
 "Stealth mode will not be applied and will be disabled."
@@ -27429,91 +27436,91 @@ msgstr ""
 "The selected G-code flavor does not support the machine limitation for Stealth mode.\n"
 "Stealth mode will not be applied and will be disabled."
 
-#: src/slic3r/GUI/Tab.cpp:5967
+#: src/slic3r/GUI/Tab.cpp:5968
 msgid "G-code flavor is switched"
 msgstr "G-code flavor is switched"
 
-#: src/slic3r/GUI/Tab.cpp:5978
+#: src/slic3r/GUI/Tab.cpp:5979
 msgid "Thumbnails"
 msgstr "Thumbnails"
 
-#: src/slic3r/GUI/Tab.cpp:5981
+#: src/slic3r/GUI/Tab.cpp:5982
 msgid "Small"
 msgstr "Small"
 
-#: src/slic3r/GUI/Tab.cpp:5986
+#: src/slic3r/GUI/Tab.cpp:5987
 msgid "Big"
 msgstr "Big"
 
-#: src/slic3r/GUI/Tab.cpp:6004
+#: src/slic3r/GUI/Tab.cpp:6005
 msgid "Sequential printing limits"
 msgstr "Sequential printing limits"
 
-#: src/slic3r/GUI/Tab.cpp:6017 src/slic3r/GUI/Tab.cpp:6018
+#: src/slic3r/GUI/Tab.cpp:6018 src/slic3r/GUI/Tab.cpp:6019
 msgid "Clear machine model"
 msgstr "Clear machine model"
 
-#: src/slic3r/GUI/Tab.cpp:6021
+#: src/slic3r/GUI/Tab.cpp:6022
 msgid "Edit machine model…"
 msgstr "Edit machine model…"
 
-#: src/slic3r/GUI/Tab.cpp:6062
+#: src/slic3r/GUI/Tab.cpp:6063
 msgid "Start G-Code options"
 msgstr "Start G-Code options"
 
-#: src/slic3r/GUI/Tab.cpp:6197
+#: src/slic3r/GUI/Tab.cpp:6198
 msgid "Display"
 msgstr "Display"
 
-#: src/slic3r/GUI/Tab.cpp:6212 src/slic3r/GUI/Tab.cpp:9510
+#: src/slic3r/GUI/Tab.cpp:6213 src/slic3r/GUI/Tab.cpp:9517
 msgid "Tilt"
 msgstr "Tilt"
 
-#: src/slic3r/GUI/Tab.cpp:6216
+#: src/slic3r/GUI/Tab.cpp:6217
 msgid "Tilt time"
 msgstr "Tilt time"
 
-#: src/slic3r/GUI/Tab.cpp:6223 src/slic3r/GUI/Tab.cpp:9451
+#: src/slic3r/GUI/Tab.cpp:6224 src/slic3r/GUI/Tab.cpp:9458
 msgid "Corrections"
 msgstr "Corrections"
 
-#: src/slic3r/GUI/Tab.cpp:6236 src/slic3r/GUI/Tab.cpp:9447
+#: src/slic3r/GUI/Tab.cpp:6237 src/slic3r/GUI/Tab.cpp:9454
 msgid "Exposure"
 msgstr "Exposure"
 
-#: src/slic3r/GUI/Tab.cpp:6243
+#: src/slic3r/GUI/Tab.cpp:6244
 msgid "Output"
 msgstr "Output"
 
-#: src/slic3r/GUI/Tab.cpp:6542
+#: src/slic3r/GUI/Tab.cpp:6543
 msgid "Values in this column are for Normal mode"
 msgstr "Values in this column are for Normal mode"
 
-#: src/slic3r/GUI/Tab.cpp:6543
+#: src/slic3r/GUI/Tab.cpp:6544
 msgid "Values in this column are for Stealth mode"
 msgstr "Values in this column are for Stealth mode"
 
-#: src/slic3r/GUI/Tab.cpp:6550
+#: src/slic3r/GUI/Tab.cpp:6551
 msgid "Maximum feedrates"
 msgstr "Maximum feedrates"
 
-#: src/slic3r/GUI/Tab.cpp:6555
+#: src/slic3r/GUI/Tab.cpp:6556
 msgid "Maximum accelerations"
 msgstr "Maximum accelerations"
 
-#: src/slic3r/GUI/Tab.cpp:6564
+#: src/slic3r/GUI/Tab.cpp:6565
 msgid "Jerk limits"
 msgstr "Jerk limits"
 
-#: src/slic3r/GUI/Tab.cpp:6572
+#: src/slic3r/GUI/Tab.cpp:6573
 msgid "Minimum feedrates"
 msgstr "Minimum feedrates"
 
-#: src/slic3r/GUI/Tab.cpp:6614
+#: src/slic3r/GUI/Tab.cpp:6615
 msgid "Printhead"
 msgstr "Printhead"
 
-#: src/slic3r/GUI/Tab.cpp:6661
+#: src/slic3r/GUI/Tab.cpp:6668
 msgid ""
 "This is a single extruder multimaterial printer, diameters of all extruders will be set to the "
 "new value. Do you want to proceed?"
@@ -27521,7 +27528,7 @@ msgstr ""
 "This is a single extruder multimaterial printer, diameters of all extruders will be set to the "
 "new value. Do you want to proceed?"
 
-#: src/slic3r/GUI/Tab.cpp:6690
+#: src/slic3r/GUI/Tab.cpp:6697
 msgid ""
 "This is a single extruder multimaterial printer, 'high_flow' state of all extruders will be set "
 "to the new value. Do you want to proceed?"
@@ -27529,7 +27536,7 @@ msgstr ""
 "This is a single extruder multimaterial printer, 'high_flow' state of all extruders will be set "
 "to the new value. Do you want to proceed?"
 
-#: src/slic3r/GUI/Tab.cpp:6718
+#: src/slic3r/GUI/Tab.cpp:6725
 msgid ""
 "This is a single extruder multimaterial printer, maximum nozzle temperature of all extruders will "
 "be set to the new value. Do you want to proceed?"
@@ -27537,65 +27544,65 @@ msgstr ""
 "This is a single extruder multimaterial printer, maximum nozzle temperature of all extruders will "
 "be set to the new value. Do you want to proceed?"
 
-#: src/slic3r/GUI/Tab.cpp:6764
+#: src/slic3r/GUI/Tab.cpp:6771
 #, boost-format
 msgid "Printhead labels must be unique. \"%1%\" is already used by another printhead."
 msgstr "Printhead labels must be unique. \"%1%\" is already used by another printhead."
 
-#: src/slic3r/GUI/Tab.cpp:6765
+#: src/slic3r/GUI/Tab.cpp:6772
 msgid "Duplicate printhead label"
 msgstr "Duplicate printhead label"
 
-#: src/slic3r/GUI/Tab.cpp:6792
+#: src/slic3r/GUI/Tab.cpp:6799
 #, boost-format
 msgid "Printhead firmware tokens must be unique. \"%1%\" is already used by another printhead."
 msgstr "Printhead firmware tokens must be unique. \"%1%\" is already used by another printhead."
 
-#: src/slic3r/GUI/Tab.cpp:6793
+#: src/slic3r/GUI/Tab.cpp:6800
 msgid "Duplicate printhead firmware token"
 msgstr "Duplicate printhead firmware token"
 
-#: src/slic3r/GUI/Tab.cpp:6820
+#: src/slic3r/GUI/Tab.cpp:6827
 msgid "Reset to Material Color"
 msgstr "Reset to Material Color"
 
-#: src/slic3r/GUI/Tab.cpp:6856
+#: src/slic3r/GUI/Tab.cpp:6863
 msgid "Apply below setting to other extruders"
 msgstr "Apply below setting to other extruders"
 
-#: src/slic3r/GUI/Tab.cpp:6901
+#: src/slic3r/GUI/Tab.cpp:6908
 msgid "Layer height limits"
 msgstr "Layer height limits"
 
-#: src/slic3r/GUI/Tab.cpp:6928
+#: src/slic3r/GUI/Tab.cpp:6935
 msgid "Position (for multi-extruder printers)"
 msgstr "Position (for multi-extruder printers)"
 
-#: src/slic3r/GUI/Tab.cpp:6931
+#: src/slic3r/GUI/Tab.cpp:6938
 msgid "Travel lift"
 msgstr "Travel lift"
 
-#: src/slic3r/GUI/Tab.cpp:6938
+#: src/slic3r/GUI/Tab.cpp:6945
 msgid "Only lift"
 msgstr "Only lift"
 
-#: src/slic3r/GUI/Tab.cpp:6955
+#: src/slic3r/GUI/Tab.cpp:6962
 msgid "Retraction when tool is disabled (advanced settings for multi-extruder setups)"
 msgstr "Retraction when tool is disabled (advanced settings for multi-extruder setups)"
 
-#: src/slic3r/GUI/Tab.cpp:6959
+#: src/slic3r/GUI/Tab.cpp:6966
 msgid "Retraction triggers"
 msgstr "Retraction triggers"
 
-#: src/slic3r/GUI/Tab.cpp:7022 src/slic3r/GUI/Tab.cpp:7030
+#: src/slic3r/GUI/Tab.cpp:7029 src/slic3r/GUI/Tab.cpp:7037
 msgid "Single extruder MM setup"
 msgstr "Single extruder MM setup"
 
-#: src/slic3r/GUI/Tab.cpp:7031
+#: src/slic3r/GUI/Tab.cpp:7038
 msgid "Single extruder multimaterial parameters"
 msgstr "Single extruder multimaterial parameters"
 
-#: src/slic3r/GUI/Tab.cpp:7348
+#: src/slic3r/GUI/Tab.cpp:7355
 msgid ""
 "The Wipe option is not available when using the Firmware Retraction mode.\n"
 "\n"
@@ -27605,121 +27612,121 @@ msgstr ""
 "\n"
 "Shall I disable it in order to enable Firmware Retraction?"
 
-#: src/slic3r/GUI/Tab.cpp:7350
+#: src/slic3r/GUI/Tab.cpp:7357
 msgid "Firmware Retraction"
 msgstr "Firmware Retraction"
 
-#: src/slic3r/GUI/Tab.cpp:7730
+#: src/slic3r/GUI/Tab.cpp:7737
 msgid "New printer preset selected"
 msgstr "New printer preset selected"
 
-#: src/slic3r/GUI/Tab.cpp:8166
+#: src/slic3r/GUI/Tab.cpp:8173
 msgid "Advanced profile comparison/edit"
 msgstr "Advanced profile comparison/edit"
 
-#: src/slic3r/GUI/Tab.cpp:8167
+#: src/slic3r/GUI/Tab.cpp:8174
 msgid "Compare preset with another"
 msgstr "Compare preset with another"
 
-#: src/slic3r/GUI/Tab.cpp:8217
+#: src/slic3r/GUI/Tab.cpp:8224
 msgid "Detached"
 msgstr "Detached"
 
-#: src/slic3r/GUI/Tab.cpp:8313
+#: src/slic3r/GUI/Tab.cpp:8320
 msgid "The physical printer below is based on the preset, you are going to rename."
 msgid_plural "The physical printers below are based on the preset, you are going to rename."
 msgstr[0] "The physical printer below is based on the preset, you are going to rename."
 msgstr[1] "The physical printers below are based on the preset, you are going to rename."
 
-#: src/slic3r/GUI/Tab.cpp:8318
+#: src/slic3r/GUI/Tab.cpp:8325
 msgid "Note, that the selected preset will be renamed in this printer too."
 msgid_plural "Note, that the selected preset will be renamed in these printers too."
 msgstr[0] "Note, that the selected preset will be renamed in this printer too."
 msgstr[1] "Note, that the selected preset will be renamed in these printers too."
 
-#: src/slic3r/GUI/Tab.cpp:8395
+#: src/slic3r/GUI/Tab.cpp:8402
 msgid "remove"
 msgstr "remove"
 
-#: src/slic3r/GUI/Tab.cpp:8395
+#: src/slic3r/GUI/Tab.cpp:8402
 msgid "delete"
 msgstr "delete"
 
-#: src/slic3r/GUI/Tab.cpp:8403
+#: src/slic3r/GUI/Tab.cpp:8410
 msgid "It's a last preset for this physical printer."
 msgstr "It's a last preset for this physical printer."
 
-#: src/slic3r/GUI/Tab.cpp:8409
+#: src/slic3r/GUI/Tab.cpp:8416
 #, boost-format
 msgid "Are you sure you want to delete \"%1%\" preset from the physical printer \"%2%\"?"
 msgstr "Are you sure you want to delete \"%1%\" preset from the physical printer \"%2%\"?"
 
-#: src/slic3r/GUI/Tab.cpp:8421
+#: src/slic3r/GUI/Tab.cpp:8428
 msgid "The physical printer below is based on the preset, you are going to delete."
 msgid_plural "The physical printers below are based on the preset, you are going to delete."
 msgstr[0] "The physical printer below is based on the preset, you are going to delete."
 msgstr[1] "The physical printers below are based on the preset, you are going to delete."
 
-#: src/slic3r/GUI/Tab.cpp:8426
+#: src/slic3r/GUI/Tab.cpp:8433
 msgid "Note, that the selected preset will be deleted from this printer too."
 msgid_plural "Note, that the selected preset will be deleted from these printers too."
 msgstr[0] "Note, that the selected preset will be deleted from this printer too."
 msgstr[1] "Note, that the selected preset will be deleted from these printers too."
 
-#: src/slic3r/GUI/Tab.cpp:8431
+#: src/slic3r/GUI/Tab.cpp:8438
 msgid "The physical printer below is based only on the preset, you are going to delete."
 msgid_plural "The physical printers below are based only on the preset, you are going to delete."
 msgstr[0] "The physical printer below is based only on the preset, you are going to delete."
 msgstr[1] "The physical printers below are based only on the preset, you are going to delete."
 
-#: src/slic3r/GUI/Tab.cpp:8436
+#: src/slic3r/GUI/Tab.cpp:8443
 msgid "Note, that this printer will be deleted after deleting the selected preset."
 msgid_plural "Note, that these printers will be deleted after deleting the selected preset."
 msgstr[0] "Note, that this printer will be deleted after deleting the selected preset."
 msgstr[1] "Note, that these printers will be deleted after deleting the selected preset."
 
 #. TRN "remove/delete"
-#: src/slic3r/GUI/Tab.cpp:8442
+#: src/slic3r/GUI/Tab.cpp:8449
 #, boost-format
 msgid "Are you sure you want to %1% the selected preset?"
 msgstr "Are you sure you want to %1% the selected preset?"
 
 #. TRN Settings Tabs: Button in toolbar: "Remove/Delete"
-#: src/slic3r/GUI/Tab.cpp:8447
+#: src/slic3r/GUI/Tab.cpp:8454
 #, boost-format
 msgid "%1% Preset"
 msgstr "%1% Preset"
 
-#: src/slic3r/GUI/Tab.cpp:8537 src/slic3r/GUI/Tab.cpp:8958 src/slic3r/GUI/Tab.cpp:9000
-#: src/slic3r/GUI/Tab.cpp:9040
+#: src/slic3r/GUI/Tab.cpp:8544 src/slic3r/GUI/Tab.cpp:8965 src/slic3r/GUI/Tab.cpp:9007
+#: src/slic3r/GUI/Tab.cpp:9047
 msgid "Set"
 msgstr "Set"
 
-#: src/slic3r/GUI/Tab.cpp:8768
+#: src/slic3r/GUI/Tab.cpp:8775
 msgid "Regular expression"
 msgstr "Regular expression"
 
-#: src/slic3r/GUI/Tab.cpp:8772
+#: src/slic3r/GUI/Tab.cpp:8779
 msgid "Case insensitive"
 msgstr "Case insensitive"
 
-#: src/slic3r/GUI/Tab.cpp:8776
+#: src/slic3r/GUI/Tab.cpp:8783
 msgid "Whole word"
 msgstr "Whole word"
 
-#: src/slic3r/GUI/Tab.cpp:8780
+#: src/slic3r/GUI/Tab.cpp:8787
 msgid "Match single line"
 msgstr "Match single line"
 
-#: src/slic3r/GUI/Tab.cpp:8918
+#: src/slic3r/GUI/Tab.cpp:8925
 msgid "Are you sure you want to delete all substitutions?"
 msgstr "Are you sure you want to delete all substitutions?"
 
-#: src/slic3r/GUI/Tab.cpp:9136
+#: src/slic3r/GUI/Tab.cpp:9143
 msgid "Machine limits will be emitted to G-code and used to estimate print time."
 msgstr "Machine limits will be emitted to G-code and used to estimate print time."
 
-#: src/slic3r/GUI/Tab.cpp:9139
+#: src/slic3r/GUI/Tab.cpp:9146
 msgid ""
 "Machine limits will NOT be emitted to G-code, however they will be used to estimate print time, "
 "which may therefore not be accurate as the printer may apply a different set of machine limits."
@@ -27727,16 +27734,16 @@ msgstr ""
 "Machine limits will NOT be emitted to G-code, however they will be used to estimate print time, "
 "which may therefore not be accurate as the printer may apply a different set of machine limits."
 
-#: src/slic3r/GUI/Tab.cpp:9143
+#: src/slic3r/GUI/Tab.cpp:9150
 msgid "Machine limits are not set, therefore the print time estimate may not be accurate."
 msgstr "Machine limits are not set, therefore the print time estimate may not be accurate."
 
-#: src/slic3r/GUI/Tab.cpp:9165
+#: src/slic3r/GUI/Tab.cpp:9172
 msgid "LOCKED LOCK"
 msgstr "LOCKED LOCK"
 
 #. TRN Description for "LOCKED LOCK"
-#: src/slic3r/GUI/Tab.cpp:9167
+#: src/slic3r/GUI/Tab.cpp:9174
 msgid ""
 "indicates that the settings are the same as the system (or default) values for the current option "
 "group"
@@ -27744,12 +27751,12 @@ msgstr ""
 "indicates that the settings are the same as the system (or default) values for the current option "
 "group"
 
-#: src/slic3r/GUI/Tab.cpp:9169
+#: src/slic3r/GUI/Tab.cpp:9176
 msgid "UNLOCKED LOCK"
 msgstr "UNLOCKED LOCK"
 
 #. TRN Description for "UNLOCKED LOCK"
-#: src/slic3r/GUI/Tab.cpp:9171
+#: src/slic3r/GUI/Tab.cpp:9178
 msgid ""
 "indicates that some settings were changed and are not equal to the system (or default) values for "
 "the current option group.\n"
@@ -27761,12 +27768,12 @@ msgstr ""
 "Click the UNLOCKED LOCK icon to reset all settings for current option group to the system (or "
 "default) values."
 
-#: src/slic3r/GUI/Tab.cpp:9176
+#: src/slic3r/GUI/Tab.cpp:9183
 msgid "WHITE BULLET"
 msgstr "WHITE BULLET"
 
 #. TRN Description for "WHITE BULLET"
-#: src/slic3r/GUI/Tab.cpp:9178
+#: src/slic3r/GUI/Tab.cpp:9185
 msgid ""
 "for the left button: indicates a non-system (or non-default) preset,\n"
 "for the right button: indicates that the settings hasn't been modified."
@@ -27774,12 +27781,12 @@ msgstr ""
 "for the left button: indicates a non-system (or non-default) preset,\n"
 "for the right button: indicates that the settings hasn't been modified."
 
-#: src/slic3r/GUI/Tab.cpp:9181
+#: src/slic3r/GUI/Tab.cpp:9188
 msgid "BACK ARROW"
 msgstr "BACK ARROW"
 
 #. TRN Description for "BACK ARROW"
-#: src/slic3r/GUI/Tab.cpp:9183
+#: src/slic3r/GUI/Tab.cpp:9190
 msgid ""
 "indicates that the settings were changed and are not equal to the last saved preset for the "
 "current option group.\n"
@@ -27791,16 +27798,16 @@ msgstr ""
 "Click the BACK ARROW icon to reset all settings for the current option group to the last saved "
 "preset."
 
-#: src/slic3r/GUI/Tab.cpp:9188
+#: src/slic3r/GUI/Tab.cpp:9195
 msgid "EDIT VALUE"
 msgstr "EDIT VALUE"
 
 #. TRN Description for "EDIT VALUE" in the Help dialog (the icon is currently used only to edit custom gcodes).
-#: src/slic3r/GUI/Tab.cpp:9190
+#: src/slic3r/GUI/Tab.cpp:9197
 msgid "clicking this icon opens a dialog allowing to edit this value."
 msgstr "clicking this icon opens a dialog allowing to edit this value."
 
-#: src/slic3r/GUI/Tab.cpp:9197
+#: src/slic3r/GUI/Tab.cpp:9204
 msgid ""
 "LOCKED LOCK icon indicates that the settings are the same as the system (or default) values for "
 "the current option group"
@@ -27808,7 +27815,7 @@ msgstr ""
 "LOCKED LOCK icon indicates that the settings are the same as the system (or default) values for "
 "the current option group"
 
-#: src/slic3r/GUI/Tab.cpp:9199
+#: src/slic3r/GUI/Tab.cpp:9206
 msgid ""
 "UNLOCKED LOCK icon indicates that some settings were changed and are not equal to the system (or "
 "default) values for the current option group.\n"
@@ -27818,34 +27825,34 @@ msgstr ""
 "default) values for the current option group.\n"
 "Click to reset all settings for current option group to the system (or default) values."
 
-#: src/slic3r/GUI/Tab.cpp:9202
+#: src/slic3r/GUI/Tab.cpp:9209
 msgid "WHITE BULLET icon indicates a non system (or non default) preset."
 msgstr "WHITE BULLET icon indicates a non system (or non default) preset."
 
-#: src/slic3r/GUI/Tab.cpp:9205
+#: src/slic3r/GUI/Tab.cpp:9212
 msgid ""
 "WHITE BULLET icon indicates that the settings are the same as in the last saved preset for the "
 "current option group."
 msgstr ""
 "WHITE BULLET icon indicates that the settings are the same as in the last saved preset for the "
 "current option group."
-
-#: src/slic3r/GUI/Tab.cpp:9207
-msgid ""
-"BACK ARROW icon indicates that the settings were changed and are not equal to the last saved "
-"preset for the current option group.\n"
-"Click to reset all settings for the current option group to the last saved preset."
-msgstr ""
-"BACK ARROW icon indicates that the settings were changed and are not equal to the last saved "
-"preset for the current option group.\n"
-"Click to reset all settings for the current option group to the last saved preset."
-
-#: src/slic3r/GUI/Tab.cpp:9213
-msgid "LOCKED LOCK icon indicates that the value is the same as the system (or default) value."
-msgstr "LOCKED LOCK icon indicates that the value is the same as the system (or default) value."
 
 #: src/slic3r/GUI/Tab.cpp:9214
 msgid ""
+"BACK ARROW icon indicates that the settings were changed and are not equal to the last saved "
+"preset for the current option group.\n"
+"Click to reset all settings for the current option group to the last saved preset."
+msgstr ""
+"BACK ARROW icon indicates that the settings were changed and are not equal to the last saved "
+"preset for the current option group.\n"
+"Click to reset all settings for the current option group to the last saved preset."
+
+#: src/slic3r/GUI/Tab.cpp:9220
+msgid "LOCKED LOCK icon indicates that the value is the same as the system (or default) value."
+msgstr "LOCKED LOCK icon indicates that the value is the same as the system (or default) value."
+
+#: src/slic3r/GUI/Tab.cpp:9221
+msgid ""
 "UNLOCKED LOCK icon indicates that the value was changed and is not equal to the system (or "
 "default) value.\n"
 "Click to reset current value to the system (or default) value."
@@ -27854,11 +27861,11 @@ msgstr ""
 "default) value.\n"
 "Click to reset current value to the system (or default) value."
 
-#: src/slic3r/GUI/Tab.cpp:9220
+#: src/slic3r/GUI/Tab.cpp:9227
 msgid "WHITE BULLET icon indicates that the value is the same as in the last saved preset."
 msgstr "WHITE BULLET icon indicates that the value is the same as in the last saved preset."
 
-#: src/slic3r/GUI/Tab.cpp:9221
+#: src/slic3r/GUI/Tab.cpp:9228
 msgid ""
 "BACK ARROW icon indicates that the value was changed and is not equal to the last saved preset.\n"
 "Click to reset current value to the last saved preset."
@@ -27866,62 +27873,62 @@ msgstr ""
 "BACK ARROW icon indicates that the value was changed and is not equal to the last saved preset.\n"
 "Click to reset current value to the last saved preset."
 
-#: src/slic3r/GUI/Tab.cpp:9501 src/slic3r/GUI/Tab.cpp:9504 src/slic3r/GUI/Tab.cpp:9514
+#: src/slic3r/GUI/Tab.cpp:9508 src/slic3r/GUI/Tab.cpp:9511 src/slic3r/GUI/Tab.cpp:9521
 msgid "Material printing profile"
 msgstr "Material printing profile"
 
-#: src/slic3r/GUI/Tab.cpp:9545
+#: src/slic3r/GUI/Tab.cpp:9552
 msgid "Values in this column are applied when layer area is smaller than area_fill."
 msgstr "Values in this column are applied when layer area is smaller than area_fill."
 
-#: src/slic3r/GUI/Tab.cpp:9548
+#: src/slic3r/GUI/Tab.cpp:9555
 msgid "Values in this column are applied when layer area is larger than area_fill."
 msgstr "Values in this column are applied when layer area is larger than area_fill."
 
 #. TRN: 'Profile' in this context denotes a group of parameters used to configure
 #. layer separation procedure for SLA printers.
-#: src/slic3r/GUI/Tab.cpp:9573
+#: src/slic3r/GUI/Tab.cpp:9580
 msgid "Profile settings"
 msgstr "Profile settings"
 
-#: src/slic3r/GUI/Tab.cpp:9594
+#: src/slic3r/GUI/Tab.cpp:9601
 msgid "Set default values for fast print speed"
 msgstr "Set default values for fast print speed"
 
-#: src/slic3r/GUI/Tab.cpp:9595
+#: src/slic3r/GUI/Tab.cpp:9602
 msgid "Set default values for slow print speed"
 msgstr "Set default values for slow print speed"
 
-#: src/slic3r/GUI/Tab.cpp:9596
+#: src/slic3r/GUI/Tab.cpp:9603
 msgid "Set default values for high viscosity print speed"
 msgstr "Set default values for high viscosity print speed"
 
-#: src/slic3r/GUI/Tab.cpp:9691
+#: src/slic3r/GUI/Tab.cpp:9698
 #, boost-format
 msgid "The current Z-axis height correction is: %1% mm"
 msgstr "The current Z-axis height correction is: %1% mm"
 
-#: src/slic3r/GUI/Tab.cpp:9769
+#: src/slic3r/GUI/Tab.cpp:9776
 msgid "Support head"
 msgstr "Support head"
 
-#: src/slic3r/GUI/Tab.cpp:9774
+#: src/slic3r/GUI/Tab.cpp:9781
 msgid "Support pillar"
 msgstr "Support pillar"
 
-#: src/slic3r/GUI/Tab.cpp:9797
+#: src/slic3r/GUI/Tab.cpp:9804
 msgid "Connection of the support sticks and junctions"
 msgstr "Connection of the support sticks and junctions"
 
-#: src/slic3r/GUI/Tab.cpp:9823 src/slic3r/GUI/Tab.cpp:9965
+#: src/slic3r/GUI/Tab.cpp:9830 src/slic3r/GUI/Tab.cpp:9972
 msgid "Branching"
 msgstr "Branching"
 
-#: src/slic3r/GUI/Tab.cpp:9967
+#: src/slic3r/GUI/Tab.cpp:9974
 msgid "Automatic generation"
 msgstr "Automatic generation"
 
-#: src/slic3r/GUI/Tab.cpp:10035
+#: src/slic3r/GUI/Tab.cpp:10042
 #, boost-format
 msgid ""
 "\"%1%\" is disabled because \"%2%\" is on in \"%3%\" category.\n"
