@@ -257,6 +257,10 @@ src/libslic3r/Format/objparser.cpp
 src/libslic3r/Format/objparser.hpp
 src/libslic3r/GCode.cpp
 src/libslic3r/GCode.hpp
+src/libslic3r/GCode/Autospeed.cpp
+src/libslic3r/GCode/Autospeed.hpp
+src/libslic3r/GCode/AutospeedTimePlanner.cpp
+src/libslic3r/GCode/AutospeedTimePlanner.hpp
 src/libslic3r/GCode/AvoidCrossingPerimeters.cpp
 src/libslic3r/GCode/AvoidCrossingPerimeters.hpp
 src/libslic3r/GCode/ConflictChecker.cpp
