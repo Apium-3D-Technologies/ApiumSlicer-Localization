@@ -1102,6 +1102,8 @@ src/slic3r/GUI/WebDownloadPolicy.hpp
 src/slic3r/GUI/WebDownloadScript.hpp
 src/slic3r/GUI/WebInterfaceHardwareIdentity.cpp
 src/slic3r/GUI/WebInterfaceHardwareIdentity.hpp
+src/slic3r/GUI/WebInterfaceHost.cpp
+src/slic3r/GUI/WebInterfaceHost.hpp
 src/slic3r/GUI/WebInterfaceIni.cpp
 src/slic3r/GUI/WebInterfaceIni.hpp
 src/slic3r/GUI/WebInterfaceLegacy.cpp
